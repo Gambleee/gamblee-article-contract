@@ -2,8 +2,67 @@
   "contract": "gamblee-article-coverage-index",
   "schema_version": 1,
   "source": "https://www.gamblee.com/wp-json/gamblee-core/v1/articles/coverage-index",
-  "total": 362,
+  "total": 364,
   "articles": [
+    {
+      "id": 89856,
+      "date": "2026-12-08T16:57:43+00:00",
+      "modified": "2026-12-08T16:57:50+00:00",
+      "title": "UK Government Demands Stronger Loot Box Protections for Children",
+      "slug": "uk-government-loot-box-protections-children-december-2026",
+      "url": "https://www.gamblee.com/articles/uk-government-loot-box-protections-children-december-2026/",
+      "excerpt": "The UK government has agreed a four-point plan with games industry body Ukie after research found shortcomings in existing safeguards for paid loot boxes.",
+      "verticals": [
+        "gambling"
+      ],
+      "geographies": [
+        "gb"
+      ],
+      "topics": [
+        "market-data-research",
+        "player-protection"
+      ],
+      "subjects": [],
+      "entities": [
+        "regulator-united-kingdom-gambling-commission"
+      ],
+      "channels": [
+        "channel-neutral"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 89853,
+      "date": "2026-12-08T16:57:00+00:00",
+      "modified": "2026-12-08T16:57:00+00:00",
+      "title": "UK Arcades and High Street Bingo Premises to Share Self-Exclusion Database",
+      "slug": "uk-arcades-high-street-bingo-shared-self-exclusion-database-2026",
+      "url": "https://www.gamblee.com/articles/uk-arcades-high-street-bingo-shared-self-exclusion-database-2026/",
+      "excerpt": "Bacta and Boomerang are developing a shared database to let customers self-exclude from adult gaming centres and high street bingo premises in their area through one request.",
+      "verticals": [
+        "bingo",
+        "gambling"
+      ],
+      "geographies": [
+        "gb"
+      ],
+      "topics": [
+        "responsible-gambling",
+        "self-exclusion"
+      ],
+      "subjects": [],
+      "entities": [
+        "regulator-united-kingdom-gambling-commission"
+      ],
+      "channels": [
+        "land-based"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
     {
       "id": 89832,
       "date": "2026-11-23T13:39:14+00:00",

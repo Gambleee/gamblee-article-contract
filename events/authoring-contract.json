@@ -1,13 +1,13 @@
 {
   "schema": "Gamblee Event Research JSON",
   "schema_version": "1.0",
-  "research_policy_revision": 20261104,
+  "research_policy_revision": 20261208,
   "compatible_schema_versions": [
     "1.0"
   ],
   "purpose": "Research scheduled competitive or playable gambling events and map verified facts into the Gamblee Event CPT while preserving the existing listing-card layout.",
   "routing": {
-    "event": "Scheduled competitive/playable campaigns: leaderboards, slot tournaments, races, poker freerolls, bingo tournaments and special scheduled bingo sessions. Poker: freerolls ONLY, never ordinary poker tournaments. Deposits do not change classification.",
+    "event": "Scheduled competitive/playable campaigns: leaderboards, slot tournaments, races, freerolls, tournament series, bingo tournaments and special scheduled bingo sessions. Deposits do not change classification.",
     "promotion": "Prize draws, raffles, giveaways, sweepstakes, random-winner competitions, missions/challenges, cashback, loyalty mechanics, prize wheels and mystery boxes remain Promotions even when time-limited or deposit-gated.",
     "bonus": "Direct deterministic signup/new-customer rewards, or direct deterministic rewards whose claim requires a fresh upfront deposit, remain Bonuses unless an Event or Promotion override applies."
   },
@@ -15,12 +15,13 @@
     "One event object represents one discrete scheduled campaign or recurring event series.",
     "Respect the existing Event listing card: headline prize pool/jackpot, entry badge, no more than three compact info rows, countdown/status and CTA.",
     "All Event cards show three fixed columns: Entry, Type and Prizes. card.entry must be selected from the four approved entry choices. Type is determined only by the single approved event_categories value. Prizes is derived from structured prize_pool or jackpot_amount, never AI-written card prose. card.rows and info_icon_set are forbidden in new Event research JSON.",
-    "Choose exactly one approved event_categories type. Vertical is separate (casino, betting, bingo, poker). Poker Events must use freerolls only. Bingo Tournament and Bingo Session require the bingo vertical. Unknown or unrepresentable types must be held for editorial review and omitted from import; never automatically create a new event category.",
+    "Choose exactly one approved event_categories type. Vertical is separate (casino, betting, bingo, poker). Poker Tournament Series requires the poker vertical; identify the verified multi-tournament campaign in evidence.notes. Freeroll means no entry fee. Bingo Tournament and Bingo Session require the bingo vertical. Unknown or unrepresentable types must be held for editorial review and omitted from import; never automatically create a new event category.",
     "Fixed and recurring Events must have exact, officially supported start_time and end_time. For recurring events those timestamps anchor the first actual occurrence and its duration; repeat_every and repeat_unit provide the repeat interval. A month name or generic weekly cadence cannot establish dates. Never invent schedule timestamps or claim LIVE without them. The schema cannot express a separate end date for an entire recurring series; do not represent bounded recurring campaigns as endless recurring events.",
     "Use limited_time only for fixed events with verified start_time and end_time. On-demand or recurring events must not claim Limited Time without a modelled campaign end. Existing undated events remain editable but are suppressed in ordinary public listings until dates are verified.",
     "Prefer first-party sources for event identity, primary prize and schedule. Current specific reliable secondary sources may clarify ancillary details. When eligible countries are unstated, use markets=[] and event-advertised currencies[] for normal inferred listing scope; no per-country proof gate. Only add explicit market codes supported by the operator; known exclusions override inference.",
     "One event record should cover all verified markets in markets[] when the same competition, schedule and qualification apply; do not clone per market alone.",
     "MARKETS AND CAMPAIGN IDENTITY: For NEW Bonus and Promotion research focus on approved GB, IE, CA, US and AU betting; out-of-scope records are historical and must not be retired by omission. BONUS v1.6 ONLY: one explicit supported market per Bonus, one independently substantiated currency, and one applicable set of qualification and wagering terms per offer. Closely related Bonus regional variants can share optional campaign_family_id, but must have distinct offer_key and bonus_id. No market=empty, GLOBAL Bonus or multi-currency Bonus import. A permitted brand market is a RESEARCH CANDIDATE, not proof that a campaign applies or that its conditions match another region. Verify first-party regional financial terms; if uncertain, mark research incomplete and avoid creating that Bonus. Never assume a UK 10x wagering term simply because the UKGC cap exists. PROMOTION v1.4 and EVENT: preserve their native grouping model (markets=[] when not operator-explicit and multiple advertised currencies when mechanics match). A denomination is not conclusive country evidence; distinguish GBP/GB, EUR/IE, CAD/CA, USD with operator context, and preserve CA/US province/state restrictions. Do not invent converted amounts, revise licences, override country exclusions or replace an existing ID without matching the exact regional variant.",
+    "Exclude ordinary standalone poker tournaments; cover a genuine tournament series as one campaign, not its individual tournaments.",
     "provider_group is optional and uses the provider taxonomy. When set, the event may cover that provider group; event_brand remains the CTA owner.",
     "Do not use Events for prize draws, giveaways or other random-winner campaigns merely because they have dates.",
     "Prefer current first-party evidence. Current specific secondary evidence may fill commercial mechanics when first-party material is unavailable or inaccessible.",
@@ -516,6 +517,10 @@
     {
       "slug": "freerolls",
       "name": "Freeroll"
+    },
+    {
+      "slug": "poker-tournament-series",
+      "name": "Poker Tournament Series"
     },
     {
       "slug": "bingo-tournaments",
@@ -3955,14 +3960,14 @@
     "evidence": {
       "primary_source_url": "https://operator.example/event",
       "terms_source_url": "https://operator.example/event-terms",
-      "source_checked_at": "2026-12-08T04:27:07+00:00",
+      "source_checked_at": "2026-12-08T17:00:08+00:00",
       "notes": null
     }
   },
   "root_shape": {
     "schema_version": "1.0",
     "brand_id": 123,
-    "researched_at": "2026-12-08T04:27:07+00:00",
+    "researched_at": "2026-12-08T17:00:08+00:00",
     "taxonomy_additions": {
       "event_category": [],
       "eligible_game": []

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.6",
-  "research_policy_revision": 20261122,
+  "research_policy_revision": 20261208,
   "compatible_schema_versions": [
     "1.0",
     "1.1",
@@ -24,6 +24,7 @@
     "ONE MARKET AND ONE CURRENCY per v1.6 Bonus record, with independent eligibility, amounts, wagering, sources and one stable offer_key. market must be a single targeted ISO country or subdivision (never empty/GLOBAL); currencies must contain exactly one code; included_countries must be empty. Related regional variants may share campaign_family_id but never share the same bonus_id or offer_key.",
     "MARKET-SPECIFIC RESEARCH: Work the approved Gamblee country/subdivision checklist, research each eligible brand-market offer independently, and preserve its actual offer currency. Approved brand availability and the exact operator denomination may establish a conservative target-market context, but do NOT claim the operator explicitly listed every market. Look for localized terms. If a regional reward or wagering rule cannot be substantiated, mark research incomplete and do not create that regional variant. Keep all unrelated historical posts unchanged. UKGC wagering must be checked against current official GB-specific terms; any apparent multiple >10x blocks import pending review, never automatically rewrite it to 10x.",
     "MARKETS AND CAMPAIGN IDENTITY: For NEW Bonus and Promotion research focus on approved GB, IE, CA, US and AU betting; out-of-scope records are historical and must not be retired by omission. BONUS v1.6 ONLY: one explicit supported market per Bonus, one independently substantiated currency, and one applicable set of qualification and wagering terms per offer. Closely related Bonus regional variants can share optional campaign_family_id, but must have distinct offer_key and bonus_id. No market=empty, GLOBAL Bonus or multi-currency Bonus import. A permitted brand market is a RESEARCH CANDIDATE, not proof that a campaign applies or that its conditions match another region. Verify first-party regional financial terms; if uncertain, mark research incomplete and avoid creating that Bonus. Never assume a UK 10x wagering term simply because the UKGC cap exists. PROMOTION v1.4 and EVENT: preserve their native grouping model (markets=[] when not operator-explicit and multiple advertised currencies when mechanics match). A denomination is not conclusive country evidence; distinguish GBP/GB, EUR/IE, CAD/CA, USD with operator context, and preserve CA/US province/state restrictions. Do not invent converted amounts, revise licences, override country exclusions or replace an existing ID without matching the exact regional variant.",
+    "Exclude ordinary standalone poker tournaments; cover a genuine tournament series as one campaign, not its individual tournaments.",
     "Offer titles use <Brand> <Market label> <Vertical> Offer • <Reward>, with full market labels such as United Kingdom and Canada, Alberta. The v1.6 market label is required because the variant is scoped. If the title would exceed 65 characters, omit <Vertical> first. Do not truncate verified reward text merely to retain the vertical label.",
     "Currencies use the canonical Bonus Offer ISO 4217 vocabulary. Each new Bonus v1.6 offer has exactly one currency and one explicitly scoped market; no GLOBAL/ROW combined offers.",
     "Related Bonus campaign variants can share an optional stable campaign_family_id, but must be separate records by market/currency. Do not merge GB/GBP and IE/EUR even if the initial promotional headline looks similar: terms, welcome limits and legal restrictions are evaluated independently.",
@@ -6635,7 +6636,7 @@
   "root_shape": {
     "schema_version": "1.6",
     "brand_id": 123,
-    "researched_at": "2026-12-08T04:27:06+00:00",
+    "researched_at": "2026-12-08T17:00:06+00:00",
     "taxonomy_additions": {
       "eligible_game": [],
       "excluded_payment_methods": [],

@@ -2,8 +2,97 @@
   "contract": "gamblee-article-coverage-index",
   "schema_version": 1,
   "source": "https://www.gamblee.com/wp-json/gamblee-core/v1/articles/coverage-index",
-  "total": 364,
+  "total": 367,
   "articles": [
+    {
+      "id": 89865,
+      "date": "2026-12-09T14:54:30+00:00",
+      "modified": "2026-12-09T14:54:30+00:00",
+      "title": "UK Lotteries Council Proposes Overhaul of Statutory Gambling Levy",
+      "slug": "uk-lotteries-council-proposes-gambling-levy-overhaul-december-2026",
+      "url": "https://www.gamblee.com/articles/uk-lotteries-council-proposes-gambling-levy-overhaul-december-2026/",
+      "excerpt": "The Lotteries Council wants Great Britain to link gambling levy rates to evidence of harm, charge operators on stakes and reduce society lottery contributions to zero.",
+      "verticals": [
+        "charity-lotteries"
+      ],
+      "geographies": [
+        "gb"
+      ],
+      "topics": [
+        "market-data-research",
+        "responsible-gambling",
+        "taxation"
+      ],
+      "subjects": [],
+      "entities": [
+        "regulator-united-kingdom-gambling-commission"
+      ],
+      "channels": [
+        "channel-neutral"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 89862,
+      "date": "2026-12-09T14:53:19+00:00",
+      "modified": "2026-12-09T14:53:19+00:00",
+      "title": "Former Conservative Consultant Pleads Guilty in UK Election Betting Case",
+      "slug": "paul-place-pleads-guilty-uk-election-betting-december-2026",
+      "url": "https://www.gamblee.com/articles/paul-place-pleads-guilty-uk-election-betting-december-2026/",
+      "excerpt": "Paul Place admitted a cheating offence on 8 December over bets on the 2024 UK general election date. He is due to be sentenced alongside Craig Williams in January 2027.",
+      "verticals": [
+        "betting"
+      ],
+      "geographies": [
+        "gb"
+      ],
+      "topics": [
+        "cheating",
+        "enforcement",
+        "litigation"
+      ],
+      "subjects": [],
+      "entities": [
+        "regulator-united-kingdom-gambling-commission"
+      ],
+      "channels": [
+        "channel-neutral"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 89859,
+      "date": "2026-12-09T14:49:24+00:00",
+      "modified": "2026-12-09T14:49:24+00:00",
+      "title": "Stake.us to Stop Accepting New Registrations Nationwide From 11 December",
+      "slug": "stake-us-nationwide-registration-freeze-december-2026",
+      "url": "https://www.gamblee.com/articles/stake-us-nationwide-registration-freeze-december-2026/",
+      "excerpt": "Stake has confirmed a US-wide halt to new Stake.us registrations from 11 December 2026. The company has not confirmed a full closure or what will happen to existing accounts.",
+      "verticals": [
+        "sweepstakes-casino"
+      ],
+      "geographies": [
+        "us"
+      ],
+      "topics": [
+        "market-exit-closure",
+        "regulation-law"
+      ],
+      "subjects": [],
+      "entities": [
+        "other-stake"
+      ],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
     {
       "id": 89856,
       "date": "2026-12-08T16:57:43+00:00",

@@ -2,8 +2,154 @@
   "contract": "gamblee-article-coverage-index",
   "schema_version": 1,
   "source": "https://www.gamblee.com/wp-json/gamblee-core/v1/articles/coverage-index",
-  "total": 367,
+  "total": 372,
   "articles": [
+    {
+      "id": 89944,
+      "date": "2026-12-12T10:38:19+00:00",
+      "modified": "2026-12-12T10:38:19+00:00",
+      "title": "IG Group Completes Acquisition of US Prediction Markets Operator Underdog",
+      "slug": "ig-group-completes-underdog-acquisition-december-2026",
+      "url": "https://www.gamblee.com/articles/ig-group-completes-underdog-acquisition-december-2026/",
+      "excerpt": "IG Group completed its acquisition of Underdog on 9 December and issued 24.1 million new shares as part of a transaction announced at up to approximately US$1.3 billion.",
+      "verticals": [
+        "fantasy-sports",
+        "prediction-markets"
+      ],
+      "geographies": [
+        "gb",
+        "us"
+      ],
+      "topics": [
+        "industry-structure",
+        "mergers-acquisitions"
+      ],
+      "subjects": [],
+      "entities": [
+        "other-underdog"
+      ],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 89941,
+      "date": "2026-12-12T10:37:39+00:00",
+      "modified": "2026-12-12T10:37:39+00:00",
+      "title": "JPMorgan Report Reviews Financial and Social Risks of Legalised Sports Betting",
+      "slug": "jpmorgan-sports-betting-financial-social-harms-report-2026",
+      "url": "https://www.gamblee.com/articles/jpmorgan-sports-betting-financial-social-harms-report-2026/",
+      "excerpt": "A JPMorgan Asset Management report reviews 11 studies linking US online sports betting legalisation to adverse financial and social outcomes, while cautioning against direct causal conclusions.",
+      "verticals": [
+        "prediction-markets",
+        "sports-betting"
+      ],
+      "geographies": [
+        "us"
+      ],
+      "topics": [
+        "affordability",
+        "market-data-research",
+        "responsible-gambling"
+      ],
+      "subjects": [],
+      "entities": [],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 89938,
+      "date": "2026-12-12T10:36:57+00:00",
+      "modified": "2026-12-12T10:36:57+00:00",
+      "title": "Malta Gaming Authority Flags Three EU Anti-Money Laundering Consultations",
+      "slug": "malta-gaming-authority-amla-consultations-december-2026",
+      "url": "https://www.gamblee.com/articles/malta-gaming-authority-amla-consultations-december-2026/",
+      "excerpt": "Malta’s gambling regulator has highlighted EU consultations on cross-border supervision, financial penalties and outsourcing of anti-money laundering functions, with deadlines in December and February.",
+      "verticals": [
+        "gambling"
+      ],
+      "geographies": [
+        "mt"
+      ],
+      "topics": [
+        "aml-kyc"
+      ],
+      "subjects": [],
+      "entities": [
+        "regulator-malta-gaming-authority"
+      ],
+      "channels": [
+        "channel-neutral"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 89935,
+      "date": "2026-12-12T10:35:30+00:00",
+      "modified": "2026-12-12T10:35:30+00:00",
+      "title": "Flutter Moves Paddy Power Bingo and Sky Bingo Onto tombola’s Platform",
+      "slug": "paddy-power-sky-bingo-tombola-platform-migration-2026",
+      "url": "https://www.gamblee.com/articles/paddy-power-sky-bingo-tombola-platform-migration-2026/",
+      "excerpt": "Flutter has completed the migration of Paddy Power Bingo and Sky Bingo to tombola’s shared UK and Ireland network, consolidating technology and player liquidity.",
+      "verticals": [
+        "bingo"
+      ],
+      "geographies": [
+        "gb",
+        "ie"
+      ],
+      "topics": [
+        "industry-structure",
+        "platform-migration"
+      ],
+      "subjects": [],
+      "entities": [],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 89932,
+      "date": "2026-12-12T10:33:14+00:00",
+      "modified": "2026-12-12T10:33:14+00:00",
+      "title": "Australian Court Orders Entain to Pay A$185 Million for AML Failures",
+      "slug": "entain-australia-185-million-aml-penalty-december-2026",
+      "url": "https://www.gamblee.com/articles/entain-australia-185-million-aml-penalty-december-2026/",
+      "excerpt": "Australia’s Federal Court has ordered Entain’s Australian subsidiary to pay A$185 million plus A$7.35 million in costs following admitted anti-money laundering failures.",
+      "verticals": [
+        "sports-betting"
+      ],
+      "geographies": [
+        "au"
+      ],
+      "topics": [
+        "aml-kyc",
+        "enforcement",
+        "litigation"
+      ],
+      "subjects": [],
+      "entities": [
+        "company-entain-plc"
+      ],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
     {
       "id": 89865,
       "date": "2026-12-09T14:54:30+00:00",

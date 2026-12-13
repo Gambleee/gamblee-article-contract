@@ -2,8 +2,128 @@
   "contract": "gamblee-article-coverage-index",
   "schema_version": 1,
   "source": "https://www.gamblee.com/wp-json/gamblee-core/v1/articles/coverage-index",
-  "total": 372,
+  "total": 376,
   "articles": [
+    {
+      "id": 89969,
+      "date": "2026-12-13T12:37:56+00:00",
+      "modified": "2026-12-13T12:37:56+00:00",
+      "title": "BetBlocker Survey Finds Nearly Four in Ten Unlicensed Gambling Users Skip Licence Checks",
+      "slug": "betblocker-survey-unlicensed-gambling-licence-checks-2026",
+      "url": "https://www.gamblee.com/articles/betblocker-survey-unlicensed-gambling-licence-checks-2026/",
+      "excerpt": "A survey of 783 BetBlocker users in Great Britain found that nearly 40% did not check gambling licences and 13.4% did not know how to do so.",
+      "verticals": [
+        "gambling"
+      ],
+      "geographies": [
+        "gb"
+      ],
+      "topics": [
+        "illegal-gambling",
+        "licensing",
+        "market-data-research",
+        "self-exclusion"
+      ],
+      "subjects": [],
+      "entities": [
+        "regulator-united-kingdom-gambling-commission"
+      ],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 89966,
+      "date": "2026-12-13T12:36:42+00:00",
+      "modified": "2026-12-13T12:36:42+00:00",
+      "title": "Former UFC Fighters Face Federal Charges in Alleged Fight-Fixing Scheme",
+      "slug": "ufc-fighters-federal-fight-fixing-betting-charges-december-2026",
+      "url": "https://www.gamblee.com/articles/ufc-fighters-federal-fight-fixing-betting-charges-december-2026/",
+      "excerpt": "A federal indictment unsealed in Brooklyn names three former UFC fighters and two alleged bookmakers. A fourth fighter faces a separate related case.",
+      "verticals": [
+        "sports-betting"
+      ],
+      "geographies": [
+        "us"
+      ],
+      "topics": [
+        "fraud",
+        "litigation",
+        "match-fixing"
+      ],
+      "subjects": [
+        "mma"
+      ],
+      "entities": [],
+      "channels": [
+        "channel-neutral"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 89963,
+      "date": "2026-12-13T12:34:24+00:00",
+      "modified": "2026-12-13T12:35:10+00:00",
+      "title": "LeoVegas Retires Royal Panda Brand as Ontario Casino Closes",
+      "slug": "leovegas-retires-royal-panda-ontario-casino-december-2026",
+      "url": "https://www.gamblee.com/articles/leovegas-retires-royal-panda-ontario-casino-december-2026/",
+      "excerpt": "Royal Panda closed in Ontario on 9 December as LeoVegas retires the brand across its remaining markets. The flagship LeoVegas site remains active in Ontario.",
+      "verticals": [
+        "casino"
+      ],
+      "geographies": [
+        "ca-on",
+        "global"
+      ],
+      "topics": [
+        "industry-structure",
+        "market-exit-closure"
+      ],
+      "subjects": [],
+      "entities": [
+        "other-mgm-resorts"
+      ],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 89960,
+      "date": "2026-12-13T12:32:27+00:00",
+      "modified": "2026-12-13T12:32:27+00:00",
+      "title": "UK Prize Draw Code Faces Compliance Review After 55 Signatory Names Removed",
+      "slug": "uk-prize-draw-code-compliance-review-signatories-2026",
+      "url": "https://www.gamblee.com/articles/uk-prize-draw-code-compliance-review-signatories-2026/",
+      "excerpt": "The UK government is reviewing compliance with its voluntary prize draw code, following an October update that removed 55 names from the signatory list.",
+      "verticals": [
+        "gambling"
+      ],
+      "geographies": [
+        "gb"
+      ],
+      "topics": [
+        "player-protection",
+        "regulation-law"
+      ],
+      "subjects": [
+        "promotion_type-prize-draw"
+      ],
+      "entities": [],
+      "channels": [
+        "channel-neutral"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
     {
       "id": 89944,
       "date": "2026-12-12T10:38:19+00:00",

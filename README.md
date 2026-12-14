@@ -64,3 +64,12 @@ Bonus, Promotion and Event research each have a public contract namespace:
 External assistants should read these GitHub files rather than using WPVibe to inspect offer schemas. WordPress/WPVibe remains the authenticated write path for validation/import and site administration.
 
 The scheduled snapshot workflow refreshes all three offer contracts from their public WordPress REST routes every three hours. If one route is temporarily unavailable, the last good GitHub snapshot is retained.
+
+### Which Offer JSON goes where?
+
+- **Standalone Bonus v1.6** — native `offers[]`, `bonus_reconciliation[]` and other Bonus contract keys. In Core **1.85.06+**, upload/paste in **Casino editor → Research JSON Import → Offers**, then **Check campaigns** and explicitly **Import approved campaigns**. The Bonus validator remains authoritative.
+- **Standalone Promotion v1.4** — native `promotions[]` and `promotion_reconciliation[]`. In Core **1.85.06+**, use the same Offers panel; it routes to the Promotion validator.
+- **Combined Casino research response** — a transport envelope with `bonus` (native v1.6 object or null), `promotion` (native v1.4 object or null), `coverage`, and `geo_changes`. The latter two are not passed into the native importers; geo changes require separate authorization.
+- **Event research** — only the standalone Event importer; never mix a non-null Event into a combined Bonus/Promotion response.
+
+These workflows depend on the indicated Core version being **installed**, not merely available in a ZIP. File selection never saves or publishes; validator preflight and a separate explicit import action are required. If a live importer rejects a document, check its current native contract and error details rather than silently reshaping a valid canonical JSON file.

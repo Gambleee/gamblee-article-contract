@@ -21,3 +21,13 @@ The WordPress source route is:
 GitHub stores a public snapshot so assistants do not need a WordPress login or WPVibe connection. The repository's scheduled sync refreshes the snapshot when the public endpoint is available. If the endpoint is temporarily unavailable, the last good GitHub snapshot is retained.
 
 For authoring/research, prefer this GitHub snapshot. Use WordPress/WPVibe only for authenticated validation/import or site administration.
+
+## Casino editor import destination (Core 1.85.06+)
+
+A complete standalone Bonus Research JSON file is **not** a combined Bonus/Promotion envelope. Keep its native root keys: `schema_version: "1.6"`, `brand_id`, `researched_at`, `taxonomy_additions`, `brand_availability_changes`, `offers[]`, `bonus_reconciliation[]`, and `schema_gaps[]`. Follow the linked authoring contract for all nested fields and supported types.
+
+With Gamblee Core **1.85.06 or newer installed**, use **WordPress → edit Casino → Research JSON Import → Offers → Upload research JSON**, or paste the complete file contents. The combined screen recognizes standalone Bonus v1.6 and routes it to the native Bonus validator. Click **Check campaigns**, inspect all holds and errors, and only then explicitly click **Import approved campaigns**. A file selection never imports data.
+
+The combined research prompt still produces `{ "bonus": {…}, "promotion": null, "coverage": {…}, "geo_changes": {…} }`. This is a **transport envelope**, not the native Bonus schema. A standalone Bonus file does not establish that every target market was researched; the UI warns when a coverage report is absent.
+
+On older Core releases, the combined screen can reject standalone Bonus JSON or incorrectly require v1.5. Use the original individual Bonus importer until Core 1.85.06 is installed. Always defer to the actual live WordPress validator; never rewrite or drop fields merely to bypass it.

@@ -2,8 +2,163 @@
   "contract": "gamblee-article-coverage-index",
   "schema_version": 1,
   "source": "https://www.gamblee.com/wp-json/gamblee-core/v1/articles/coverage-index",
-  "total": 376,
+  "total": 381,
   "articles": [
+    {
+      "id": 89984,
+      "date": "2026-12-14T15:38:04+00:00",
+      "modified": "2026-12-14T15:38:04+00:00",
+      "title": "Czech Gambling Industry Opposes Potential Tax Increases and One-Koruna Betting Levy",
+      "slug": "czech-gambling-tax-review-one-koruna-betting-levy-december-2026",
+      "url": "https://www.gamblee.com/articles/czech-gambling-tax-review-one-koruna-betting-levy-december-2026/",
+      "excerpt": "Czech bookmakers and sports representatives oppose possible gambling tax increases and a proposed one-koruna charge per betting ticket, citing illegal-market and sponsorship concerns.",
+      "verticals": [
+        "casino",
+        "gambling",
+        "lottery",
+        "sports-betting"
+      ],
+      "geographies": [
+        "cz"
+      ],
+      "topics": [
+        "illegal-gambling",
+        "sponsorship",
+        "taxation"
+      ],
+      "subjects": [],
+      "entities": [],
+      "channels": [
+        "channel-neutral"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 89981,
+      "date": "2026-12-14T15:33:21+00:00",
+      "modified": "2026-12-14T15:33:56+00:00",
+      "title": "Buenos Aires City Bill Proposes Ban on Gambling Advertising, Sponsorship and Bonuses",
+      "slug": "buenos-aires-city-gambling-advertising-sponsorship-bonus-ban-bill-2026",
+      "url": "https://www.gamblee.com/articles/buenos-aires-city-gambling-advertising-sponsorship-bonus-ban-bill-2026/",
+      "excerpt": "A Buenos Aires city bill would ban most gambling advertising and player incentives, tighten account controls and introduce a 3% contribution on gross online gambling revenue.",
+      "verticals": [
+        "casino",
+        "gambling",
+        "sports-betting"
+      ],
+      "geographies": [
+        "ar"
+      ],
+      "topics": [
+        "advertising-rules",
+        "bonuses-offers",
+        "legislation",
+        "player-protection",
+        "sponsorship"
+      ],
+      "subjects": [],
+      "entities": [
+        "other-buenos-aires"
+      ],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 89978,
+      "date": "2026-12-14T15:24:36+00:00",
+      "modified": "2026-12-14T15:24:36+00:00",
+      "title": "Spain Links Gambling Ad Restrictions to 58&#37; Fewer New Accounts Than Projected",
+      "slug": "spain-dgoj-gambling-advertising-new-accounts-58-percent-2026",
+      "url": "https://www.gamblee.com/articles/spain-dgoj-gambling-advertising-new-accounts-58-percent-2026/",
+      "excerpt": "Spain’s DGOJ estimates that advertising restrictions reduced the monthly flow of new gambling accounts by around 58% compared with a modelled scenario without the rules.",
+      "verticals": [
+        "gambling"
+      ],
+      "geographies": [
+        "es"
+      ],
+      "topics": [
+        "advertising-rules",
+        "market-data-research",
+        "player-protection"
+      ],
+      "subjects": [],
+      "entities": [
+        "regulator-direccion-general-de-ordenacion-del-juego-dgoj"
+      ],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 89975,
+      "date": "2026-12-14T15:22:53+00:00",
+      "modified": "2026-12-14T15:22:53+00:00",
+      "title": "Australia Tightens BetStop Rules With Penalties of Up to A$273,000 Per Bet",
+      "slug": "australia-betstop-self-exclusion-compliance-january-2027",
+      "url": "https://www.gamblee.com/articles/australia-betstop-self-exclusion-compliance-january-2027/",
+      "excerpt": "ACMA has detailed new BetStop obligations from 1 January 2027, including per-bet enforcement, mandatory account closure and wider restrictions on customer contact.",
+      "verticals": [
+        "sports-betting"
+      ],
+      "geographies": [
+        "au"
+      ],
+      "topics": [
+        "enforcement",
+        "responsible-gambling",
+        "self-exclusion"
+      ],
+      "subjects": [],
+      "entities": [],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 89972,
+      "date": "2026-12-14T15:21:08+00:00",
+      "modified": "2026-12-14T15:21:08+00:00",
+      "title": "Winvia Agrees €185.4 Million Sale of Romanian Gambling Business to Focus on UK Prize Draws",
+      "slug": "winvia-romanian-gambling-business-sale-185-million-2026",
+      "url": "https://www.gamblee.com/articles/winvia-romanian-gambling-business-sale-185-million-2026/",
+      "excerpt": "Winvia Entertainment has agreed a €185.4 million sale of its Romanian online gambling operation to EMMA Capital-backed buyers, with completion expected in early 2027.",
+      "verticals": [
+        "casino",
+        "gambling"
+      ],
+      "geographies": [
+        "gb",
+        "ro"
+      ],
+      "topics": [
+        "industry-structure",
+        "market-exit-closure",
+        "mergers-acquisitions"
+      ],
+      "subjects": [
+        "promotion_type-prize-draw"
+      ],
+      "entities": [],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
     {
       "id": 89969,
       "date": "2026-12-13T12:37:56+00:00",

@@ -2,7 +2,7 @@
 
 Public, read-only snapshot for external AI assistants researching Gamblee Promotion JSON.
 
-- Prefer this GitHub snapshot for research.
+- Read the [authoring contract](authoring-contract.json) and this README before researching. For each research or repair task, retrieve the latest applicable authoring contract and READMEs (this repository's root README and the relevant namespace README) from the current default branch. Use the GitHub snapshot first; use the corresponding read-only WordPress REST contract route only if the GitHub snapshot is unavailable or demonstrably outdated. Use WPVibe for authenticated Gamblee record lookups and importer validation, and for imports only when explicitly authorized by the user. The live native importer remains authoritative for validation.
 - Scheduled competitive/playable tournaments, leaderboards, races and freerolls route to Event JSON.
 - Prize draws, raffles, giveaways, mystery boxes, wheels, cashback, loyalty and non-competitive missions remain Promotions.
 - The WordPress source route is `/wp-json/gamblee-core/v1/promotions/authoring-contract`.

@@ -20,7 +20,7 @@ The WordPress source route is:
 
 GitHub stores a public snapshot so assistants do not need a WordPress login or WPVibe connection. The repository's scheduled sync refreshes the snapshot when the public endpoint is available. If the endpoint is temporarily unavailable, the last good GitHub snapshot is retained.
 
-For authoring/research, prefer this GitHub snapshot. Use WordPress/WPVibe only for authenticated validation/import or site administration.
+For each research or repair task, retrieve the latest applicable authoring contract and READMEs (this repository's root README and the relevant namespace README) from the current default branch. Use the GitHub snapshot first; use the corresponding read-only WordPress REST contract route only if the GitHub snapshot is unavailable or demonstrably outdated. Use WPVibe for authenticated Gamblee record lookups and importer validation, and for imports only when explicitly authorized by the user. The live native importer remains authoritative for validation.
 
 ## Casino editor import destination (Core 1.85.06+)
 

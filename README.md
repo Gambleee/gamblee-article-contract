@@ -65,6 +65,10 @@ For each research or repair task, retrieve the latest applicable authoring contr
 
 The scheduled snapshot workflow refreshes all three offer contracts from their public WordPress REST routes every three hours. If one route is temporarily unavailable, the last good GitHub snapshot is retained.
 
+### Research market priorities
+
+**Default research priority (Core 1.85.39+, policy revision 20261216):** GB (UK), IE, CA and US, including supported Canadian/US subdivisions, subject to actual brand eligibility. AU, NZ and ZA are secondary: research them only when explicitly requested and permitted by the applicable native contract. Preserve existing records; do not retire them by omission or infer an availability restriction from their lower priority. This is editorial scope only, not a change to supported market/currency vocabularies, native importer validation or public listings. If an older synchronized snapshot still names AU as a default priority, follow this updated research-scope guidance while preserving the native schema and validation rules.
+
 ### Which Offer JSON goes where?
 
 - **Standalone Bonus v1.6** — native `offers[]`, `bonus_reconciliation[]` and other Bonus contract keys. In Core **1.85.06+**, upload/paste in **Casino editor → Research JSON Import → Offers**, then **Check campaigns** and explicitly **Import approved campaigns**. The Bonus validator remains authoritative.

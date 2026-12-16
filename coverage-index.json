@@ -2,8 +2,105 @@
   "contract": "gamblee-article-coverage-index",
   "schema_version": 1,
   "source": "https://www.gamblee.com/wp-json/gamblee-core/v1/articles/coverage-index",
-  "total": 381,
+  "total": 384,
   "articles": [
+    {
+      "id": 89994,
+      "date": "2026-12-16T17:13:58+00:00",
+      "modified": "2026-12-16T17:13:58+00:00",
+      "title": "Genting Targets October 2027 Opening for £40 Million London Trocadero Casino",
+      "slug": "genting-london-trocadero-casino-40-million-october-2027-opening",
+      "url": "https://www.gamblee.com/articles/genting-london-trocadero-casino-40-million-october-2027-opening/",
+      "excerpt": "Genting Casinos plans to open a 37,000 sq ft casino and entertainment venue at London’s Trocadero in October 2027, with investment of £40 million and more than 350 projected jobs.",
+      "verticals": [
+        "casino"
+      ],
+      "geographies": [
+        "gb"
+      ],
+      "topics": [
+        "licensing",
+        "market-entry",
+        "product-launch"
+      ],
+      "subjects": [],
+      "entities": [],
+      "channels": [
+        "land-based"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 89991,
+      "date": "2026-12-16T17:12:35+00:00",
+      "modified": "2026-12-16T17:12:35+00:00",
+      "title": "Gibraltar Court Sanctions Bally’s Intralot Takeover of Evoke Ahead of January Completion",
+      "slug": "gibraltar-court-sanctions-ballys-intralot-evoke-takeover-december-2026",
+      "url": "https://www.gamblee.com/articles/gibraltar-court-sanctions-ballys-intralot-evoke-takeover-december-2026/",
+      "excerpt": "Evoke and Bally’s Intralot announced on 14 December that the Supreme Court of Gibraltar sanctioned their acquisition scheme, with completion expected on 1 January 2027.",
+      "verticals": [
+        "casino",
+        "gambling",
+        "poker",
+        "sports-betting"
+      ],
+      "geographies": [
+        "gb",
+        "gi"
+      ],
+      "topics": [
+        "mergers-acquisitions",
+        "ownership"
+      ],
+      "subjects": [],
+      "entities": [
+        "brand-888casino",
+        "brand-888poker",
+        "brand-william-hill",
+        "company-ballys-corporation",
+        "company-ballys-intralot-s-a",
+        "company-evoke-plc"
+      ],
+      "channels": [
+        "hybrid"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 89988,
+      "date": "2026-12-16T17:11:22+00:00",
+      "modified": "2026-12-16T17:11:30+00:00",
+      "title": "24 US States Sue CFTC to Block Prediction Market Public Interest Rule",
+      "slug": "24-us-states-sue-cftc-prediction-markets-public-interest-rule-2026",
+      "url": "https://www.gamblee.com/articles/24-us-states-sue-cftc-prediction-markets-public-interest-rule-2026/",
+      "excerpt": "A coalition of 24 US states has sued the CFTC and its chairman, challenging the agency's final rule on event contracts before its scheduled February 2027 commencement.",
+      "verticals": [
+        "prediction-markets",
+        "sports-betting"
+      ],
+      "geographies": [
+        "us"
+      ],
+      "topics": [
+        "litigation",
+        "player-protection"
+      ],
+      "subjects": [],
+      "entities": [
+        "government-cftc",
+        "other-kalshi"
+      ],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
     {
       "id": 89984,
       "date": "2026-12-14T15:38:04+00:00",

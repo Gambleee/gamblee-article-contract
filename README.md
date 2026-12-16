@@ -44,7 +44,7 @@ WordPress source routes:
 
 The coverage route is paginated and exposes only public metadata for published `news` posts. The GitHub sync combines all pages into one stable `coverage-index.json` snapshot.
 
-If the importer rejects a slug or field, stop and check the latest synchronized contract/vocabulary rather than bypassing importer validation. If a sync workflow is failing, WordPress remains authoritative until the snapshot is healthy again.
+If the importer rejects a slug or field, stop and check the latest synchronized contract/vocabulary rather than bypassing importer validation. Use the public WordPress REST source only if the corresponding GitHub snapshot is unavailable or demonstrably outdated; a failed sync alone does not invalidate a still-current snapshot.
 
 ## Security and performance
 
@@ -61,7 +61,7 @@ Bonus, Promotion and Event research each have a public contract namespace:
 - [Promotion Research authoring contract](promotions/authoring-contract.json) · [instructions](promotions/README.md)
 - [Event Research authoring contract](events/authoring-contract.json) · [instructions](events/README.md)
 
-External assistants should read these GitHub files rather than using WPVibe to inspect offer schemas. WordPress/WPVibe remains the authenticated write path for validation/import and site administration.
+For each research or repair task, retrieve the latest applicable authoring contract and READMEs (this repository's root README and the relevant namespace README) from the current default branch. Use the GitHub snapshot first; use the corresponding read-only WordPress REST contract route only if the GitHub snapshot is unavailable or demonstrably outdated. Use WPVibe for authenticated Gamblee record lookups and importer validation, and for imports only when explicitly authorized by the user. The live native importer remains authoritative for validation. Retrieve large contracts in bounded sections if needed; a truncated tool response does not itself mean a GitHub snapshot is outdated.
 
 The scheduled snapshot workflow refreshes all three offer contracts from their public WordPress REST routes every three hours. If one route is temporarily unavailable, the last good GitHub snapshot is retained.
 

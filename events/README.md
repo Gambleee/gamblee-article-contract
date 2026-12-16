@@ -2,7 +2,7 @@
 
 Public, read-only snapshot for external AI assistants researching Gamblee Event JSON.
 
-- Prefer this GitHub snapshot for research.
+- Read the [authoring contract](authoring-contract.json) and this README before researching. For each research or repair task, retrieve the latest applicable authoring contract and READMEs (this repository's root README and the relevant namespace README) from the current default branch. Use the GitHub snapshot first; use the corresponding read-only WordPress REST contract route only if the GitHub snapshot is unavailable or demonstrably outdated. Use WPVibe for authenticated Gamblee record lookups and importer validation, and for imports only when explicitly authorized by the user. The live native importer remains authoritative for validation.
 - Event covers slot/casino tournaments, freerolls, leaderboards, races and similar scheduled competitive/playable campaigns.
 - Exclude ordinary standalone poker tournaments; cover a genuine tournament series as one campaign, not its individual tournaments.
 - Prize draws/giveaways remain Promotions.

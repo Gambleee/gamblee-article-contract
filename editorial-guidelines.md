@@ -49,3 +49,9 @@ These rules apply to every Gamblee news Article prepared using `authoring-contra
 6. Validate the complete `article.json` against the current schema and check ZIP root contents/image filename. Never publish directly.
 
 When this guide and the machine authoring contract conflict on file structure, fields, or canonical values, follow the machine contract.
+
+## Required subject and entity classification
+
+Before authoring, consult the latest canonical subjects and entities vocabularies. Include every directly relevant existing subject and entity slug in context.subjects and context.entities. Search both vocabularies even for general news; Article Tags and topics are not substitutes. Empty arrays are valid only when lookup finds no directly relevant canonical term. Never invent terms or attach incidental or generic classifications merely to fill a field.
+
+Use [canonical subjects](vocabulary/subjects.json) and [canonical entities](vocabulary/entities.json). Review the classifications before delivery so articles can appear on the corresponding comparison pages.

@@ -2,8 +2,172 @@
   "contract": "gamblee-article-coverage-index",
   "schema_version": 1,
   "source": "https://www.gamblee.com/wp-json/gamblee-core/v1/articles/coverage-index",
-  "total": 393,
+  "total": 398,
   "articles": [
+    {
+      "id": 90117,
+      "date": "2026-12-17T19:36:54+00:00",
+      "modified": "2026-12-17T19:36:54+00:00",
+      "title": "Betway and SunBet Establish South African Betting Industry Body",
+      "slug": "south-africa-betway-sunbet-bibsa-betting-industry-body-december-2026",
+      "url": "https://www.gamblee.com/articles/south-africa-betway-sunbet-bibsa-betting-industry-body-december-2026/",
+      "excerpt": "Betway and SunBet have established a non-profit betting industry organisation in South Africa, with illegal gambling and consumer protection among its priorities.",
+      "verticals": [
+        "gambling",
+        "sports-betting"
+      ],
+      "geographies": [
+        "za"
+      ],
+      "topics": [
+        "illegal-gambling",
+        "industry-structure",
+        "responsible-gambling"
+      ],
+      "subjects": [],
+      "entities": [
+        "brand-betway",
+        "regulator-national-gambling-board-of-south-africa"
+      ],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90114,
+      "date": "2026-12-17T19:36:27+00:00",
+      "modified": "2026-12-17T19:36:27+00:00",
+      "title": "Virginia Governor Proposes Restrictions on AI-Driven Gambling Marketing",
+      "slug": "virginia-ai-algorithm-gambling-marketing-ban-proposal-december-2026",
+      "url": "https://www.gamblee.com/articles/virginia-ai-algorithm-gambling-marketing-ban-proposal-december-2026/",
+      "excerpt": "Virginia Governor Abigail Spanberger has proposed restrictions on the use of artificial intelligence and algorithms to target vulnerable gambling customers as part of her 2027 legislative agenda.",
+      "verticals": [
+        "gambling",
+        "sports-betting"
+      ],
+      "geographies": [
+        "us-va"
+      ],
+      "topics": [
+        "advertising-rules",
+        "ai-automation",
+        "legislation",
+        "player-protection"
+      ],
+      "subjects": [],
+      "entities": [],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90111,
+      "date": "2026-12-17T19:35:51+00:00",
+      "modified": "2026-12-17T19:35:51+00:00",
+      "title": "Polymarket Agrees C$825,000 Ontario Settlement and Three-Month Ban Extension",
+      "slug": "polymarket-ontario-825000-settlement-marketing-ban-extension-december-2026",
+      "url": "https://www.gamblee.com/articles/polymarket-ontario-825000-settlement-marketing-ban-extension-december-2026/",
+      "excerpt": "Ontario's securities tribunal approved a C$825,000 no-contest settlement with Polymarket's operators over alleged promotional breaches, extending restrictions to July 2027.",
+      "verticals": [
+        "betting",
+        "gambling"
+      ],
+      "geographies": [
+        "ca-on"
+      ],
+      "topics": [
+        "advertising-rules",
+        "enforcement"
+      ],
+      "subjects": [],
+      "entities": [
+        "other-polymarket"
+      ],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90108,
+      "date": "2026-12-17T19:35:07+00:00",
+      "modified": "2026-12-17T19:35:07+00:00",
+      "title": "Brazil Betting Ban Projected to Cost US$2.08 Billion in Tax Revenue Through 2028",
+      "slug": "brazil-betting-ban-projected-tax-revenue-loss-2-08-billion-december-2026",
+      "url": "https://www.gamblee.com/articles/brazil-betting-ban-projected-tax-revenue-loss-2-08-billion-december-2026/",
+      "excerpt": "A new Gambling Intel briefing highlights Brazil's projected tax losses and estimates that unregulated operators captured 74% of online gambling revenue in October.",
+      "verticals": [
+        "casino",
+        "gambling",
+        "sports-betting"
+      ],
+      "geographies": [
+        "br"
+      ],
+      "topics": [
+        "illegal-gambling",
+        "legislation",
+        "market-data-research",
+        "taxation"
+      ],
+      "subjects": [],
+      "entities": [],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90105,
+      "date": "2026-12-17T19:33:35+00:00",
+      "modified": "2026-12-17T19:33:35+00:00",
+      "title": "Canadian Lotteries Sue bet365, TSN and Worldpay Over Alleged Unauthorized Gambling",
+      "slug": "canadian-lotteries-sue-bet365-tsn-worldpay-manitoba-december-2026",
+      "url": "https://www.gamblee.com/articles/canadian-lotteries-sue-bet365-tsn-worldpay-manitoba-december-2026/",
+      "excerpt": "Four provincial lottery corporations and their industry alliance are seeking court orders against bet365 and its advertising and payment partners in seven Canadian provinces.",
+      "verticals": [
+        "casino",
+        "gambling",
+        "lottery",
+        "sports-betting"
+      ],
+      "geographies": [
+        "ca",
+        "ca-bc",
+        "ca-mb",
+        "ca-nb",
+        "ca-nl",
+        "ca-ns",
+        "ca-pe",
+        "ca-qc"
+      ],
+      "topics": [
+        "advertising-rules",
+        "illegal-gambling",
+        "litigation",
+        "payments"
+      ],
+      "subjects": [],
+      "entities": [
+        "brand-bet365"
+      ],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
     {
       "id": 90023,
       "date": "2026-12-16T20:10:34+00:00",

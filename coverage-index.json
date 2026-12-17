@@ -2,8 +2,284 @@
   "contract": "gamblee-article-coverage-index",
   "schema_version": 1,
   "source": "https://www.gamblee.com/wp-json/gamblee-core/v1/articles/coverage-index",
-  "total": 384,
+  "total": 393,
   "articles": [
+    {
+      "id": 90023,
+      "date": "2026-12-16T20:10:34+00:00",
+      "modified": "2026-12-16T20:10:34+00:00",
+      "title": "Playtech and Pragmatic Play Lead bet365&#8217;s November Slot Rankings in Canada",
+      "slug": "bet365-november-slots-rankings-ontario-alberta-playtech-pragmatic-play-2026",
+      "url": "https://www.gamblee.com/articles/bet365-november-slots-rankings-ontario-alberta-playtech-pragmatic-play-2026/",
+      "excerpt": "bet365's November rankings put Playtech first in Alberta and Pragmatic Play in the top two positions in Ontario.",
+      "verticals": [
+        "slots"
+      ],
+      "geographies": [
+        "ca",
+        "ca-ab",
+        "ca-on"
+      ],
+      "topics": [
+        "market-data-research",
+        "software-supplier"
+      ],
+      "subjects": [],
+      "entities": [
+        "brand-bet365",
+        "provider-playtech",
+        "provider-pragmatic-play"
+      ],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90020,
+      "date": "2026-12-16T20:09:55+00:00",
+      "modified": "2026-12-16T20:09:55+00:00",
+      "title": "Ontario Offshore Gambling Share Returns to 21.3&#37; in Blask Revenue Model",
+      "slug": "ontario-offshore-gambling-projected-revenue-share-november-2026",
+      "url": "https://www.gamblee.com/articles/ontario-offshore-gambling-projected-revenue-share-november-2026/",
+      "excerpt": "Blask's November data puts offshore operators at 21.3% of Ontario's modeled online gambling revenue potential, up from 17.2% in February.",
+      "verticals": [
+        "gambling"
+      ],
+      "geographies": [
+        "ca-on"
+      ],
+      "topics": [
+        "illegal-gambling",
+        "market-data-research"
+      ],
+      "subjects": [],
+      "entities": [],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90014,
+      "date": "2026-12-16T17:43:20+00:00",
+      "modified": "2026-12-16T17:43:20+00:00",
+      "title": "Brazil Seeks R$29.5 Million From Ten Influencers Over Alleged Illegal Gambling Advertising",
+      "slug": "brazil-agu-29-5-million-influencer-gambling-advertising-lawsuit-december-2026",
+      "url": "https://www.gamblee.com/articles/brazil-agu-29-5-million-influencer-gambling-advertising-lawsuit-december-2026/",
+      "excerpt": "Brazil’s federal government is seeking almost R$29.5 million in collective damages from ten influencers accused of promoting betting sites after the nationwide prohibition. The claim also seeks penalties for future advertisements.",
+      "verticals": [
+        "casino",
+        "gambling",
+        "sports-betting"
+      ],
+      "geographies": [
+        "br"
+      ],
+      "topics": [
+        "advertising-rules",
+        "enforcement",
+        "illegal-gambling",
+        "litigation"
+      ],
+      "subjects": [],
+      "entities": [],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90011,
+      "date": "2026-12-16T17:41:24+00:00",
+      "modified": "2026-12-16T17:41:24+00:00",
+      "title": "Ontario to Announce Gambling Advertising Reforms in 2027 as Calls for Ban Intensify",
+      "slug": "ontario-gambling-advertising-reform-announcement-2027-december-2026",
+      "url": "https://www.gamblee.com/articles/ontario-gambling-advertising-reform-announcement-2027-december-2026/",
+      "excerpt": "Ontario’s gaming minister says the province will announce plans for gambling advertising and other rules in 2027. Opposition lawmakers continue to call for a broad advertising ban.",
+      "verticals": [
+        "casino",
+        "gambling",
+        "sports-betting"
+      ],
+      "geographies": [
+        "ca-on"
+      ],
+      "topics": [
+        "advertising-rules",
+        "legislation",
+        "player-protection"
+      ],
+      "subjects": [],
+      "entities": [
+        "regulator-alcohol-and-gaming-commission-of-ontario-agco"
+      ],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90008,
+      "date": "2026-12-16T17:40:20+00:00",
+      "modified": "2026-12-16T17:40:20+00:00",
+      "title": "Venezuela Advances Online Gambling Tax Proposal With Rates of Up to 20&#37;",
+      "slug": "venezuela-online-gambling-tax-proposal-20-percent-december-2026",
+      "url": "https://www.gamblee.com/articles/venezuela-online-gambling-tax-proposal-20-percent-december-2026/",
+      "excerpt": "Venezuela’s National Assembly has approved in first discussion a tax reform proposing rates of 16–20% for online sports betting and 15–20% for other digital gambling.",
+      "verticals": [
+        "casino",
+        "gambling",
+        "sports-betting"
+      ],
+      "geographies": [
+        "ve"
+      ],
+      "topics": [
+        "legislation",
+        "taxation"
+      ],
+      "subjects": [],
+      "entities": [],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90005,
+      "date": "2026-12-16T17:39:03+00:00",
+      "modified": "2026-12-16T17:39:10+00:00",
+      "title": "Tierra del Fuego Passes Online Gambling Law With 3&#37; Contribution on Winning Bets",
+      "slug": "tierra-del-fuego-online-gambling-law-3-percent-prizes-youth-mental-health-2026",
+      "url": "https://www.gamblee.com/articles/tierra-del-fuego-online-gambling-law-3-percent-prizes-youth-mental-health-2026/",
+      "excerpt": "Tierra del Fuego has approved online gambling safeguards, including a youth mental health fund financed by 3% of winning prizes on provincially authorised platforms.",
+      "verticals": [
+        "casino",
+        "gambling",
+        "sports-betting"
+      ],
+      "geographies": [
+        "ar"
+      ],
+      "topics": [
+        "advertising-rules",
+        "legislation",
+        "self-exclusion",
+        "taxation"
+      ],
+      "subjects": [],
+      "entities": [],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90003,
+      "date": "2026-12-16T17:37:42+00:00",
+      "modified": "2026-12-16T17:37:42+00:00",
+      "title": "Argentina Orders Nationwide Block of Kalshi Over Alleged Unlicensed Gambling",
+      "slug": "argentina-kalshi-nationwide-block-unlicensed-gambling-december-2026",
+      "url": "https://www.gamblee.com/articles/argentina-kalshi-nationwide-block-unlicensed-gambling-december-2026/",
+      "excerpt": "A Buenos Aires court has ordered internet access to Kalshi and its variants blocked nationwide following an investigation by the city’s specialist gambling prosecutors. Kalshi disputes its classification as a betting operator.",
+      "verticals": [
+        "prediction-markets",
+        "sports-betting"
+      ],
+      "geographies": [
+        "ar"
+      ],
+      "topics": [
+        "enforcement",
+        "illegal-gambling",
+        "licensing",
+        "litigation"
+      ],
+      "subjects": [],
+      "entities": [
+        "other-buenos-aires",
+        "other-kalshi",
+        "other-polymarket"
+      ],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90000,
+      "date": "2026-12-16T17:36:33+00:00",
+      "modified": "2026-12-16T17:36:33+00:00",
+      "title": "Mohegan’s Niagara Casino Revenue Falls 4.6&#37; as Ontario Seeks New Operators",
+      "slug": "mohegan-niagara-casino-revenue-falls-ontario-expansion-2026",
+      "url": "https://www.gamblee.com/articles/mohegan-niagara-casino-revenue-falls-ontario-expansion-2026/",
+      "excerpt": "Mohegan reported US$274.7 million in annual international resort revenue and a US$2.35 million net loss, as Ontario advances plans for up to three new Niagara casino resorts.",
+      "verticals": [
+        "casino"
+      ],
+      "geographies": [
+        "ca-on"
+      ],
+      "topics": [
+        "financial-results",
+        "industry-structure",
+        "market-entry"
+      ],
+      "subjects": [],
+      "entities": [],
+      "channels": [
+        "hybrid"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 89997,
+      "date": "2026-12-16T17:32:52+00:00",
+      "modified": "2026-12-16T17:32:52+00:00",
+      "title": "Dutch Gambling Regulator Awards Gamban €1.74 Million Contract for Free Blocking Software",
+      "slug": "netherlands-ksa-gamban-gambling-blocking-software-contract-2026",
+      "url": "https://www.gamblee.com/articles/netherlands-ksa-gamban-gambling-blocking-software-contract-2026/",
+      "excerpt": "The Kansspelautoriteit has signed a three-year agreement with Gamban to provide gambling-blocking software free of charge to consumers, with two optional extensions and implementation planned through January 2027.",
+      "verticals": [
+        "gambling"
+      ],
+      "geographies": [
+        "nl"
+      ],
+      "topics": [
+        "player-protection",
+        "product-technology",
+        "responsible-gambling",
+        "self-exclusion"
+      ],
+      "subjects": [],
+      "entities": [
+        "regulator-kansspelautoriteit-ksa"
+      ],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
     {
       "id": 89994,
       "date": "2026-12-16T17:13:58+00:00",

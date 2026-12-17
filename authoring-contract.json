@@ -20,7 +20,9 @@
     "featured_image_remote_https_is_supported": true,
     "featured_image_alt_is_required_unless_type_none": true,
     "featured_image_failures_do_not_delete_valid_article_draft": true,
-    "reader_facing_prose_is_direct_and_fact_led": true
+    "reader_facing_prose_is_direct_and_fact_led": true,
+    "canonical_subject_and_entity_lookup_required": true,
+    "context_classification": "Before authoring, consult the latest canonical subjects and entities vocabularies. Include every directly relevant existing subject and entity slug in context.subjects and context.entities. Search both vocabularies even for general news; Article Tags and topics are not substitutes. Empty arrays are valid only when lookup finds no directly relevant canonical term. Never invent terms or attach incidental or generic classifications merely to fill a field."
   },
   "editorial_style": {
     "lead": "Open with the sourced development, consequences, parties and dates. Use clear reporting instead of rhetorical framing.",

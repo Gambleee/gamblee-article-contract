@@ -77,3 +77,9 @@ The scheduled snapshot workflow refreshes all three offer contracts from their p
 - **Event research** — only the standalone Event importer; never mix a non-null Event into a combined Bonus/Promotion response.
 
 These workflows depend on the indicated Core version being **installed**, not merely available in a ZIP. File selection never saves or publishes; validator preflight and a separate explicit import action are required. If a live importer rejects a document, check its current native contract and error details rather than silently reshaping a valid canonical JSON file.
+
+## Required subject and entity classification
+
+Before authoring, consult the latest canonical subjects and entities vocabularies. Include every directly relevant existing subject and entity slug in context.subjects and context.entities. Search both vocabularies even for general news; Article Tags and topics are not substitutes. Empty arrays are valid only when lookup finds no directly relevant canonical term. Never invent terms or attach incidental or generic classifications merely to fill a field.
+
+Use [canonical subjects](vocabulary/subjects.json) and [canonical entities](vocabulary/entities.json). Review the classifications before delivery so articles can appear on the corresponding comparison pages.

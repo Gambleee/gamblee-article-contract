@@ -6,7 +6,7 @@ Public, read-only snapshots for external AI assistants preparing Gamblee Article
 
 Use the [affiliate research contract](affiliates/authoring-contract.json) for the WordPress Affiliates taxonomy. Read `x-research`, copy the fictional object under `examples[0]` and replace its values with verified public information. Validate each profile against the complete JSON Schema. Deliver one JSON file per existing term slug.
 
-In Core 1.85.46 or later, open **Affiliates → Edit → Import or export public research**. Back up the existing public JSON, load the replacement, review all changes and save only when authorised. Loading clears approval. Private agreements and sub-affiliate referral links stay outside the research file.
+The nine-category contract requires Core 1.85.48 or later. Older eight-category imports leave the acquisition quota fields unchanged. In the updated editor, open **Affiliates → Edit → Import or export public research**. Back up the existing public JSON, load the replacement, review all changes and save only when authorised. Loading clears approval. Private agreements and sub-affiliate referral links stay outside the research file.
 
 ## Start here
 

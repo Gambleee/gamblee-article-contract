@@ -1,0 +1,738 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Gamblee affiliate programme research v1",
+  "description": "One public profile for an existing affiliates term in Gamblee Core 1.85.46 or later using the v1 editor. Read x-research before filling the example. Only the completed example object belongs in WordPress.",
+  "x-research": [
+    "Use the latest default-branch version of this contract. Verify the programme identity, official domain, applicable markets and exact term slug. Never infer a programme from a tracking vendor. Read the current public terms in full, including exceptions, schedules and incorporated policies. Check official FAQs and commercial pages for conflicts. Record discrepancies in other. If authoritative terms are unavailable, report the gap and request the text instead of producing an import-ready review.",
+    "Start from an existing public export when available. Reconcile current facts and flag any removed or conflicting material before replacement. The editor replaces all public fields. Do not mix multiple programmes, add wrapper keys, or submit arrays. Deliver a separate UTF-8 <slug>.json per programme.",
+    "website is the official programme homepage. logo is an optional authorised image URL. platform means verified tracking software. Use models for advertised deals, rates for triggers and reductions as well as headline rates, methods for payout options, minimum for currency and thresholds and frequency for processing times. Use short single-line text for those fields. Leave unverified optional details empty.",
+    "Use the programme terms URL as source and the actual check date as date (YYYY-MM-DD, never in the future). For every supported fact give the precise clause or section in reference, explain the consequence in original plain English in reason, and set the row source only when different. Cite additional URLs and sections in other for facts outside the eight rows. Include quotas, KYC, fees, exceptions and any sub-affiliate terms worth highlighting.",
+    "Assess one public deal and state the scope in intro. Prefer standard revenue share when available unless another model was requested. For pure CPA leave tail, withdrawal and carry facts empty. Distinguish ordinary no-fault termination from market withdrawal, fraud or breach. Separate earned balances from future commission. Silence does not establish immediate loss or lifetime protection. For ambiguity leave fact empty and explain the uncertainty. Only tail has months, a positive whole number encoded as text for a fixed period. Preserve all other empty strings.",
+    "Write a concise, balanced review for affiliates. Explain material strengths, weaknesses and the practical decision in verdict. Avoid unsupported legal conclusions. Never include private terms, personal data, tracking links, approval, grades or ranking adjustments.",
+    "Validate the entire object with this schema and date format checking. Match the exact target slug and check all URLs. If the editor export differs, report the mismatch. Load into the matching term, compare the draft and review before any authorised save. Loading clears approval. Research alone does not authorise a WordPress write."
+  ],
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "slug",
+    "terms",
+    "website",
+    "logo",
+    "platform",
+    "intro",
+    "model",
+    "models",
+    "rates",
+    "methods",
+    "minimum",
+    "frequency",
+    "strengths",
+    "weaknesses",
+    "verdict",
+    "source",
+    "date",
+    "other"
+  ],
+  "properties": {
+    "version": {
+      "type": "integer",
+      "const": 1
+    },
+    "slug": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^\\S+$",
+      "description": "Exact existing WordPress affiliates slug, verified from the term or its export."
+    },
+    "terms": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "tail",
+        "withdrawal",
+        "notice",
+        "carry",
+        "dormancy",
+        "changes",
+        "sale",
+        "earned"
+      ],
+      "properties": {
+        "tail": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "fact",
+            "months",
+            "reference",
+            "source",
+            "reason"
+          ],
+          "properties": {
+            "fact": {
+              "type": "string",
+              "enum": [
+                "",
+                "life",
+                "months",
+                "zero"
+              ],
+              "description": "life = Lifetime | months = Fixed number of months | zero = Ends immediately"
+            },
+            "months": {
+              "type": "string",
+              "pattern": "^[^\\r\\n]*$"
+            },
+            "reference": {
+              "type": "string",
+              "pattern": "^[^\\r\\n]*$"
+            },
+            "source": {
+              "type": "string",
+              "pattern": "^(?:https?://[^\\s]+)?$"
+            },
+            "reason": {
+              "type": "string",
+              "pattern": "^[^\\r\\n]*$"
+            }
+          },
+          "description": "How long do existing referrals keep earning after ordinary termination?",
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "fact": {
+                    "minLength": 1
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "reason": {
+                    "pattern": "\\S"
+                  },
+                  "reference": {
+                    "pattern": "\\S"
+                  }
+                }
+              }
+            },
+            {
+              "if": {
+                "properties": {
+                  "fact": {
+                    "const": "months"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "months": {
+                    "pattern": "^[1-9][0-9]*$"
+                  }
+                }
+              },
+              "else": {
+                "properties": {
+                  "months": {
+                    "const": ""
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "withdrawal": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "fact",
+            "reference",
+            "source",
+            "reason"
+          ],
+          "properties": {
+            "fact": {
+              "type": "string",
+              "enum": [
+                "",
+                "life",
+                "same",
+                "legal",
+                "restricted",
+                "discretion"
+              ],
+              "description": "life = Existing referrals remain protected for life | same = Ordinary termination protections still apply | legal = Lost only when continued payment is unlawful | restricted = Reduced protection for a defined regulatory event | discretion = Programme can end it at discretion without a tail"
+            },
+            "reference": {
+              "type": "string",
+              "pattern": "^[^\\r\\n]*$"
+            },
+            "source": {
+              "type": "string",
+              "pattern": "^(?:https?://[^\\s]+)?$"
+            },
+            "reason": {
+              "type": "string",
+              "pattern": "^[^\\r\\n]*$"
+            }
+          },
+          "description": "What happens to recurring commission if the programme exits a market?",
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "fact": {
+                    "minLength": 1
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "reason": {
+                    "pattern": "\\S"
+                  },
+                  "reference": {
+                    "pattern": "\\S"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "notice": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "fact",
+            "reference",
+            "source",
+            "reason"
+          ],
+          "properties": {
+            "fact": {
+              "type": "string",
+              "enum": [
+                "",
+                "cause",
+                "long",
+                "medium",
+                "short"
+              ],
+              "description": "cause = Termination requires cause | long = 90 days or more | medium = 30–89 days | short = Under 30 days"
+            },
+            "reference": {
+              "type": "string",
+              "pattern": "^[^\\r\\n]*$"
+            },
+            "source": {
+              "type": "string",
+              "pattern": "^(?:https?://[^\\s]+)?$"
+            },
+            "reason": {
+              "type": "string",
+              "pattern": "^[^\\r\\n]*$"
+            }
+          },
+          "description": "How much notice must the programme give without cause?",
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "fact": {
+                    "minLength": 1
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "reason": {
+                    "pattern": "\\S"
+                  },
+                  "reference": {
+                    "pattern": "\\S"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "carry": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "fact",
+            "reference",
+            "source",
+            "reason"
+          ],
+          "properties": {
+            "fact": {
+              "type": "string",
+              "enum": [
+                "",
+                "none",
+                "fraud",
+                "limited",
+                "unlimited"
+              ],
+              "description": "none = No carryover | fraud = Fraud only | limited = Limited, including high-roller exceptions | unlimited = Unlimited ordinary losses"
+            },
+            "reference": {
+              "type": "string",
+              "pattern": "^[^\\r\\n]*$"
+            },
+            "source": {
+              "type": "string",
+              "pattern": "^(?:https?://[^\\s]+)?$"
+            },
+            "reason": {
+              "type": "string",
+              "pattern": "^[^\\r\\n]*$"
+            }
+          },
+          "description": "Can a negative balance roll over?",
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "fact": {
+                    "minLength": 1
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "reason": {
+                    "pattern": "\\S"
+                  },
+                  "reference": {
+                    "pattern": "\\S"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "dormancy": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "fact",
+            "reference",
+            "source",
+            "reason"
+          ],
+          "properties": {
+            "fact": {
+              "type": "string",
+              "enum": [
+                "",
+                "never",
+                "long",
+                "medium",
+                "short"
+              ],
+              "description": "never = Never | long = 24 months or more | medium = 12–23 months | short = Under 12 months"
+            },
+            "reference": {
+              "type": "string",
+              "pattern": "^[^\\r\\n]*$"
+            },
+            "source": {
+              "type": "string",
+              "pattern": "^(?:https?://[^\\s]+)?$"
+            },
+            "reason": {
+              "type": "string",
+              "pattern": "^[^\\r\\n]*$"
+            }
+          },
+          "description": "When can unpaid earnings lapse through inactivity?",
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "fact": {
+                    "minLength": 1
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "reason": {
+                    "pattern": "\\S"
+                  },
+                  "reference": {
+                    "pattern": "\\S"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "changes": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "fact",
+            "reference",
+            "source",
+            "reason"
+          ],
+          "properties": {
+            "fact": {
+              "type": "string",
+              "enum": [
+                "",
+                "mutual",
+                "notice",
+                "short",
+                "retro"
+              ],
+              "description": "mutual = Mutual agreement | notice = At least 30 days’ notice | short = Less than 30 days or no notice | retro = Retroactive changes permitted"
+            },
+            "reference": {
+              "type": "string",
+              "pattern": "^[^\\r\\n]*$"
+            },
+            "source": {
+              "type": "string",
+              "pattern": "^(?:https?://[^\\s]+)?$"
+            },
+            "reason": {
+              "type": "string",
+              "pattern": "^[^\\r\\n]*$"
+            }
+          },
+          "description": "How can commercial terms change?",
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "fact": {
+                    "minLength": 1
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "reason": {
+                    "pattern": "\\S"
+                  },
+                  "reference": {
+                    "pattern": "\\S"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "sale": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "fact",
+            "reference",
+            "source",
+            "reason"
+          ],
+          "properties": {
+            "fact": {
+              "type": "string",
+              "enum": [
+                "",
+                "guaranteed",
+                "reasonable",
+                "discretion",
+                "loss"
+              ],
+              "description": "guaranteed = Transfer guaranteed | reasonable = Approval cannot be unreasonably refused | discretion = Programme can reject buyer at discretion | loss = Automatic forfeiture"
+            },
+            "reference": {
+              "type": "string",
+              "pattern": "^[^\\r\\n]*$"
+            },
+            "source": {
+              "type": "string",
+              "pattern": "^(?:https?://[^\\s]+)?$"
+            },
+            "reason": {
+              "type": "string",
+              "pattern": "^[^\\r\\n]*$"
+            }
+          },
+          "description": "What happens if the affiliate sells its business?",
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "fact": {
+                    "minLength": 1
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "reason": {
+                    "pattern": "\\S"
+                  },
+                  "reference": {
+                    "pattern": "\\S"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "earned": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "fact",
+            "reference",
+            "source",
+            "reason"
+          ],
+          "properties": {
+            "fact": {
+              "type": "string",
+              "enum": [
+                "",
+                "protected",
+                "normal",
+                "hold",
+                "loss"
+              ],
+              "description": "protected = Payment expressly protected | normal = Normal payout conditions apply | hold = Additional temporary hold | loss = Can be forfeited without breach"
+            },
+            "reference": {
+              "type": "string",
+              "pattern": "^[^\\r\\n]*$"
+            },
+            "source": {
+              "type": "string",
+              "pattern": "^(?:https?://[^\\s]+)?$"
+            },
+            "reason": {
+              "type": "string",
+              "pattern": "^[^\\r\\n]*$"
+            }
+          },
+          "description": "What happens to valid commission earned before ordinary termination?",
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "fact": {
+                    "minLength": 1
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "reason": {
+                    "pattern": "\\S"
+                  },
+                  "reference": {
+                    "pattern": "\\S"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "website": {
+      "type": "string",
+      "pattern": "^(?:https?://[^\\s]+)?$"
+    },
+    "logo": {
+      "type": "string",
+      "pattern": "^(?:https?://[^\\s]+)?$"
+    },
+    "platform": {
+      "type": "string",
+      "pattern": "^[^\\r\\n]*$"
+    },
+    "intro": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "model": {
+      "type": "string",
+      "enum": [
+        "share",
+        "hybrid",
+        "cpa"
+      ],
+      "description": "One public model assessed. share means revenue share. List all supported model names under models."
+    },
+    "models": {
+      "type": "string",
+      "pattern": "^[^\\r\\n]*$"
+    },
+    "rates": {
+      "type": "string",
+      "pattern": "^[^\\r\\n]*$"
+    },
+    "methods": {
+      "type": "string",
+      "pattern": "^[^\\r\\n]*$"
+    },
+    "minimum": {
+      "type": "string",
+      "pattern": "^[^\\r\\n]*$"
+    },
+    "frequency": {
+      "type": "string",
+      "pattern": "^[^\\r\\n]*$"
+    },
+    "strengths": {
+      "type": "string"
+    },
+    "weaknesses": {
+      "type": "string"
+    },
+    "verdict": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "source": {
+      "type": "string",
+      "pattern": "^(?:https?://[^\\s]+)?$",
+      "minLength": 1,
+      "format": "uri"
+    },
+    "date": {
+      "type": "string",
+      "anyOf": [
+        {
+          "const": ""
+        },
+        {
+          "format": "date"
+        }
+      ],
+      "minLength": 10
+    },
+    "other": {
+      "type": "string"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "model": {
+            "const": "cpa"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "terms": {
+            "properties": {
+              "tail": {
+                "properties": {
+                  "fact": {
+                    "const": ""
+                  }
+                }
+              },
+              "withdrawal": {
+                "properties": {
+                  "fact": {
+                    "const": ""
+                  }
+                }
+              },
+              "carry": {
+                "properties": {
+                  "fact": {
+                    "const": ""
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "examples": [
+    {
+      "version": 1,
+      "slug": "example-programme",
+      "terms": {
+        "tail": {
+          "fact": "months",
+          "months": "12",
+          "reference": "Example section 2",
+          "source": "",
+          "reason": "Existing referrals earn for one year after ordinary termination."
+        },
+        "withdrawal": {
+          "fact": "",
+          "reference": "",
+          "source": "",
+          "reason": ""
+        },
+        "notice": {
+          "fact": "",
+          "reference": "",
+          "source": "",
+          "reason": ""
+        },
+        "carry": {
+          "fact": "",
+          "reference": "",
+          "source": "",
+          "reason": ""
+        },
+        "dormancy": {
+          "fact": "",
+          "reference": "",
+          "source": "",
+          "reason": ""
+        },
+        "changes": {
+          "fact": "",
+          "reference": "",
+          "source": "",
+          "reason": ""
+        },
+        "sale": {
+          "fact": "",
+          "reference": "",
+          "source": "",
+          "reason": ""
+        },
+        "earned": {
+          "fact": "",
+          "reference": "",
+          "source": "",
+          "reason": ""
+        }
+      },
+      "website": "https://example.org/",
+      "logo": "",
+      "platform": "",
+      "intro": "Fictional revenue share example. Replace every example value.",
+      "model": "share",
+      "models": "",
+      "rates": "",
+      "methods": "",
+      "minimum": "",
+      "frequency": "",
+      "strengths": "",
+      "weaknesses": "",
+      "verdict": "Illustration only. Verify each provision before drawing conclusions.",
+      "source": "https://example.org/terms/",
+      "date": "2026-01-01",
+      "other": ""
+    }
+  ]
+}

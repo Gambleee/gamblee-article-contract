@@ -2,8 +2,194 @@
   "contract": "gamblee-article-coverage-index",
   "schema_version": 1,
   "source": "https://www.gamblee.com/wp-json/gamblee-core/v1/articles/coverage-index",
-  "total": 398,
+  "total": 404,
   "articles": [
+    {
+      "id": 90137,
+      "date": "2026-12-18T10:28:53+00:00",
+      "modified": "2026-12-18T10:28:53+00:00",
+      "title": "FDJ United Reportedly in Talks to Sell Relax Gaming for €70–100 Million",
+      "slug": "fdj-united-relax-gaming-potential-sale-70-100-million-december-2026",
+      "url": "https://www.gamblee.com/articles/fdj-united-relax-gaming-potential-sale-70-100-million-december-2026/",
+      "excerpt": "FDJ United is reportedly exploring the sale of its B2B gambling software supplier Relax Gaming for between €70 million and €100 million as it reviews its online gambling portfolio.",
+      "verticals": [
+        "bingo",
+        "casino",
+        "poker",
+        "slots"
+      ],
+      "geographies": [
+        "fr",
+        "global"
+      ],
+      "topics": [
+        "mergers-acquisitions",
+        "software-supplier"
+      ],
+      "subjects": [],
+      "entities": [
+        "company-fdj-united",
+        "other-everymatrix",
+        "other-evolution",
+        "provider-relax-gaming"
+      ],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90134,
+      "date": "2026-12-18T10:25:51+00:00",
+      "modified": "2026-12-18T10:25:51+00:00",
+      "title": "England Plans Independent Gambling Harms Lived Experience Service",
+      "slug": "england-gambling-harms-national-lived-experience-function-december-2026",
+      "url": "https://www.gamblee.com/articles/england-gambling-harms-national-lived-experience-function-december-2026/",
+      "excerpt": "The Department of Health and Social Care and NHS England are seeking feedback on a proposed national service giving people affected by gambling harms a role in shaping prevention and treatment.",
+      "verticals": [
+        "gambling"
+      ],
+      "geographies": [
+        "gb"
+      ],
+      "topics": [
+        "regulation-law",
+        "responsible-gambling"
+      ],
+      "subjects": [],
+      "entities": [],
+      "channels": [
+        "channel-neutral"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90131,
+      "date": "2026-12-18T10:24:22+00:00",
+      "modified": "2026-12-18T10:24:22+00:00",
+      "title": "Study Estimates Unlicensed Operators Took 64&#37; of Romania&#8217;s Online Gambling Market in 2025",
+      "slug": "romania-fedbet-illegal-online-gambling-market-64-percent-december-2026",
+      "url": "https://www.gamblee.com/articles/romania-fedbet-illegal-online-gambling-market-64-percent-december-2026/",
+      "excerpt": "Research commissioned by Romanian gambling industry federation FEDBET estimates that unlicensed operators generated €4.5 billion in online gambling revenue in 2025, accounting for 64% of the market.",
+      "verticals": [
+        "gambling"
+      ],
+      "geographies": [
+        "ro"
+      ],
+      "topics": [
+        "illegal-gambling",
+        "market-data-research",
+        "player-protection",
+        "taxation"
+      ],
+      "subjects": [],
+      "entities": [
+        "regulator-oficiul-national-pentru-jocuri-de-noroc-onjn"
+      ],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90128,
+      "date": "2026-12-18T10:23:37+00:00",
+      "modified": "2026-12-18T10:23:37+00:00",
+      "title": "Apple Removes Gambling Advertising From News and Stocks in Australia",
+      "slug": "apple-news-stocks-australia-gambling-advertising-ban-december-2026",
+      "url": "https://www.gamblee.com/articles/apple-news-stocks-australia-gambling-advertising-ban-december-2026/",
+      "excerpt": "Apple has reportedly instructed Australian advertisers and publishers to remove gambling promotions from its News and Stocks products by 17 December ahead of federal gambling advertising reforms.",
+      "verticals": [
+        "fantasy-sports",
+        "gambling",
+        "sports-betting"
+      ],
+      "geographies": [
+        "au"
+      ],
+      "topics": [
+        "advertising-marketing",
+        "advertising-rules",
+        "player-protection"
+      ],
+      "subjects": [],
+      "entities": [],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90125,
+      "date": "2026-12-18T10:15:19+00:00",
+      "modified": "2026-12-18T10:15:19+00:00",
+      "title": "Isle of Man Gambling Regulator Gains Wider Inspection and Shutdown Powers",
+      "slug": "isle-of-man-gambling-amendment-act-enforcement-powers-december-2026",
+      "url": "https://www.gamblee.com/articles/isle-of-man-gambling-amendment-act-enforcement-powers-december-2026/",
+      "excerpt": "The Gambling Legislation (Amendment) Act 2026 has entered into force, strengthening the Isle of Man's gambling enforcement powers, suitability checks and licence surrender rules.",
+      "verticals": [
+        "gambling"
+      ],
+      "geographies": [
+        "im"
+      ],
+      "topics": [
+        "aml-kyc",
+        "enforcement",
+        "legislation",
+        "licensing",
+        "regulation-law"
+      ],
+      "subjects": [],
+      "entities": [
+        "regulator-isle-of-man-gambling-supervision-commission"
+      ],
+      "channels": [
+        "channel-neutral"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90122,
+      "date": "2026-12-18T10:14:49+00:00",
+      "modified": "2026-12-18T10:14:49+00:00",
+      "title": "UK Gambling Commission Proposes Four-to-Six-Week Review Process for Regulatory Decisions",
+      "slug": "ukgc-regulatory-decision-review-panels-consultation-december-2026",
+      "url": "https://www.gamblee.com/articles/ukgc-regulatory-decision-review-panels-consultation-december-2026/",
+      "excerpt": "The Gambling Commission has opened a consultation on replacing regulatory panels and director hearings with a single-stage review of proposed licensing and enforcement decisions.",
+      "verticals": [
+        "gambling"
+      ],
+      "geographies": [
+        "gb"
+      ],
+      "topics": [
+        "enforcement",
+        "licensing",
+        "regulation-law"
+      ],
+      "subjects": [],
+      "entities": [
+        "regulator-united-kingdom-gambling-commission"
+      ],
+      "channels": [
+        "channel-neutral"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
     {
       "id": 90117,
       "date": "2026-12-17T19:36:54+00:00",

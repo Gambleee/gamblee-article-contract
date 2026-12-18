@@ -2,6 +2,12 @@
 
 Public, read-only snapshots for external AI assistants preparing Gamblee Article ZIP packages and checking existing Gamblee news coverage. **No WordPress login or WPVibe connection is needed to read this repository.**
 
+## Affiliate programme reviews
+
+Use the [affiliate research contract](affiliates/authoring-contract.json) for the WordPress Affiliates taxonomy. Read `x-research`, copy the fictional object under `examples[0]` and replace its values with verified public information. Validate each profile against the complete JSON Schema. Deliver one JSON file per existing term slug.
+
+In Core 1.85.46 or later, open **Affiliates → Edit → Import or export public research**. Back up the existing public JSON, load the replacement, review all changes and save only when authorised. Loading clears approval. Private agreements and sub-affiliate referral links stay outside the research file.
+
 ## Start here
 
 1. [Authoring contract](authoring-contract.json) — the authoritative Article JSON schema (v1.1), import rules, example, packaging instructions, and lookup guidance.

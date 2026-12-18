@@ -6,7 +6,7 @@ Public, read-only snapshots for external AI assistants preparing Gamblee Article
 
 Use the [affiliate research contract](affiliates/authoring-contract.json) for the WordPress Affiliates taxonomy. Read `x-research`, copy the fictional object under `examples[0]` and replace its values with verified public information. Validate each profile against the complete JSON Schema. Deliver one JSON file per existing term slug.
 
-Use Core 1.85.50 or later for the expanded profile. On **Affiliates**, select individual JSON files or paste a profile, preview the exact slug match, then save an authorised draft. In Core 1.85.51 and later, **Preview** saves the working copy privately. **Publish review** approves that copy and creates or updates the linked page. A new import leaves the existing public review online until **Publish changes**. Only publish with explicit authorisation. Core 1.85.50 uses the earlier approval and draft generator workflow and re-imports hide the previous review. Private deals and referral links stay outside the research file. The directory uses the standard header from Theme 1.7.184. Tracking software is a field on each program.
+Core 1.85.53 adds `terms.duration` for per-player revenue share while the partnership remains active. Keep it separate from `terms.tail` after termination. Theme 1.7.185 displays current brand registrations from Gamblee. Do not supply licences in affiliate JSON. Use **Control Centre → Affiliate Programmes → Import JSON** to validate the slug. **Import & publish** makes the review public and requires explicit authorisation. For private drafts use the term editor. Earlier Core versions reject the new field.
 
 ## Start here
 

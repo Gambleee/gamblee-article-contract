@@ -1,12 +1,13 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "Gamblee affiliate programme research v1",
-  "description": "One public profile for an existing affiliates term in Gamblee Core 1.85.46 or later using the v1 editor. Read x-research before filling the example. Only the completed example object belongs in WordPress.",
+  "description": "One public profile for an existing affiliates term in Gamblee Core 1.85.48 or later using the v1 editor. Read x-research before filling the example. Only the completed example object belongs in WordPress.",
   "x-research": [
     "Use the latest default-branch version of this contract. Verify the programme identity, official domain, applicable markets and exact term slug. Never infer a programme from a tracking vendor. Read the current public terms in full, including exceptions, schedules and incorporated policies. Check official FAQs and commercial pages for conflicts. Record discrepancies in other. If authoritative terms are unavailable, report the gap and request the text instead of producing an import-ready review.",
     "Start from an existing public export when available. Reconcile current facts and flag any removed or conflicting material before replacement. The editor replaces all public fields. Do not mix multiple programmes, add wrapper keys, or submit arrays. Deliver a separate UTF-8 <slug>.json per programme.",
     "website is the official programme homepage. logo is an optional authorised image URL. platform means verified tracking software. Use models for advertised deals, rates for triggers and reductions as well as headline rates, methods for payout options, minimum for currency and thresholds and frequency for processing times. Use short single-line text for those fields. Leave unverified optional details empty.",
-    "Use the programme terms URL as source and the actual check date as date (YYYY-MM-DD, never in the future). For every supported fact give the precise clause or section in reference, explain the consequence in original plain English in reason, and set the row source only when different. Cite additional URLs and sections in other for facts outside the eight rows. Include quotas, KYC, fees, exceptions and any sub-affiliate terms worth highlighting.",
+    "Use the programme terms URL as source and the actual check date as date (YYYY-MM-DD, never in the future). For every supported fact give the precise clause or section in reference, explain the consequence in original plain English in reason, and set the row source only when different. Cite additional URLs and sections in other for facts outside the nine rows. Include quotas, KYC, fees, exceptions and any sub-affiliate terms worth highlighting.",
+    "For quota use the most serious explicit consequence of missing a new customer target under the assessed model. Record the qualifying action, number, time window, resulting rate and any recovery rule. Use none only when the programme explicitly rules out acquisition requirements. Optional higher tiers alone are bonus if the base rate is protected. A reduction that can reach zero is stop even if reversible. Distinguish acquisition requirements from minimum payment balances, initial payout holds and per-player CPA qualification. Verify CPA-specific rules separately. If unclear leave fact empty. Older eight-row exports must be reviewed and completed before delivery.",
     "Assess one public deal and state the scope in intro. Prefer standard revenue share when available unless another model was requested. For pure CPA leave tail, withdrawal and carry facts empty. Distinguish ordinary no-fault termination from market withdrawal, fraud or breach. Separate earned balances from future commission. Silence does not establish immediate loss or lifetime protection. For ambiguity leave fact empty and explain the uncertainty. Only tail has months, a positive whole number encoded as text for a fixed period. Preserve all other empty strings.",
     "Write a concise, balanced review for affiliates. Explain material strengths, weaknesses and the practical decision in verdict. Avoid unsupported legal conclusions. Never include private terms, personal data, tracking links, approval, grades or ranking adjustments.",
     "Validate the entire object with this schema and date format checking. Match the exact target slug and check all URLs. If the editor export differs, report the mismatch. Load into the matching term, compare the draft and review before any authorised save. Loading clears approval. Research alone does not authorise a WordPress write."
@@ -56,7 +57,8 @@
         "dormancy",
         "changes",
         "sale",
-        "earned"
+        "earned",
+        "quota"
       ],
       "properties": {
         "tail": {
@@ -542,6 +544,63 @@
               }
             }
           ]
+        },
+        "quota": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "fact",
+            "reference",
+            "source",
+            "reason"
+          ],
+          "properties": {
+            "fact": {
+              "type": "string",
+              "enum": [
+                "",
+                "none",
+                "bonus",
+                "cut",
+                "stop"
+              ],
+              "description": "none = Explicitly no acquisition quota | bonus = Only an extra incentive is lost | cut = Base commission falls but stays above zero | stop = Commission can stop or the deal can end"
+            },
+            "reference": {
+              "type": "string",
+              "pattern": "^[^\\r\\n]*$"
+            },
+            "source": {
+              "type": "string",
+              "pattern": "^(?:https?://[^\\s]+)?$"
+            },
+            "reason": {
+              "type": "string",
+              "pattern": "^[^\\r\\n]*$"
+            }
+          },
+          "description": "Acquisition quotas · What happens if you miss a new customer target?",
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "fact": {
+                    "minLength": 1
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "reason": {
+                    "pattern": "\\S"
+                  },
+                  "reference": {
+                    "pattern": "\\S"
+                  }
+                }
+              }
+            }
+          ]
         }
       }
     },
@@ -715,6 +774,12 @@
           "reference": "",
           "source": "",
           "reason": ""
+        },
+        "quota": {
+          "fact": "bonus",
+          "reference": "Example section 3",
+          "source": "",
+          "reason": "Ten new depositors per month unlock a bonus. Missing the target leaves base commission unchanged."
         }
       },
       "website": "https://example.org/",

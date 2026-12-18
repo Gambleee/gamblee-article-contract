@@ -6,7 +6,7 @@ Public, read-only snapshots for external AI assistants preparing Gamblee Article
 
 Use the [affiliate research contract](affiliates/authoring-contract.json) for the WordPress Affiliates taxonomy. Read `x-research`, copy the fictional object under `examples[0]` and replace its values with verified public information. Validate each profile against the complete JSON Schema. Deliver one JSON file per existing term slug.
 
-Use Core 1.85.50 or later for the expanded profile. On **Affiliates**, select individual JSON files or paste a profile, preview the exact slug match, then save an authorised draft. Updating public research clears approval and hides any live review until reapproved. Private deals and referral links stay outside the research file. Use **Directory and review pages → Prepare missing drafts** to create WordPress page drafts after approving profiles. The directory uses the standard header from Theme 1.7.184. Tracking software is a field on each program.
+Use Core 1.85.50 or later for the expanded profile. On **Affiliates**, select individual JSON files or paste a profile, preview the exact slug match, then save an authorised draft. In Core 1.85.51 and later, **Preview** saves the working copy privately. **Publish review** approves that copy and creates or updates the linked page. A new import leaves the existing public review online until **Publish changes**. Only publish with explicit authorisation. Core 1.85.50 uses the earlier approval and draft generator workflow and re-imports hide the previous review. Private deals and referral links stay outside the research file. The directory uses the standard header from Theme 1.7.184. Tracking software is a field on each program.
 
 ## Start here
 

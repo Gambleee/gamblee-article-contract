@@ -2,8 +2,227 @@
   "contract": "gamblee-article-coverage-index",
   "schema_version": 1,
   "source": "https://www.gamblee.com/wp-json/gamblee-core/v1/articles/coverage-index",
-  "total": 404,
+  "total": 411,
   "articles": [
+    {
+      "id": 90232,
+      "date": "2026-12-19T10:47:36+00:00",
+      "modified": "2026-12-19T10:47:36+00:00",
+      "title": "Ontario iGaming Revenue Holds at C$407 Million as Betting Revenue Falls 44&#37;",
+      "slug": "ontario-igaming-revenue-november-2026-sports-betting-decline",
+      "url": "https://www.gamblee.com/articles/ontario-igaming-revenue-november-2026-sports-betting-decline/",
+      "excerpt": "Ontario’s regulated online gambling market recorded C$10.16 billion in cash wagers and C$407 million in revenue in November 2026, with a record volume of betting offset by lower sportsbook revenue.",
+      "verticals": [
+        "casino",
+        "poker",
+        "sports-betting"
+      ],
+      "geographies": [
+        "ca-on"
+      ],
+      "topics": [
+        "financial-results",
+        "market-data-research"
+      ],
+      "subjects": [],
+      "entities": [],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90229,
+      "date": "2026-12-19T10:46:53+00:00",
+      "modified": "2026-12-19T10:46:53+00:00",
+      "title": "Austria’s Online Gambling Reform Clears Final Parliamentary Hurdle",
+      "slug": "austria-online-gambling-reform-final-parliamentary-approval-december-2026",
+      "url": "https://www.gamblee.com/articles/austria-online-gambling-reform-final-parliamentary-approval-december-2026/",
+      "excerpt": "Austria’s Federal Council has approved the gambling reforms that will allow multiple licensed online gambling operators to enter the market from October 2027, subject to strict eligibility conditions.",
+      "verticals": [
+        "casino",
+        "gambling"
+      ],
+      "geographies": [
+        "at"
+      ],
+      "topics": [
+        "deposit-loss-limits",
+        "enforcement",
+        "illegal-gambling",
+        "legislation",
+        "licensing",
+        "self-exclusion"
+      ],
+      "subjects": [],
+      "entities": [],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90226,
+      "date": "2026-12-19T10:46:27+00:00",
+      "modified": "2026-12-19T10:46:27+00:00",
+      "title": "Pennsylvania Online Casino Revenue Rises 10.8&#37; as Sports Betting Slumps",
+      "slug": "pennsylvania-gaming-revenue-november-2026-online-casino-sports-betting",
+      "url": "https://www.gamblee.com/articles/pennsylvania-gaming-revenue-november-2026-online-casino-sports-betting/",
+      "excerpt": "Pennsylvania generated $595.4 million in regulated gaming revenue in November 2026, down 4.5% year on year, despite growth in online casino revenue to $268.8 million.",
+      "verticals": [
+        "casino",
+        "fantasy-sports",
+        "poker",
+        "slots",
+        "sports-betting",
+        "table-games"
+      ],
+      "geographies": [
+        "us-pa"
+      ],
+      "topics": [
+        "financial-results",
+        "market-data-research",
+        "taxation"
+      ],
+      "subjects": [],
+      "entities": [
+        "regulator-pennsylvania-gaming-control-board-pgcb"
+      ],
+      "channels": [
+        "hybrid"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90223,
+      "date": "2026-12-19T10:45:21+00:00",
+      "modified": "2026-12-19T10:45:21+00:00",
+      "title": "Malta Gaming Industry Contributed €655.6 Million in First Half of 2026",
+      "slug": "malta-gaming-authority-interim-performance-report-h1-2026",
+      "url": "https://www.gamblee.com/articles/malta-gaming-authority-interim-performance-report-h1-2026/",
+      "excerpt": "The Malta Gaming Authority’s interim report shows a stable economic contribution from gambling and betting, a growing share of supplier licences, and €44.4 million in regulatory contributions, fees, levies and tax.",
+      "verticals": [
+        "gambling"
+      ],
+      "geographies": [
+        "mt"
+      ],
+      "topics": [
+        "enforcement",
+        "industry-structure",
+        "licensing",
+        "market-data-research",
+        "player-protection"
+      ],
+      "subjects": [],
+      "entities": [
+        "regulator-malta-gaming-authority"
+      ],
+      "channels": [
+        "hybrid"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90220,
+      "date": "2026-12-19T10:43:15+00:00",
+      "modified": "2026-12-19T10:43:15+00:00",
+      "title": "Play’n GO Enters UAE Online Gaming Market Through Play971",
+      "slug": "playn-go-uae-market-entry-play971-december-2026",
+      "url": "https://www.gamblee.com/articles/playn-go-uae-market-entry-play971-december-2026/",
+      "excerpt": "Casino software supplier Play’n GO has announced its entry into the United Arab Emirates through a content partnership with licensed gaming platform Play971.",
+      "verticals": [
+        "casino",
+        "slots"
+      ],
+      "geographies": [
+        "ae"
+      ],
+      "topics": [
+        "licensing",
+        "market-entry",
+        "partnership",
+        "software-supplier"
+      ],
+      "subjects": [],
+      "entities": [
+        "provider-playn-go"
+      ],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90217,
+      "date": "2026-12-19T10:41:57+00:00",
+      "modified": "2026-12-19T10:41:57+00:00",
+      "title": "Brazil Opens Door to Refunding Betting Licence Fees Amid Ban Talks",
+      "slug": "brazil-betting-ban-operator-licence-fee-reimbursements-december-2026",
+      "url": "https://www.gamblee.com/articles/brazil-betting-ban-operator-licence-fee-reimbursements-december-2026/",
+      "excerpt": "Brazil’s finance minister has indicated that reimbursing former licensed betting operators could form part of a deal with Congress to approve the country’s betting ban.",
+      "verticals": [
+        "casino",
+        "sports-betting"
+      ],
+      "geographies": [
+        "br"
+      ],
+      "topics": [
+        "legislation",
+        "licensing",
+        "player-funds"
+      ],
+      "subjects": [],
+      "entities": [],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90214,
+      "date": "2026-12-19T10:41:00+00:00",
+      "modified": "2026-12-19T10:41:00+00:00",
+      "title": "Colombian Congress Backs 19&#37; VAT on Online Gambling Revenue",
+      "slug": "colombia-online-gambling-vat-ggr-tax-reform-december-2026",
+      "url": "https://www.gamblee.com/articles/colombia-online-gambling-vat-ggr-tax-reform-december-2026/",
+      "excerpt": "Colombia’s Congress has approved gambling tax provisions that shift the proposed 19% VAT from player deposits to gross gaming revenue, as the wider tax reform moves towards reconciliation.",
+      "verticals": [
+        "casino",
+        "gambling",
+        "lottery",
+        "sports-betting"
+      ],
+      "geographies": [
+        "co"
+      ],
+      "topics": [
+        "legislation",
+        "taxation"
+      ],
+      "subjects": [],
+      "entities": [],
+      "channels": [
+        "hybrid"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
     {
       "id": 90137,
       "date": "2026-12-18T10:28:53+00:00",

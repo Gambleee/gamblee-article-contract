@@ -2,8 +2,94 @@
   "contract": "gamblee-article-coverage-index",
   "schema_version": 1,
   "source": "https://www.gamblee.com/wp-json/gamblee-core/v1/articles/coverage-index",
-  "total": 411,
+  "total": 414,
   "articles": [
+    {
+      "id": 90243,
+      "date": "2026-12-19T19:17:07+00:00",
+      "modified": "2026-12-19T19:17:07+00:00",
+      "title": "US House Puts DEATH BETS Act on December 21 Legislative Calendar",
+      "slug": "us-house-death-bets-act-prediction-markets-december-2026",
+      "url": "https://www.gamblee.com/articles/us-house-death-bets-act-prediction-markets-december-2026/",
+      "excerpt": "The US House has listed the Senate-passed DEATH BETS Act for possible consideration next week, advancing proposed restrictions on war and death-related event contracts.",
+      "verticals": [
+        "prediction-markets"
+      ],
+      "geographies": [
+        "us"
+      ],
+      "topics": [
+        "legislation"
+      ],
+      "subjects": [],
+      "entities": [
+        "government-cftc"
+      ],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90240,
+      "date": "2026-12-19T19:16:15+00:00",
+      "modified": "2026-12-19T19:16:15+00:00",
+      "title": "House Democrats Propose Prediction Market Ban for Members and Staff",
+      "slug": "us-house-democrats-prediction-market-ban-members-staff-rules-2027",
+      "url": "https://www.gamblee.com/articles/us-house-democrats-prediction-market-ban-members-staff-rules-2027/",
+      "excerpt": "House Democrats propose prohibiting representatives and employees from using prediction markets as part of the rules package for the new Congress in January.",
+      "verticals": [
+        "prediction-markets"
+      ],
+      "geographies": [
+        "us"
+      ],
+      "topics": [
+        "regulation-law"
+      ],
+      "subjects": [],
+      "entities": [
+        "other-kalshi"
+      ],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90237,
+      "date": "2026-12-19T19:13:35+00:00",
+      "modified": "2026-12-19T19:13:35+00:00",
+      "title": "Chile&#8217;s Chamber of Deputies to Vote on Online Betting Restrictions",
+      "slug": "chile-chamber-vote-online-betting-payment-advertising-ban-december-2026",
+      "url": "https://www.gamblee.com/articles/chile-chamber-vote-online-betting-payment-advertising-ban-december-2026/",
+      "excerpt": "Chile's Chamber of Deputies is due to consider Senate amendments targeting unauthorised online betting, payment processing and sports advertising on December 21.",
+      "verticals": [
+        "betting",
+        "sports-betting"
+      ],
+      "geographies": [
+        "cl"
+      ],
+      "topics": [
+        "advertising-rules",
+        "illegal-gambling",
+        "legislation",
+        "payments"
+      ],
+      "subjects": [],
+      "entities": [],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
     {
       "id": 90232,
       "date": "2026-12-19T10:47:36+00:00",

@@ -2,8 +2,84 @@
   "contract": "gamblee-article-coverage-index",
   "schema_version": 1,
   "source": "https://www.gamblee.com/wp-json/gamblee-core/v1/articles/coverage-index",
-  "total": 414,
+  "total": 416,
   "articles": [
+    {
+      "id": 90266,
+      "date": "2026-12-22T15:23:03+00:00",
+      "modified": "2026-12-22T15:23:03+00:00",
+      "title": "Chile&#8217;s Chamber Approves Unauthorised Online Betting Ban and Payment Blocks",
+      "slug": "chile-chamber-approves-online-betting-payment-advertising-restrictions-december-2026",
+      "url": "https://www.gamblee.com/articles/chile-chamber-approves-online-betting-payment-advertising-restrictions-december-2026/",
+      "excerpt": "Chile's Chamber of Deputies approved Senate amendments to prohibit unauthorised online betting, block related payment transactions and restrict gambling advertising in sport on 21 December.",
+      "verticals": [
+        "betting",
+        "sports-betting"
+      ],
+      "geographies": [
+        "cl"
+      ],
+      "topics": [
+        "advertising-rules",
+        "illegal-gambling",
+        "legislation",
+        "payments",
+        "sponsorship"
+      ],
+      "subjects": [],
+      "entities": [],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90263,
+      "date": "2026-12-22T15:22:31+00:00",
+      "modified": "2026-12-22T15:22:31+00:00",
+      "title": "Argentina&#8217;s Online Gambling Advertising and Welcome Bonus Ban Takes Effect",
+      "slug": "argentina-online-gambling-advertising-bonus-ban-law-27834-december-2026",
+      "url": "https://www.gamblee.com/articles/argentina-online-gambling-advertising-bonus-ban-law-27834-december-2026/",
+      "excerpt": "Argentina's Law 27,834 takes effect on 22 December, prohibiting online gambling advertising and welcome bonuses while introducing credit card restrictions, biometric identity checks and a national self-exclusion register.",
+      "verticals": [
+        "casino",
+        "gambling",
+        "sports-betting"
+      ],
+      "geographies": [
+        "ar"
+      ],
+      "topics": [
+        "advertising-rules",
+        "aml-kyc",
+        "bonuses-offers",
+        "deposit-loss-limits",
+        "illegal-gambling",
+        "legislation",
+        "payments",
+        "promotions",
+        "responsible-gambling",
+        "self-exclusion"
+      ],
+      "subjects": [
+        "loyalty-vip-loyalty-vip",
+        "promotion_type-leaderboard",
+        "promotion_type-leaderboard-competition",
+        "promotion_type-loyalty-program"
+      ],
+      "entities": [
+        "payment-method-credit-card",
+        "payment-method-debit-card"
+      ],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
     {
       "id": 90243,
       "date": "2026-12-19T19:17:07+00:00",

@@ -2,8 +2,44 @@
   "contract": "gamblee-article-coverage-index",
   "schema_version": 1,
   "source": "https://www.gamblee.com/wp-json/gamblee-core/v1/articles/coverage-index",
-  "total": 416,
+  "total": 417,
   "articles": [
+    {
+      "id": 90273,
+      "date": "2026-12-23T10:13:58+00:00",
+      "modified": "2026-12-23T10:13:58+00:00",
+      "title": "888poker and PokerStars to Leave Austria Ahead of 2027 Online Gambling Reform",
+      "slug": "austria-888poker-pokerstars-withdrawal-online-poker-licensing-2027",
+      "url": "https://www.gamblee.com/articles/austria-888poker-pokerstars-withdrawal-online-poker-licensing-2027/",
+      "excerpt": "888 says it stopped accepting deposits from Austrian customers on 22 December and will close accounts on 30 December, one day after PokerStars' scheduled exit. New Austrian online gambling concessions can take effect from October 2027.",
+      "verticals": [
+        "poker"
+      ],
+      "geographies": [
+        "at"
+      ],
+      "topics": [
+        "deposit-loss-limits",
+        "legislation",
+        "licensing",
+        "market-exit-closure",
+        "player-funds"
+      ],
+      "subjects": [],
+      "entities": [
+        "brand-888poker",
+        "company-evoke-plc",
+        "other-online-gambling",
+        "other-online-poker",
+        "other-pokerstars"
+      ],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
     {
       "id": 90266,
       "date": "2026-12-22T15:23:03+00:00",

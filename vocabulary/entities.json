@@ -2,7 +2,7 @@
   "contract": "gamblee-article-vocabulary-snapshot",
   "schema_version": "1.1",
   "dimension": "entities",
-  "total": 1304,
+  "total": 1305,
   "source": "https://www.gamblee.com/wp-json/gamblee-core/v1/articles/vocabulary/entities",
   "items": [
     {
@@ -5249,6 +5249,11 @@
       "slug": "payment-method-shiba-inu",
       "name": "Shiba Inu",
       "entity_type": "payment-method"
+    },
+    {
+      "slug": "brand-shittycasino",
+      "name": "shittycasino",
+      "entity_type": "other"
     },
     {
       "slug": "provider-shuffle-master",

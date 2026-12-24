@@ -2,8 +2,165 @@
   "contract": "gamblee-article-coverage-index",
   "schema_version": 1,
   "source": "https://www.gamblee.com/wp-json/gamblee-core/v1/articles/coverage-index",
-  "total": 420,
+  "total": 425,
   "articles": [
+    {
+      "id": 90449,
+      "date": "2026-12-24T13:21:26+00:00",
+      "modified": "2026-12-24T13:21:26+00:00",
+      "title": "China’s November Lottery Sales Rise 9.9&#37; to ¥57.8 Billion",
+      "slug": "china-november-2026-lottery-sales-sports-lottery-growth",
+      "url": "https://www.gamblee.com/articles/china-november-2026-lottery-sales-sports-lottery-growth/",
+      "excerpt": "China’s lottery sales reached ¥57.8 billion in November 2026 as sales of forecasting-based lottery products grew 28.8% and welfare lottery sales declined.",
+      "verticals": [
+        "draw-lotteries",
+        "lottery",
+        "scratch-cards"
+      ],
+      "geographies": [
+        "cn"
+      ],
+      "topics": [
+        "market-data-research"
+      ],
+      "subjects": [],
+      "entities": [],
+      "channels": [
+        "channel-neutral"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90446,
+      "date": "2026-12-24T13:21:06+00:00",
+      "modified": "2026-12-24T13:21:06+00:00",
+      "title": "Germany’s GGL Appoints Illegal Gambling Enforcement Chief to Executive Board",
+      "slug": "germany-ggl-nadja-wierzejewski-executive-board-january-2027",
+      "url": "https://www.gamblee.com/articles/germany-ggl-nadja-wierzejewski-executive-board-january-2027/",
+      "excerpt": "Nadja Wierzejewski will join Ronald Benter in leading Germany’s gambling regulator from 1 January 2027, restoring its two-member executive board.",
+      "verticals": [
+        "gambling"
+      ],
+      "geographies": [
+        "de"
+      ],
+      "topics": [
+        "illegal-gambling",
+        "leadership"
+      ],
+      "subjects": [],
+      "entities": [
+        "regulator-gemeinsame-glucksspielbehorde-der-lander-ggl"
+      ],
+      "channels": [
+        "channel-neutral"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90443,
+      "date": "2026-12-24T13:18:40+00:00",
+      "modified": "2026-12-24T13:18:40+00:00",
+      "title": "Hard Rock Bet Applies for Pennsylvania Online Casino and Sports Betting Licences",
+      "slug": "hard-rock-bet-pennsylvania-online-casino-sportsbook-licence-applications",
+      "url": "https://www.gamblee.com/articles/hard-rock-bet-pennsylvania-online-casino-sportsbook-licence-applications/",
+      "excerpt": "Pennsylvania’s regulator lists Hard Rock Bet’s online casino and sportsbook operator applications as pending. Neither licence has been granted and no launch date is confirmed.",
+      "verticals": [
+        "casino",
+        "sports-betting"
+      ],
+      "geographies": [
+        "us-pa"
+      ],
+      "topics": [
+        "licensing",
+        "market-entry"
+      ],
+      "subjects": [],
+      "entities": [
+        "regulator-pennsylvania-gaming-control-board-pgcb"
+      ],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90440,
+      "date": "2026-12-24T13:18:17+00:00",
+      "modified": "2026-12-24T13:18:17+00:00",
+      "title": "France Rejects Betclic’s Request to List Jake Paul vs Cédric Doumbé for Betting",
+      "slug": "france-anj-betclic-jake-paul-cedric-doumbe-betting-list-december-2026",
+      "url": "https://www.gamblee.com/articles/france-anj-betclic-jake-paul-cedric-doumbe-betting-list-december-2026/",
+      "excerpt": "The ANJ rejected two Betclic requests covering a boxing match and a tennis competition, while approving the Laver Cup and the World Athletics Ultimate Championship.",
+      "verticals": [
+        "sports-betting"
+      ],
+      "geographies": [
+        "fr"
+      ],
+      "topics": [
+        "regulation-law"
+      ],
+      "subjects": [
+        "athletics",
+        "boxing",
+        "tennis"
+      ],
+      "entities": [
+        "regulator-autorite-nationale-des-jeux-anj"
+      ],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90437,
+      "date": "2026-12-24T13:17:35+00:00",
+      "modified": "2026-12-24T13:17:35+00:00",
+      "title": "France Orders Betclic, Winamax and Three Other Operators to Cut 2027 Promotional Budgets",
+      "slug": "france-anj-five-operators-2027-promotional-budget-cuts",
+      "url": "https://www.gamblee.com/articles/france-anj-five-operators-2027-promotional-budget-cuts/",
+      "excerpt": "France’s gambling regulator has conditionally approved 17 promotional strategies for 2027, requiring five online operators to reduce proposed marketing or bonus expenditure.",
+      "verticals": [
+        "gambling",
+        "lottery",
+        "poker",
+        "sports-betting"
+      ],
+      "geographies": [
+        "fr"
+      ],
+      "topics": [
+        "advertising-rules",
+        "bonuses-offers",
+        "player-protection"
+      ],
+      "subjects": [
+        "bonus_type-free-bet"
+      ],
+      "entities": [
+        "brand-unibet",
+        "company-fdj-united",
+        "other-pokerstars",
+        "regulator-autorite-nationale-des-jeux-anj"
+      ],
+      "channels": [
+        "hybrid"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
     {
       "id": 90336,
       "date": "2026-12-23T20:10:49+00:00",

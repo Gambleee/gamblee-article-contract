@@ -1,6 +1,6 @@
 {
-  "schema_version": "1.6",
-  "research_policy_revision": 20261216,
+  "schema_version": "1.7",
+  "research_policy_revision": 20261224,
   "compatible_schema_versions": [
     "1.0",
     "1.1",
@@ -8,26 +8,28 @@
     "1.3",
     "1.4",
     "1.5",
-    "1.6"
+    "1.6",
+    "1.7"
   ],
   "entity": "gamblee_bonus_research",
   "rules": [
     "Before serialization, apply the Event override first: scheduled competitive/playable campaigns such as slot or poker tournaments, freerolls, leaderboards, casino races and scheduled bingo rooms/sessions are Events, even when signup or a fresh deposit is required.",
-    "Apply the Promo override next: prize draws, raffles, giveaways, sweepstakes, random-winner competitions, missions/challenges, cashback, loyalty mechanics, free daily wheels and mystery boxes are Promos. EXCEPTION: a direct deposit-triggered Mega Wheel or reload wheel is a Bonus, not a Promotion, when the new deposit activates the wheel reward.",
+    "Apply the Promo override next: prize draws, raffles, giveaways, sweepstakes, random-winner competitions, missions/challenges, standalone cashback, loyalty mechanics, free daily wheels and mystery boxes are Promos. EXCEPTION: a direct deposit-triggered Mega Wheel or reload wheel is a Bonus, not a Promotion, when the new deposit activates the wheel reward.",
     "After those overrides, a Bonus is only a signup/new-customer offer or an offer whose specific direct-reward claim/activation requires a new upfront deposit.",
     "Existing-depositor, funded-player, VIP or active-customer status alone does not make an item a Bonus.",
     "Reward type alone does not determine classification.",
-    "Classification examples: Welcome matches, new-deposit rewards, and deposit-triggered Mega Wheel/reel spins are Bonuses (including uncalculable ones); daily free wheels not triggered by a new deposit, prize draws, cashback, missions and giveaways are Promotions; scheduled competitions, poker freerolls and leaderboards are Events.",
+    "Classification examples: Welcome matches, new-deposit rewards, and deposit-triggered Mega Wheel/reel spins are Bonuses (including uncalculable ones); daily free wheels not triggered by a new deposit, prize draws, standalone cashback, missions and giveaways are Promotions; scheduled competitions, poker freerolls and leaderboards are Events.",
     "Apply the Event → Promo → Bonus classification sequence to every candidate immediately before serializing. If unverified, omit the candidate; never force an Event/Promo into Bonus JSON or schema_gaps.",
     "Bonus JSON serializes only Bonus-classified offers. Omit Event- and Promo-classified items entirely from offers and schema_gaps.",
     "schema_gaps is reserved only for genuine Bonus-classified offers whose mechanics cannot be represented by this contract. Never report an Event- or Promo-classified item as a Bonus schema gap.",
-    "ONE MARKET AND ONE CURRENCY per v1.6 Bonus record, with independent eligibility, amounts, wagering, sources and one stable offer_key. market must be a single targeted ISO country or subdivision (never empty/GLOBAL); currencies must contain exactly one code; included_countries must be empty. Related regional variants may share campaign_family_id but never share the same bonus_id or offer_key.",
-    "MARKET-SPECIFIC RESEARCH: Work the primary Gamblee country/subdivision research checklist (GB, IE, CA, US), research each eligible brand-market offer independently, and preserve its actual offer currency. Approved brand availability and the exact operator denomination may establish a conservative target-market context, but do NOT claim the operator explicitly listed every market. Look for localized terms. If a regional reward or wagering rule cannot be substantiated, mark research incomplete and do not create that regional variant. Keep all unrelated historical posts unchanged. UKGC wagering must be checked against current official GB-specific terms; any apparent multiple >10x blocks import pending review, never automatically rewrite it to 10x.",
-    "MARKETS AND CAMPAIGN IDENTITY: For NEW Bonus, Promotion and Event research focus on approved GB, IE, CA and US (including supported subdivisions). AU, NZ and ZA are secondary markets: research them only when explicitly requested and permitted by the relevant contract. Existing secondary and other out-of-scope records remain historical context and must not be retired by omission. BONUS v1.6 ONLY: one explicit supported market per Bonus, one independently substantiated currency, and one applicable set of qualification and wagering terms per offer. Closely related Bonus regional variants can share optional campaign_family_id, but must have distinct offer_key and bonus_id. No market=empty, GLOBAL Bonus or multi-currency Bonus import. A permitted brand market is a RESEARCH CANDIDATE, not proof that a campaign applies or that its conditions match another region. Verify first-party regional financial terms; if uncertain, mark research incomplete and avoid creating that Bonus. Never assume a UK 10x wagering term simply because the UKGC cap exists. PROMOTION v1.4 and EVENT: preserve their native grouping model (markets=[] when not operator-explicit and multiple advertised currencies when mechanics match). A denomination is not conclusive country evidence; distinguish GBP/GB, EUR/IE, CAD/CA, USD with operator context, and preserve CA/US province/state restrictions. Do not invent converted amounts, revise licences, override country exclusions or replace an existing ID without matching the exact regional variant.",
+    "Bonus v1.7 requires exactly one advertised ISO currency per record. If the campaign names a market, use that country or subdivision. Where the campaign names no market, set market=\"\" and included_countries=[] so matching uses its currency and existing brand and product eligibility. A currency match is inferred and never establishes operator permission or changes brand availability. A bare $ alone does not establish USD.",
+    "For several explicitly named countries with identical eligibility, reward, wagering and qualification terms, set market=\"GLOBAL\" with at least two distinct ISO countries in included_countries. No unrestricted GLOBAL. Keep country-specific exceptions and different campaign terms separate. Retain regional exclusions. Never apply the same campaign to an excluded or prohibited market. For GB, including possible matches by currency, verify the wagering basis and multiple. Never invent or auto-correct a wagering requirement.",
+    "For Bonuses and Promotions, research each advertised currency once per distinct set of terms. Explicit offer markets and restrictions take precedence. When silent, leave market=\"\" for Bonus v1.7 or markets=[] for Promotion v1.4 and supply actual currencies. Gamblee derives eligible markets from currency, brand and product. Never infer a state or province, convert amounts or broaden a local campaign. Bonus uses one currency per offer. For identical terms explicitly covering several countries use market=GLOBAL with included_countries naming them, never an unrestricted GLOBAL Bonus. Split different conditions or currencies into distinct Bonus keys with optional shared campaign_family_id. Promotions retain their native grouping. Never guess UK wagering, overwrite a different variant, or retire by omission. One current, detailed source approved in the private brand prompt may substantiate ordinary offer facts within its scope if official retrieval fails. Official evidence is required for codes, brand availability, network participation and withdrawal. Preserve separate Event rules.",
+    "Check current cashback separately for each eligible product and market. Research recurring and one-off campaigns, including welcome packs. For a standalone cashback campaign, include cashback in promotion_types, even for mixed VIP rewards. Use the actual verticals and schedule.recurrence. A single claim is one_time. Weekly credit alone does not establish weekly eligibility. Use reward.percent, reward.cashback_rate_type, reward.max_reward_amount, reward.cashback_cap_status and reward.cashback_cap_period. For mixed rewards, supply the percentage and monetary maximum only for verified cashback. Leave unrelated benefits in the description. Use a null percent and a suitable value_mode when no rate is published. Keep cashback bundled with a genuine signup or new-deposit Bonus in components.cashback with cashback=true, cashback_rate, rate_type, max_cashback, cap_status and cap_period. Never create a second campaign for that component. Use fixed for a flat percentage and up_to for a variable or tiered maximum. A monetary cap alone does not change a fixed rate. Record the advertised currency and cap reset period separately. Only an explicit statement can establish uncapped. Use unknown for unverified terms. Check the review for permanent benefits. Keep a standing benefit in Product Coverage unless its terms belong to an existing linked Promotion. Capture separate promotional campaigns in Offers. Verify the qualifying basis, eligibility, payout form and dates. Distinguish cash from bonus funds and wagering or cashout limits from the cashback cap. Preserve source evidence. Do not copy a standing review benefit into a Bonus, infer cashback from loyalty membership or include poker rakeback as casino cashback.",
     "Exclude ordinary standalone poker tournaments; cover a genuine tournament series as one campaign, not its individual tournaments.",
-    "Offer titles use <Brand> <Market label> <Vertical> Offer • <Reward>, with full market labels such as United Kingdom and Canada, Alberta. The v1.6 market label is required because the variant is scoped. If the title would exceed 65 characters, omit <Vertical> first. Do not truncate verified reward text merely to retain the vertical label.",
-    "Currencies use the canonical Bonus Offer ISO 4217 vocabulary. Each new Bonus v1.6 offer has exactly one currency and one explicitly scoped market; no GLOBAL/ROW combined offers.",
-    "Related Bonus campaign variants can share an optional stable campaign_family_id, but must be separate records by market/currency. Do not merge GB/GBP and IE/EUR even if the initial promotional headline looks similar: terms, welcome limits and legal restrictions are evaluated independently.",
+    "Offer titles use <Brand> <Scope> <Vertical> Offer • <Reward>. Use a full market label for one explicit market and the denomination for inferred or shared offers. If the title would exceed 65 characters, omit <Vertical> first. Do not truncate verified reward text merely to retain the vertical.",
+    "Use ISO 4217 currency codes from the canonical Bonus vocabulary. Never infer a currency conversion or reuse a monetary amount across denominations.",
+    "Related variants may share campaign_family_id. A different scope, currency, product or distinct set of terms requires a separate offer_key and bonus_id. Preserve the existing key when updating the same offer.",
     "Automatic Bonus card display is authoritative: copy.card_primary, copy.card_secondary and copy.card_terms must all be null in AI research output. The importer intentionally does NOT write these override fields or display_offer_text; previously set manual WordPress overrides are preserved in the database but are ignored wherever automatic structured copy is available. Non-null override fields are rejected on import. copy.display_offer remains a canonical contract-validation value, not an instruction to override the card.",
     "Match-bonus display copy is canonical. When components.match_bonus is enabled, copy.display_offer must be exactly <match_percent>% up to <currency><max_bonus_match> with no prefix or extra wording (for example 100% up to £100 or 100% up to TSh 20,000). Public offer copy uses the canonical currency symbol/display token, never the raw ISO code. Use the sole currencies entry as the display currency; the importer normalizes this from the structured component values.",
     "A multi-stage deposit pack is one offer. Capture all stages in multi_step.rows; structured reward components describe the first stage unless a future schema explicitly models later stages.",
@@ -38,26 +40,27 @@
     "analysis.status is offer-level; unsupported numeric expectations must never be fabricated. supported_and_analyzable requires a guaranteed numeric component; not_calculable carries a factual text headline for deposit-triggered Mega Wheel/random/personalised rewards and displays the offer rather than a monetary EV. Unknown ancillary component data can remain null. Components for a pure variable wheel may be {}.",
     "Free-spin valuation default: when the operator does not state value_per_spin and every offer currency is one of EUR, GBP, USD, CAD, AUD or NZD, use 0.10 per spin. This is a Gamblee valuation assumption, not an operator-stated term. An explicit operator value always overrides it. Do not apply the 0.10 fallback to currencies with materially different unit scales such as ZAR.",
     "The free-spin value fallback applies only to a GUARANTEED, known spin count; do not treat a prize-wheel possible maximum (e.g. up to 500 spins) as a guaranteed amount. For variable or random deposit rewards use not_calculable and describe the reward in copy.display_offer. Ordinary guaranteed Free Spins remain supported_and_analyzable with valid fallback values.",
-    "urls.offer is only for a Gamblee-approved/tracked commercial deep link. Never substitute a generic official brand website, ordinary promotion page, affiliate-programme homepage, evidence URL, or guessed tracking URL. Put ordinary official promotion pages in evidence and leave urls.offer null so Gamblee inherits the canonical brand market/vertical Commercial Link. urls.terms may use a direct official terms URL.",
+    "Set urls.offer to null. Existing commercial destinations stay in place on refresh and new offers inherit brand links. Put campaign pages in evidence. Set urls.terms to null or a direct HTTPS terms page on the official brand domain without tracking parameters.",
     "Use included_subdivisions when a broad country offer is available only in named subdivisions; use excluded_subdivisions when it applies broadly except named subdivisions. Never use both for the same subdivision.",
-    "Bonus v1.6 never uses included_countries or GLOBAL. Related regional campaigns need separate offer records and, where documented, a shared campaign_family_id. Known brand and regional restrictions still apply.",
+    "Use included_subdivisions only for an explicitly named parent country. Excluded subdivisions must belong to a candidate or named country. Known brand and regional restrictions still apply.",
     "Use eligibility_devices only for real device restrictions. Empty means no device restriction.",
     "Reward expiry values are paired with explicit units (hours, days or weeks). Legacy schema 1.0 payloads without units are interpreted as days.",
     "taxonomy_additions may propose genuinely missing eligible_game, excluded_payment_methods or scoring_penalty terms. Structural vocabularies such as bonus_type and bonus_vertical remain locked.",
     "brand_availability_changes may propose evidence-backed country or US/Canada subdivision additions/removals discovered while researching current official offer terms. Every change requires a reason and at least one first-party URL on a stored canonical brand domain. A country addition may include name; when a valid ISO code has no existing Gamblee Country record, the importer may create that Country record from the canonical name. Do not infer removals from the absence of an offer.",
-    "Offer validation may rely on an availability addition in the same payload. Availability changes are applied only after every Bonus Offer in the payload imports successfully.",
+    "Treat brand availability proposals separately. Currency matching and named groups require existing brand eligibility. Never use an unapproved proposal to establish a target market.",
     "A required but operator-selected or dynamically supplied promo code uses bonus_code_requirement=required_unspecified rather than inventing a code.",
     "Do not drop or misclassify a direct-deposit Bonus because its monetary value cannot be computed. Model deposit-triggered Mega Wheel as a not_calculable Bonus with honest display_offer and empty components where no guaranteed value exists. An ordinary daily/free wheel with no newly qualifying deposit stays a Promotion. Draws and lotteries stay Promotions.",
     "Bonus codes MUST NEVER come from third-party affiliates, coupon listings, comparison sites, forums or search snippets; these may attribute customers to another affiliate. A known code is permitted only when the exact code is visibly published on an official canonical brand domain. Set bonus_code_requirement=required_known, bonus_code and bonus_code_source_url to the direct first-party page, and include the page in offer evidence. Otherwise use required_unspecified with bonus_code=null and bonus_code_source_url=null. Never repeat unverified codes in copy.",
     "Generate one complete strict JSON object with no markdown fences, comments, trailing commas or placeholders. Validate the whole JSON before delivery. For large payloads provide a genuine complete .json file; never truncate, abbreviate or split the JSON.",
     "Return only actionable bonus_reconciliation rows: an evidence-backed ended campaign or a material status change. Omit unchanged and not_found records; omission never retires anything. A dated official campaign schedule that has elapsed can prove its end, but a disappeared page or silence cannot.",
-    "Research output gate BEFORE serialization: if no verified new campaign, materially revised existing campaign or evidenced end, output exactly NO ACTIONABLE CHANGES as plain text and NO JSON. Do not output unchanged or not_found reconciliation rows. Verified official fixed end dates that have already elapsed are sufficient evidence of expiry; a missing page or silence is not. Only actionable records go into JSON; this does not modify importer validation.",
+    "If no actionable change was found after actually checking the relevant sources, output NO ACTIONABLE CHANGES in the standalone workflow. If access or unresolved terms prevented assessment, report incomplete coverage with just the affected URLs and missing details. Keep other confirmed campaigns in the import. Use the combined workflow coverage fields when requested.",
     "Stable offer_key is the primary regional idempotency key. Reuse the same offer_key only for the same market and currency, and never to turn an IE or CA offer into GB. Narrowing an existing multi-currency Bonus requires an explicit bonus_id and review of lost market coverage. Otherwise a new region needs its own key and ID.",
     "Use excluded_card_bins only when official terms explicitly list excluded payment-card BIN/IIN prefixes.",
     "Use qualification_window_value + qualification_window_unit for a deadline to complete a qualifying action or use a pre-reward token; reward expiry remains component-specific.",
     "When qualifying spend is defined as a multiple of a deposit or bonus amount, use qualification_spend_multiplier + qualification_spend_basis instead of guessing a fixed minimum_spend.",
     "Use components.external_reward for non-cash third-party value such as vouchers or gift cards. Use components.free_rounds for branded game rounds such as Free Flights or Free Crossings rather than force-fitting them into free_spins.",
-    "Prefer operator evidence for campaign identity, headline reward amounts and material financial conditions. Credible current specific secondary evidence may help with ancillary mechanics when original terms are incomplete. For Bonus v1.6, use one Gamblee-approved researched market and one independently documented denomination per variant. This target market is not an assertion that the operator named it. If applicability or financial terms are uncertain, report incomplete coverage rather than import an inferred multi-region Bonus. Changes to brand availability, regulatory claims and exact bonus codes remain first-party-only; never invent terms or numbers."
+    "Use an official campaign page or an approved, current, product- and market-specific source for ordinary offer mechanics according to the active source policy. One qualifying source suffices. For material conflicts, ambiguous terms or exclusive affiliate deals, identify the missing information. Never copy third-party tracking URLs. Exact codes, brand availability changes, regulatory claims and confirmed campaign retirement require official evidence. A blocked page alone does not mean there are no offers.",
+    "Research output gate BEFORE serialization: if no verified new campaign, materially revised existing campaign or evidenced end, output exactly NO ACTIONABLE CHANGES as plain text and NO JSON. Do not output unchanged or not_found reconciliation rows. Verified official fixed end dates that have already elapsed are sufficient evidence of expiry; a missing page or silence is not. Only actionable records go into JSON; this does not modify importer validation."
   ],
   "analysis_statuses": [
     "supported_and_analyzable",
@@ -2248,6 +2251,10 @@
     {
       "slug": "wolf-gold",
       "name": "Wolf Gold"
+    },
+    {
+      "slug": "xmas-rooster",
+      "name": "Xmas Rooster"
     }
   ],
   "taxonomy_additions": {
@@ -2863,6 +2870,36 @@
           "type": "number",
           "nullable": true
         },
+        "rate_type": {
+          "type": "enum",
+          "choices": [
+            "fixed",
+            "up_to",
+            "unknown"
+          ],
+          "nullable": true
+        },
+        "cap_status": {
+          "type": "enum",
+          "choices": [
+            "capped",
+            "uncapped",
+            "unknown"
+          ],
+          "nullable": true
+        },
+        "cap_period": {
+          "type": "enum",
+          "choices": [
+            "daily",
+            "weekly",
+            "monthly",
+            "per_claim",
+            "other",
+            "unknown"
+          ],
+          "nullable": true
+        },
         "cashback_returned_as": {
           "type": "enum",
           "choices": [
@@ -3338,6 +3375,32 @@
       }
     }
   },
+  "market_examples": {
+    "currency_match": {
+      "market": "",
+      "currencies": [
+        "EUR"
+      ],
+      "included_countries": []
+    },
+    "explicit": {
+      "market": "CA-AB",
+      "currencies": [
+        "CAD"
+      ],
+      "included_countries": []
+    },
+    "same_terms_in_named_countries": {
+      "market": "GLOBAL",
+      "currencies": [
+        "EUR"
+      ],
+      "included_countries": [
+        "IE",
+        "ES"
+      ]
+    }
+  },
   "offer_shape": {
     "offer_key": "stable-lowercase-key",
     "bonus_id": null,
@@ -3422,7 +3485,7 @@
     "additionalProperties": false,
     "properties": {
       "schema_version": {
-        "const": "1.6"
+        "const": "1.7"
       },
       "brand_id": {
         "type": "integer",
@@ -3704,7 +3767,8 @@
             },
             "market": {
               "type": "string",
-              "pattern": "^[A-Z]{2}(-[A-Z0-9]+)?$"
+              "pattern": "^(?:[A-Z]{2}(?:-[A-Z0-9]{2,3})?|GLOBAL)?$",
+              "description": "Explicit ISO market, empty string for currency matching, or GLOBAL for named countries with identical terms."
             },
             "currency": {
               "type": "string"
@@ -3712,7 +3776,8 @@
             "currencies": {
               "type": "array",
               "items": {
-                "type": "string"
+                "type": "string",
+                "pattern": "^[A-Z]{3}$"
               },
               "minItems": 1,
               "maxItems": 1
@@ -3759,9 +3824,10 @@
             "included_countries": {
               "type": "array",
               "items": {
-                "type": "string"
+                "type": "string",
+                "pattern": "^[A-Z]{2}$"
               },
-              "maxItems": 0
+              "uniqueItems": true
             },
             "included_subdivisions": {
               "type": "array",
@@ -5220,6 +5286,54 @@
                         }
                       ]
                     },
+                    "rate_type": {
+                      "anyOf": [
+                        {
+                          "type": "string",
+                          "enum": [
+                            "fixed",
+                            "up_to",
+                            "unknown"
+                          ]
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    },
+                    "cap_status": {
+                      "anyOf": [
+                        {
+                          "type": "string",
+                          "enum": [
+                            "capped",
+                            "uncapped",
+                            "unknown"
+                          ]
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    },
+                    "cap_period": {
+                      "anyOf": [
+                        {
+                          "type": "string",
+                          "enum": [
+                            "daily",
+                            "weekly",
+                            "monthly",
+                            "per_claim",
+                            "other",
+                            "unknown"
+                          ]
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    },
                     "cashback_returned_as": {
                       "anyOf": [
                         {
@@ -6356,10 +6470,7 @@
               "additionalProperties": false,
               "properties": {
                 "offer": {
-                  "type": [
-                    "string",
-                    "null"
-                  ]
+                  "type": "null"
                 },
                 "terms": {
                   "type": [
@@ -6421,6 +6532,52 @@
             "vertical",
             "bonus_types",
             "evidence"
+          ],
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "market": {
+                    "const": "GLOBAL"
+                  }
+                }
+              },
+              "then": {
+                "required": [
+                  "included_countries"
+                ],
+                "properties": {
+                  "included_countries": {
+                    "minItems": 2
+                  }
+                }
+              },
+              "else": {
+                "properties": {
+                  "included_countries": {
+                    "maxItems": 0
+                  }
+                }
+              }
+            },
+            {
+              "if": {
+                "properties": {
+                  "market": {
+                    "not": {
+                      "pattern": "^[A-Z]{2}$"
+                    }
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "included_subdivisions": {
+                    "maxItems": 0
+                  }
+                }
+              }
+            }
           ]
         }
       },
@@ -6520,13 +6677,13 @@
       "offers"
     ],
     "$schema": "https://json-schema.org/draft/2020-12/schema",
-    "title": "Gamblee Bonus Research JSON v1.6 — importer-aligned",
-    "description": "Structural schema only. Import also enforces live brand scope, taxonomy membership, classification, authored variable-reward explanation, first-party source verification, duplicate offer keys and reconciliation ownership."
+    "title": "Gamblee Bonus Research JSON v1.7 — importer-aligned",
+    "description": "Structural schema only. Import also enforces live brand scope, taxonomy membership, classification, authored variable-reward explanation, source policy, duplicate offer keys and reconciliation ownership."
   },
-  "import_example_v16": {
-    "schema_version": "1.6",
+  "import_example_v17": {
+    "schema_version": "1.7",
     "brand_id": 123,
-    "researched_at": "2026-11-02T00:00:00+00:00",
+    "researched_at": "2026-12-23T00:00:00+00:00",
     "taxonomy_additions": {
       "eligible_game": [],
       "excluded_payment_methods": [],
@@ -6634,9 +6791,9 @@
     "schema_gaps": []
   },
   "root_shape": {
-    "schema_version": "1.6",
+    "schema_version": "1.7",
     "brand_id": 123,
-    "researched_at": "2026-12-23T19:04:24+00:00",
+    "researched_at": "2026-12-24T01:31:31+00:00",
     "taxonomy_additions": {
       "eligible_game": [],
       "excluded_payment_methods": [],

@@ -1,7 +1,7 @@
 {
   "schema": "Gamblee Promotion Research JSON",
   "schema_version": "1.4",
-  "research_policy_revision": 20261216,
+  "research_policy_revision": 20261224,
   "compatible_schema_versions": [
     "1.3",
     "1.4"
@@ -9,7 +9,7 @@
   "purpose": "Research current or officially announced upcoming brand promotions and map verified facts into the canonical Gamblee Promotion CPT.",
   "principles": [
     "Before serialization, apply the Event override first: scheduled competitive/playable campaigns such as slot or poker tournaments, freerolls, leaderboards, casino races and scheduled bingo rooms/sessions belong in Event JSON, even when deposit-gated.",
-    "Apply the Promo override next: prize draws, raffles, giveaways, sweepstakes, random-winner competitions, missions/challenges, cashback, loyalty mechanics, free/daily prize wheels and mystery boxes remain Promos even when time-limited or deposit-gated. Exception: a new-deposit-triggered Mega Wheel or Reel whose immediate reward is the spin itself belongs in Bonus JSON, including uncalculable outcomes.",
+    "Apply the Promo override next: prize draws, raffles, giveaways, sweepstakes, random-winner competitions, missions/challenges, standalone cashback, loyalty mechanics, free/daily prize wheels and mystery boxes remain Promos even when time-limited or deposit-gated. Exception: a new-deposit-triggered Mega Wheel or Reel whose immediate reward is the spin itself belongs in Bonus JSON, including uncalculable outcomes.",
     "After those overrides, a Bonus is a signup/new-customer offer or an offer whose specific direct-reward claim/activation requires a new upfront deposit. Promotion JSON serializes only Promo-classified items.",
     "Omit Bonus- and Event-classified items from promotions and schema_gaps.",
     "Existing-depositor, funded-player, VIP or active-customer status alone does not make an item a Bonus.",
@@ -17,7 +17,8 @@
     "schema_gaps is reserved only for genuine Promo-classified campaigns whose mechanics cannot be represented by this contract. Never report a Bonus- or Event-classified item as a Promotion schema gap.",
     "One promotion object may cover multiple confirmed markets and verticals when reward, qualification and schedule mechanics are materially identical.",
     "Split promotions when terms, reward mechanics, qualification rules or schedule differ materially by market or vertical.",
-    "MARKETS AND CAMPAIGN IDENTITY: For NEW Bonus, Promotion and Event research focus on approved GB, IE, CA and US (including supported subdivisions). AU, NZ and ZA are secondary markets: research them only when explicitly requested and permitted by the relevant contract. Existing secondary and other out-of-scope records remain historical context and must not be retired by omission. BONUS v1.6 ONLY: one explicit supported market per Bonus, one independently substantiated currency, and one applicable set of qualification and wagering terms per offer. Closely related Bonus regional variants can share optional campaign_family_id, but must have distinct offer_key and bonus_id. No market=empty, GLOBAL Bonus or multi-currency Bonus import. A permitted brand market is a RESEARCH CANDIDATE, not proof that a campaign applies or that its conditions match another region. Verify first-party regional financial terms; if uncertain, mark research incomplete and avoid creating that Bonus. Never assume a UK 10x wagering term simply because the UKGC cap exists. PROMOTION v1.4 and EVENT: preserve their native grouping model (markets=[] when not operator-explicit and multiple advertised currencies when mechanics match). A denomination is not conclusive country evidence; distinguish GBP/GB, EUR/IE, CAD/CA, USD with operator context, and preserve CA/US province/state restrictions. Do not invent converted amounts, revise licences, override country exclusions or replace an existing ID without matching the exact regional variant.",
+    "For Bonuses and Promotions, research each advertised currency once per distinct set of terms. Explicit offer markets and restrictions take precedence. When silent, leave market=\"\" for Bonus v1.7 or markets=[] for Promotion v1.4 and supply actual currencies. Gamblee derives eligible markets from currency, brand and product. Never infer a state or province, convert amounts or broaden a local campaign. Bonus uses one currency per offer. For identical terms explicitly covering several countries use market=GLOBAL with included_countries naming them, never an unrestricted GLOBAL Bonus. Split different conditions or currencies into distinct Bonus keys with optional shared campaign_family_id. Promotions retain their native grouping. Never guess UK wagering, overwrite a different variant, or retire by omission. One current, detailed source approved in the private brand prompt may substantiate ordinary offer facts within its scope if official retrieval fails. Official evidence is required for codes, brand availability, network participation and withdrawal. Preserve separate Event rules.",
+    "Check current cashback separately for each eligible product and market. Research recurring and one-off campaigns, including welcome packs. For a standalone cashback campaign, include cashback in promotion_types, even for mixed VIP rewards. Use the actual verticals and schedule.recurrence. A single claim is one_time. Weekly credit alone does not establish weekly eligibility. Use reward.percent, reward.cashback_rate_type, reward.max_reward_amount, reward.cashback_cap_status and reward.cashback_cap_period. For mixed rewards, supply the percentage and monetary maximum only for verified cashback. Leave unrelated benefits in the description. Use a null percent and a suitable value_mode when no rate is published. Keep cashback bundled with a genuine signup or new-deposit Bonus in components.cashback with cashback=true, cashback_rate, rate_type, max_cashback, cap_status and cap_period. Never create a second campaign for that component. Use fixed for a flat percentage and up_to for a variable or tiered maximum. A monetary cap alone does not change a fixed rate. Record the advertised currency and cap reset period separately. Only an explicit statement can establish uncapped. Use unknown for unverified terms. Check the review for permanent benefits. Keep a standing benefit in Product Coverage unless its terms belong to an existing linked Promotion. Capture separate promotional campaigns in Offers. Verify the qualifying basis, eligibility, payout form and dates. Distinguish cash from bonus funds and wagering or cashout limits from the cashback cap. Preserve source evidence. Do not copy a standing review benefit into a Bonus, infer cashback from loyalty membership or include poker rakeback as casino cashback.",
     "Exclude ordinary standalone poker tournaments; cover a genuine tournament series as one campaign, not its individual tournaments.",
     "Do not author derived availability, editorial Featured state or Pretty Link destinations.",
     "CAMPAIGN IDENTITY: Use campaign_family_id + campaign_variant_id for every shared campaign. Select a known family and variant from the owner-group registry when the same named campaign and material mechanics are independently verified; otherwise propose stable new lowercase-hyphen identifiers. campaign_family_id names the official campaign family, NEVER the generic promotion_type. campaign_variant_id distinguishes materially different rewards, qualification, wagering, schedule, code or eligible markets. The importer checks exact IDs and actual mechanic fingerprints; identical IDs do not override conflicting evidence.",
@@ -26,9 +27,9 @@
     "Network campaigns including software-provider campaigns require neutral public copy. Provider-group promotion titles are brand-neutral. ALL public-facing copy (content_html, terms.summary) must also be network-neutral. Never name or frame the shared campaign around the researched brand or arbitrary direct/source casino. Describe the campaign mechanic, reward, confirmed common terms, and material market distinctions; keep individual source-brand attribution in evidence only. Provider-group membership requires verification; do not infer every member is eligible from one brand page.",
     "Output promotion_reconciliation rows only for actionable, evidence-backed retirements or material status changes to currently published campaigns. Omit unchanged, unverified and already-draft/unpublished existing posts; absence does not deactivate them. ended requires an official dated end schedule or affirmative official withdrawal/replacement evidence, not merely a missing page. For a provider-group campaign, verify the canonical group campaign ended, not merely that one brand removed the advert.",
     "Research output gate BEFORE serialization: if no verified new campaign, no materially revised existing campaign, and no evidenced end of an existing campaign, output exactly NO ACTIONABLE CHANGES as plain text and NO JSON. Do not serialize unchanged or not_found rows. When actions exist, include only actionable records. An existing official date-specific end schedule may prove expiry after its end; silence or an inaccessible page cannot.",
-    "Before issuing a NO ACTIONABLE CHANGES decision, check the whole current official promotions hub, campaign detail/terms links and confirmed market-specific pages. Inventory and classify visible live candidates internally against existing posts; do not stop after finding already-expired offers. Do not fabricate missing campaigns when the hub cannot be accessed.",
+    "Before issuing a NO ACTIONABLE CHANGES decision, check accessible campaign, terms and market pages and approved alternatives. Record any remaining coverage gaps. Inventory and classify visible live candidates internally against existing posts; do not stop after finding already-expired offers. Do not fabricate missing campaigns when the hub cannot be accessed.",
     "Use excluded_casinos only for explicitly evidenced group-member exceptions. Do not infer exclusions from silence. Brand-only promotions must leave provider_group null.",
-    "Prefer first-party material for campaign identity, reward amounts, dates and binding financial restrictions. A credible, current, specific secondary source may support ancillary commercial mechanics when the official material is inaccessible; never fabricate figures or claim they are official. If the operator does not name eligible countries, markets=[] with the advertised currencies[] is valid; Gamblee infers market visibility without independent proof for every derived country. Only explicitly named market codes belong in markets[]. Known restrictions override inference. Changes to brand availability, regulatory claims and exact promo codes still require official evidence.",
+    "Prefer first-party material for campaign identity, reward amounts, dates and binding financial restrictions. If official material is inaccessible or incomplete, one current detailed source marked Trusted in the private research prompt can establish ordinary offer facts within its approved scope. Cite its detail page and do not claim first-party verification. Conditional or conflicting evidence requires review. If the operator does not name eligible countries, markets=[] with the advertised currencies[] is valid; Gamblee infers market visibility without independent proof for every derived country. Only explicitly named market codes belong in markets[]. Known restrictions override inference. Changes to brand availability, regulatory claims and exact promo codes still require official evidence.",
     "Never invent missing numeric mechanics, promo codes, dates or restrictions.",
     "If a current Promo-classified campaign cannot be represented faithfully, report it in schema_gaps instead of force-fitting it.",
     "Use an existing promotion_id only when the researched promotion is clearly the same continuing or revised promotion.",
@@ -1163,6 +1164,10 @@
     {
       "slug": "wolf-gold",
       "name": "Wolf Gold"
+    },
+    {
+      "slug": "xmas-rooster",
+      "name": "Xmas Rooster"
     }
   ],
   "provider_groups": [
@@ -1591,7 +1596,7 @@
         "Include eligibility and material exclusions/restrictions when known.",
         "For tiered, recurring, leaderboard, prize-draw or variable-reward promotions, explain the actual tier/scoring/draw/reset mechanic rather than summarising it vaguely.",
         "Derived arithmetic may be included only when it follows directly from verified terms and the calculation is transparent.",
-        "Avoid repetition, generic padding, copied terms or made-up values. If the official evidence cannot support 220 meaningful words and the required structure, omit that promotion rather than creating filler.",
+        "Avoid repetition, generic padding, copied terms or made-up values. If the evidence cannot support 220 meaningful words and the required structure, omit that promotion rather than creating filler.",
         "Write only for the end reader. Never explain Gamblee research scope, market mapping, schema choices, taxonomy choices, importer behaviour, why a structured field is null, or why a market/date was not inferred.",
         "If a genuinely useful player-facing fact is unstated, say so neutrally only when relevant (for example, \"No expiry date is stated\"). Do not explain how the omission affected internal data modelling.",
         "Keep research uncertainty and mapping rationale in evidence.notes, not content_html or terms.summary.",
@@ -1637,6 +1642,24 @@
       "returning",
       "vip",
       "targeted",
+      "unknown"
+    ],
+    "cashback_rate_type": [
+      "fixed",
+      "up_to",
+      "unknown"
+    ],
+    "cashback_cap_status": [
+      "capped",
+      "uncapped",
+      "unknown"
+    ],
+    "cashback_cap_period": [
+      "daily",
+      "weekly",
+      "monthly",
+      "per_claim",
+      "other",
       "unknown"
     ],
     "reward_type": [
@@ -1780,6 +1803,9 @@
       "percent": null,
       "count": null,
       "max_reward_amount": null,
+      "cashback_rate_type": null,
+      "cashback_cap_status": null,
+      "cashback_cap_period": null,
       "prize_pool_amount": 10000,
       "payout_type": "cash",
       "credit_timing": "after_promotion",
@@ -1815,7 +1841,7 @@
     "evidence": {
       "primary_source_url": "https://operator.example/promotion",
       "terms_source_url": "https://operator.example/promotion-terms",
-      "source_checked_at": "2026-12-23T19:04:25+00:00",
+      "source_checked_at": "2026-12-24T01:31:32+00:00",
       "research_status": "verified",
       "notes": null
     }
@@ -1823,7 +1849,7 @@
   "root_shape": {
     "schema_version": "1.4",
     "brand_id": 123,
-    "researched_at": "2026-12-23T19:04:25+00:00",
+    "researched_at": "2026-12-24T01:31:32+00:00",
     "taxonomy_additions": {
       "promotion_type": [],
       "eligible_game": []

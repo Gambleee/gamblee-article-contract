@@ -2,8 +2,96 @@
   "contract": "gamblee-article-coverage-index",
   "schema_version": 1,
   "source": "https://www.gamblee.com/wp-json/gamblee-core/v1/articles/coverage-index",
-  "total": 417,
+  "total": 420,
   "articles": [
+    {
+      "id": 90336,
+      "date": "2026-12-23T20:10:49+00:00",
+      "modified": "2026-12-23T20:10:49+00:00",
+      "title": "Bulgaria Seeks EU Rules to Enforce National Gambling Advertising Bans",
+      "slug": "bulgaria-eu-digital-services-act-gambling-advertising-ban-december-2026",
+      "url": "https://www.gamblee.com/articles/bulgaria-eu-digital-services-act-gambling-advertising-ban-december-2026/",
+      "excerpt": "Bulgaria’s Cabinet has adopted a position asking the European Commission to require major online platforms and search engines to prevent gambling ads from reaching users covered by national advertising bans.",
+      "verticals": [
+        "gambling"
+      ],
+      "geographies": [
+        "bg"
+      ],
+      "topics": [
+        "advertising-rules",
+        "legislation"
+      ],
+      "subjects": [],
+      "entities": [],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90333,
+      "date": "2026-12-23T20:09:40+00:00",
+      "modified": "2026-12-23T20:09:40+00:00",
+      "title": "Buenos Aires Targets Illegal Gambling as Regulator Estimates 80&#37; of Online Bets Are Placed on Unlicensed Sites",
+      "slug": "buenos-aires-illegal-gambling-enforcement-programme-december-2026",
+      "url": "https://www.gamblee.com/articles/buenos-aires-illegal-gambling-enforcement-programme-december-2026/",
+      "excerpt": "Buenos Aires Province has formalised a programme to investigate and disrupt illegal gambling networks. Its lottery institute estimates that approximately 80% of online betting takes place on unauthorised sites, although the illegal market has not been measured directly.",
+      "verticals": [
+        "betting",
+        "gambling"
+      ],
+      "geographies": [
+        "ar"
+      ],
+      "topics": [
+        "enforcement",
+        "illegal-gambling",
+        "market-data-research",
+        "player-protection"
+      ],
+      "subjects": [],
+      "entities": [],
+      "channels": [
+        "hybrid"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90330,
+      "date": "2026-12-23T20:09:06+00:00",
+      "modified": "2026-12-23T20:09:06+00:00",
+      "title": "PAGCOR Reinforces 24-Hour Refund Rule and Limits Gambling Account Fund Holds",
+      "slug": "pagcor-24-hour-restricted-player-refunds-fund-holds-december-2026",
+      "url": "https://www.gamblee.com/articles/pagcor-24-hour-restricted-player-refunds-fund-holds-december-2026/",
+      "excerpt": "The Philippine Amusement and Gaming Corporation has reiterated the requirement to refund restricted players’ eligible balances within 24 hours, specified the lawful grounds for withholding funds and introduced daily reporting requirements for held accounts.",
+      "verticals": [
+        "gambling"
+      ],
+      "geographies": [
+        "ph"
+      ],
+      "topics": [
+        "aml-kyc",
+        "enforcement",
+        "player-funds",
+        "self-exclusion"
+      ],
+      "subjects": [],
+      "entities": [
+        "regulator-philippine-amusement-and-gaming-corporation-pagcor"
+      ],
+      "channels": [
+        "hybrid"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
     {
       "id": 90273,
       "date": "2026-12-23T10:13:58+00:00",

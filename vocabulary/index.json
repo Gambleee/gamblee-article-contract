@@ -33,7 +33,7 @@
     {
       "dimension": "entities",
       "taxonomy": "news_entity",
-      "count": 1305,
+      "count": 1306,
       "hierarchical": false,
       "searchable": true
     },

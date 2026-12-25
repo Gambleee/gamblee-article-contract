@@ -2,8 +2,67 @@
   "contract": "gamblee-article-coverage-index",
   "schema_version": 1,
   "source": "https://www.gamblee.com/wp-json/gamblee-core/v1/articles/coverage-index",
-  "total": 425,
+  "total": 427,
   "articles": [
+    {
+      "id": 90458,
+      "date": "2026-12-24T23:11:19+00:00",
+      "modified": "2026-12-24T23:11:19+00:00",
+      "title": "Dutch Regulator Upholds €24.85 Million Fine Against Novatech Over Qbet and 55Bet",
+      "slug": "netherlands-ksa-upholds-novatech-qbet-55bet-fine-december-2026",
+      "url": "https://www.gamblee.com/articles/netherlands-ksa-upholds-novatech-qbet-55bet-fine-december-2026/",
+      "excerpt": "The Kansspelautoriteit has rejected Novatech Solutions’ objections to a €24,846,000 fine for offering unlicensed gambling through Qbet and 55Bet.",
+      "verticals": [
+        "casino"
+      ],
+      "geographies": [
+        "nl"
+      ],
+      "topics": [
+        "enforcement",
+        "illegal-gambling",
+        "payments"
+      ],
+      "subjects": [],
+      "entities": [
+        "payment-method-bitcoin",
+        "payment-method-skrill",
+        "regulator-kansspelautoriteit-ksa"
+      ],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90455,
+      "date": "2026-12-24T23:10:54+00:00",
+      "modified": "2026-12-24T23:10:54+00:00",
+      "title": "Maldives Criminalises Online Gambling Under New Penal Code Amendment",
+      "slug": "maldives-criminalises-online-gambling-penal-code-december-2026",
+      "url": "https://www.gamblee.com/articles/maldives-criminalises-online-gambling-penal-code-december-2026/",
+      "excerpt": "The Maldives has brought a Penal Code amendment into force criminalising gambling, including online services, gambling operations and the supply of gambling equipment.",
+      "verticals": [
+        "gambling"
+      ],
+      "geographies": [
+        "mv"
+      ],
+      "topics": [
+        "illegal-gambling",
+        "legislation"
+      ],
+      "subjects": [],
+      "entities": [],
+      "channels": [
+        "hybrid"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
     {
       "id": 90449,
       "date": "2026-12-24T13:21:26+00:00",

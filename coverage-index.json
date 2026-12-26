@@ -2,8 +2,172 @@
   "contract": "gamblee-article-coverage-index",
   "schema_version": 1,
   "source": "https://www.gamblee.com/wp-json/gamblee-core/v1/articles/coverage-index",
-  "total": 427,
+  "total": 432,
   "articles": [
+    {
+      "id": 90516,
+      "date": "2026-12-26T14:01:24+00:00",
+      "modified": "2026-12-26T14:01:24+00:00",
+      "title": "UK Confirms Unlicensed Gambling Sponsorship Ban From August 2027",
+      "slug": "uk-unlicensed-gambling-sponsorship-ban-august-2027",
+      "url": "https://www.gamblee.com/articles/uk-unlicensed-gambling-sponsorship-ban-august-2027/",
+      "excerpt": "The UK government will legislate to prohibit unlicensed gambling sponsorship and physical advertising across Great Britain from August 2027, including existing deals.",
+      "verticals": [
+        "gambling",
+        "sports-betting"
+      ],
+      "geographies": [
+        "gb"
+      ],
+      "topics": [
+        "advertising-rules",
+        "illegal-gambling",
+        "legislation",
+        "player-protection",
+        "sponsorship"
+      ],
+      "subjects": [
+        "football"
+      ],
+      "entities": [
+        "association-premier-league",
+        "regulator-united-kingdom-gambling-commission"
+      ],
+      "channels": [
+        "channel-neutral"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90513,
+      "date": "2026-12-26T14:00:29+00:00",
+      "modified": "2026-12-26T14:00:29+00:00",
+      "title": "Japan’s Keirin Racing Partially Resumes After Cyberattack Disrupts Betting",
+      "slug": "japan-keirin-cyberattack-racing-betting-disruption-december-2026",
+      "url": "https://www.gamblee.com/articles/japan-keirin-cyberattack-racing-betting-disruption-december-2026/",
+      "excerpt": "Japan postponed eight keirin meetings on 24 December after unauthorised server access. Racing began to resume on Christmas Day, while official betting remained suspended.",
+      "verticals": [
+        "sports-betting"
+      ],
+      "geographies": [
+        "jp"
+      ],
+      "topics": [
+        "cybersecurity",
+        "data-breach",
+        "payments"
+      ],
+      "subjects": [
+        "cycling"
+      ],
+      "entities": [],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90510,
+      "date": "2026-12-26T13:59:55+00:00",
+      "modified": "2026-12-26T13:59:55+00:00",
+      "title": "William Hill, Mr Green and 888 to Leave Austria as bwin Pauses Casino",
+      "slug": "austria-william-hill-mr-green-888-bwin-casino-exit-december-2026",
+      "url": "https://www.gamblee.com/articles/austria-william-hill-mr-green-888-bwin-casino-exit-december-2026/",
+      "excerpt": "Evoke’s William Hill, Mr Green and 888 brands will stop serving Austrian customers on 30 December. Entain’s bwin will suspend casino games while keeping sports betting available.",
+      "verticals": [
+        "casino",
+        "poker",
+        "sports-betting"
+      ],
+      "geographies": [
+        "at"
+      ],
+      "topics": [
+        "licensing",
+        "market-exit-closure",
+        "player-funds"
+      ],
+      "subjects": [],
+      "entities": [
+        "brand-888casino",
+        "brand-888poker",
+        "brand-william-hill",
+        "company-entain-plc",
+        "company-evoke-plc"
+      ],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90507,
+      "date": "2026-12-26T13:59:20+00:00",
+      "modified": "2026-12-26T13:59:20+00:00",
+      "title": "KGL Says Ghana’s New Lottery Contract Remains Unsigned",
+      "slug": "ghana-kgl-nla-lottery-contract-disputed-december-2026",
+      "url": "https://www.gamblee.com/articles/ghana-kgl-nla-lottery-contract-disputed-december-2026/",
+      "excerpt": "KGL Technology says negotiations with Ghana’s National Lottery Authority remain unfinished, a day after the government announced new terms giving the state half of gross gaming revenue.",
+      "verticals": [
+        "draw-lotteries",
+        "lottery"
+      ],
+      "geographies": [
+        "gh"
+      ],
+      "topics": [
+        "partnership",
+        "regulation-law"
+      ],
+      "subjects": [],
+      "entities": [],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90504,
+      "date": "2026-12-26T13:58:47+00:00",
+      "modified": "2026-12-26T13:58:47+00:00",
+      "title": "Curaçao’s B2B Supplier Rules Take Effect With Temporary Enforcement Concessions",
+      "slug": "curacao-b2b-supplier-licensing-registration-effective-december-2026",
+      "url": "https://www.gamblee.com/articles/curacao-b2b-supplier-licensing-registration-effective-december-2026/",
+      "excerpt": "Curaçao’s supplier licensing and registration duties took effect on 24 December, with the regulator withholding enforcement in specified circumstances following its portal disruption.",
+      "verticals": [
+        "casino",
+        "gambling",
+        "lottery",
+        "poker",
+        "sports-betting"
+      ],
+      "geographies": [
+        "global"
+      ],
+      "topics": [
+        "enforcement",
+        "licensing",
+        "software-supplier"
+      ],
+      "subjects": [],
+      "entities": [
+        "regulator-curacao-gaming-authority"
+      ],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
     {
       "id": 90458,
       "date": "2026-12-24T23:11:19+00:00",

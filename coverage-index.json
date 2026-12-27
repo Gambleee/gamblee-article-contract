@@ -2,8 +2,109 @@
   "contract": "gamblee-article-coverage-index",
   "schema_version": 1,
   "source": "https://www.gamblee.com/wp-json/gamblee-core/v1/articles/coverage-index",
-  "total": 432,
+  "total": 435,
   "articles": [
+    {
+      "id": 90539,
+      "date": "2026-12-27T00:11:15+00:00",
+      "modified": "2026-12-27T00:11:21+00:00",
+      "title": "US Supreme Court Sets 8 January Conference for Kalshi, Robinhood and Crypto.com Cases",
+      "slug": "us-supreme-court-kalshi-robinhood-crypto-com-prediction-markets-january-2027-conference",
+      "url": "https://www.gamblee.com/articles/us-supreme-court-kalshi-robinhood-crypto-com-prediction-markets-january-2027-conference/",
+      "excerpt": "Three petitions involving sports prediction markets were distributed to the US Supreme Court justices on 22 December for a conference on 8 January 2027, when they may decide whether to grant review.",
+      "verticals": [
+        "prediction-markets",
+        "sports-betting"
+      ],
+      "geographies": [
+        "us",
+        "us-nj",
+        "us-nv"
+      ],
+      "topics": [
+        "industry-structure",
+        "litigation"
+      ],
+      "subjects": [
+        "sports"
+      ],
+      "entities": [
+        "government-cftc",
+        "other-crypto-com",
+        "other-kalshi",
+        "other-og-com",
+        "other-robinhood",
+        "regulator-new-jersey-division-of-gaming-enforcement-njdge"
+      ],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90536,
+      "date": "2026-12-27T00:08:45+00:00",
+      "modified": "2026-12-27T00:08:45+00:00",
+      "title": "South Korea Says It Has Not Reviewed Plans for a Second Domestic-Access Casino",
+      "slug": "south-korea-ministry-second-domestic-access-casino-clarification-december-2026",
+      "url": "https://www.gamblee.com/articles/south-korea-ministry-second-domestic-access-casino-clarification-december-2026/",
+      "excerpt": "South Korea's Ministry of Culture, Sports and Tourism says it has neither reviewed nor pursued a second casino open to Korean nationals, following remarks by its vice minister.",
+      "verticals": [
+        "casino"
+      ],
+      "geographies": [
+        "kr"
+      ],
+      "topics": [
+        "industry-structure",
+        "licensing"
+      ],
+      "subjects": [],
+      "entities": [
+        "other-kangwon-land"
+      ],
+      "channels": [
+        "land-based"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90533,
+      "date": "2026-12-27T00:08:20+00:00",
+      "modified": "2026-12-27T00:08:20+00:00",
+      "title": "Chile’s Ban on Unauthorised Online Betting Takes Effect as Betano Suspends Operations",
+      "slug": "chile-online-betting-ban-takes-effect-betano-suspends-operations-december-2026",
+      "url": "https://www.gamblee.com/articles/chile-online-betting-ban-takes-effect-betano-suspends-operations-december-2026/",
+      "excerpt": "Chile's Law 21.866 took effect on 24 December, prohibiting unauthorised online betting and related payment processing. Betano suspended its operations the same day.",
+      "verticals": [
+        "betting"
+      ],
+      "geographies": [
+        "cl"
+      ],
+      "topics": [
+        "advertising-rules",
+        "illegal-gambling",
+        "legislation",
+        "market-exit-closure",
+        "payments",
+        "player-funds"
+      ],
+      "subjects": [
+        "betting-feature-cash-out"
+      ],
+      "entities": [],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
     {
       "id": 90516,
       "date": "2026-12-26T14:01:24+00:00",

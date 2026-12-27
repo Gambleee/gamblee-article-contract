@@ -2,8 +2,142 @@
   "contract": "gamblee-article-coverage-index",
   "schema_version": 1,
   "source": "https://www.gamblee.com/wp-json/gamblee-core/v1/articles/coverage-index",
-  "total": 435,
+  "total": 439,
   "articles": [
+    {
+      "id": 90563,
+      "date": "2026-12-27T13:53:26+00:00",
+      "modified": "2026-12-27T13:53:26+00:00",
+      "title": "Circa Sports to Exit Illinois on 31 December as Betting Taxes and Costs Rise",
+      "slug": "circa-sports-illinois-market-exit-december-31-2026",
+      "url": "https://www.gamblee.com/articles/circa-sports-illinois-market-exit-december-31-2026/",
+      "excerpt": "Circa Sports will stop accepting retail and mobile wagers in Illinois on 31 December 2026, citing higher taxation, prediction-market competition and other operating challenges.",
+      "verticals": [
+        "prediction-markets",
+        "sports-betting"
+      ],
+      "geographies": [
+        "us-az",
+        "us-il"
+      ],
+      "topics": [
+        "industry-structure",
+        "market-entry",
+        "market-exit-closure",
+        "player-funds",
+        "taxation"
+      ],
+      "subjects": [
+        "platform-app",
+        "sports"
+      ],
+      "entities": [
+        "other-kalshi",
+        "other-polymarket"
+      ],
+      "channels": [
+        "hybrid"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90560,
+      "date": "2026-12-27T13:52:59+00:00",
+      "modified": "2026-12-27T13:52:59+00:00",
+      "title": "UK Gambling Commission Finds AML Failures in 52&#37; of Casino Assessments",
+      "slug": "uk-gambling-commission-casino-aml-assessments-2025-26-december-2026",
+      "url": "https://www.gamblee.com/articles/uk-gambling-commission-casino-aml-assessments-2025-26-december-2026/",
+      "excerpt": "HM Treasury's 2025–26 supervision report shows that 12 of 23 casino assessments identified anti-money laundering non-compliance, including all four low-risk businesses assessed.",
+      "verticals": [
+        "casino"
+      ],
+      "geographies": [
+        "gb"
+      ],
+      "topics": [
+        "aml-kyc",
+        "enforcement",
+        "market-data-research"
+      ],
+      "subjects": [],
+      "entities": [
+        "regulator-united-kingdom-gambling-commission"
+      ],
+      "channels": [
+        "hybrid"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90557,
+      "date": "2026-12-27T13:52:38+00:00",
+      "modified": "2026-12-27T13:52:38+00:00",
+      "title": "Åland Renews Paf’s Gambling Permits to 2036 and Doubles Online Poker Table Limit",
+      "slug": "aland-paf-six-ten-year-gambling-permits-poker-stake-limit-december-2026",
+      "url": "https://www.gamblee.com/articles/aland-paf-six-ten-year-gambling-permits-poker-stake-limit-december-2026/",
+      "excerpt": "Åland has granted Paf six ten-year gambling permits starting 1 January 2027, with changes to online poker stakes and game testing requirements.",
+      "verticals": [
+        "bingo",
+        "gambling",
+        "poker",
+        "scratch-cards",
+        "slots",
+        "sports-betting",
+        "table-games"
+      ],
+      "geographies": [
+        "fi"
+      ],
+      "topics": [
+        "fairness-rng",
+        "licensing"
+      ],
+      "subjects": [
+        "horse-racing"
+      ],
+      "entities": [
+        "provider-paf"
+      ],
+      "channels": [
+        "hybrid"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90554,
+      "date": "2026-12-27T13:52:15+00:00",
+      "modified": "2026-12-27T13:52:15+00:00",
+      "title": "Finland Receives 98 Gambling Licence Applications as 37 Competitive Licences Are Granted",
+      "slug": "finland-98-gambling-licence-applications-37-competitive-licences-december-2026",
+      "url": "https://www.gamblee.com/articles/finland-98-gambling-licence-applications-37-competitive-licences-december-2026/",
+      "excerpt": "Finland’s National Police Board has received 98 gambling licence applications and approved 39, including two exclusive licences, ahead of the July 2027 market opening.",
+      "verticals": [
+        "casino",
+        "lottery",
+        "sports-betting"
+      ],
+      "geographies": [
+        "fi"
+      ],
+      "topics": [
+        "licensing",
+        "market-entry"
+      ],
+      "subjects": [],
+      "entities": [],
+      "channels": [
+        "hybrid"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
     {
       "id": 90539,
       "date": "2026-12-27T00:11:15+00:00",

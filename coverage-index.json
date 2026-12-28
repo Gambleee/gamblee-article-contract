@@ -2,8 +2,36 @@
   "contract": "gamblee-article-coverage-index",
   "schema_version": 1,
   "source": "https://www.gamblee.com/wp-json/gamblee-core/v1/articles/coverage-index",
-  "total": 439,
+  "total": 440,
   "articles": [
+    {
+      "id": 90583,
+      "date": "2026-12-28T09:23:57+00:00",
+      "modified": "2026-12-28T09:23:57+00:00",
+      "title": "UK National Lottery Records £961m in Million-Pound Prizes Through 14 December",
+      "slug": "uk-national-lottery-961-million-pound-prizes-2026",
+      "url": "https://www.gamblee.com/articles/uk-national-lottery-961-million-pound-prizes-2026/",
+      "excerpt": "Allwyn reported 422 National Lottery prizes of £1 million or more between January and 14 December 2026. Total prize money across all games is estimated to exceed £4 billion for the year.",
+      "verticals": [
+        "draw-lotteries",
+        "lottery"
+      ],
+      "geographies": [
+        "gb"
+      ],
+      "topics": [
+        "jackpots-big-wins",
+        "market-data-research"
+      ],
+      "subjects": [],
+      "entities": [],
+      "channels": [
+        "hybrid"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
     {
       "id": 90563,
       "date": "2026-12-27T13:53:26+00:00",

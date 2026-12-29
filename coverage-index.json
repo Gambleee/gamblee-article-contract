@@ -2,8 +2,315 @@
   "contract": "gamblee-article-coverage-index",
   "schema_version": 1,
   "source": "https://www.gamblee.com/wp-json/gamblee-core/v1/articles/coverage-index",
-  "total": 440,
+  "total": 450,
   "articles": [
+    {
+      "id": 90652,
+      "date": "2026-12-29T22:38:38+00:00",
+      "modified": "2026-12-29T22:38:38+00:00",
+      "title": "Ontario gambling lawsuits test operators’ duty to intervene when players suffer harm",
+      "slug": "ontario-gambling-lawsuits-duty-of-care-operators-december-2026",
+      "url": "https://www.gamblee.com/articles/ontario-gambling-lawsuits-duty-of-care-operators-december-2026/",
+      "excerpt": "A new review of Ontario court records identifies at least three lawsuits since 2022 alleging that licensed gambling operators failed to intervene in harmful gambling.",
+      "verticals": [
+        "casino",
+        "gambling",
+        "sports-betting"
+      ],
+      "geographies": [
+        "ca-on"
+      ],
+      "topics": [
+        "litigation",
+        "responsible-gambling",
+        "self-exclusion"
+      ],
+      "subjects": [],
+      "entities": [
+        "regulator-alcohol-and-gaming-commission-of-ontario-agco"
+      ],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90649,
+      "date": "2026-12-29T22:37:42+00:00",
+      "modified": "2026-12-29T22:37:42+00:00",
+      "title": "Edinburgh bingo hall sees £20,000 win and surprise marriage proposal in one night",
+      "slug": "edinburgh-club-3000-bingo-20000-win-marriage-proposal-december-2026",
+      "url": "https://www.gamblee.com/articles/edinburgh-club-3000-bingo-20000-win-marriage-proposal-december-2026/",
+      "excerpt": "A regular at Club 3000 Bingo Edinburgh won £20,000 on December 27, before another pair of customers got engaged on stage.",
+      "verticals": [
+        "bingo"
+      ],
+      "geographies": [
+        "gb"
+      ],
+      "topics": [
+        "human-interest",
+        "jackpots-big-wins"
+      ],
+      "subjects": [],
+      "entities": [
+        "other-bingo-halls"
+      ],
+      "channels": [
+        "land-based"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90641,
+      "date": "2026-12-29T22:28:55+00:00",
+      "modified": "2026-12-29T22:28:55+00:00",
+      "title": "Garrett Adelstein’s documentary on disputed J4 poker hand passes one million views",
+      "slug": "garrett-adelstein-j4-documentary-million-views-december-2026",
+      "url": "https://www.gamblee.com/articles/garrett-adelstein-j4-documentary-million-views-december-2026/",
+      "excerpt": "Garrett Adelstein’s four-and-a-half-hour documentary has revived the 2022 Robbi Jade Lew poker controversy, despite an earlier investigation finding no conclusive evidence of cheating.",
+      "verticals": [
+        "poker"
+      ],
+      "geographies": [
+        "us-ca"
+      ],
+      "topics": [
+        "cheating",
+        "human-interest"
+      ],
+      "subjects": [],
+      "entities": [],
+      "channels": [
+        "hybrid"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90638,
+      "date": "2026-12-29T22:28:17+00:00",
+      "modified": "2026-12-29T22:28:17+00:00",
+      "title": "Sethy Poker comedy sketch passes one million views after premature celebration",
+      "slug": "sethy-poker-top-set-comedy-sketch-million-views-december-2026",
+      "url": "https://www.gamblee.com/articles/sethy-poker-top-set-comedy-sketch-million-views-december-2026/",
+      "excerpt": "A Christmas Eve poker comedy sketch has passed one million views, parodying a newcomer who celebrates flopping top set before the hand is over.",
+      "verticals": [
+        "poker"
+      ],
+      "geographies": [
+        "global"
+      ],
+      "topics": [
+        "human-interest"
+      ],
+      "subjects": [],
+      "entities": [],
+      "channels": [
+        "channel-neutral"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90635,
+      "date": "2026-12-29T22:26:43+00:00",
+      "modified": "2026-12-29T22:26:43+00:00",
+      "title": "SteveWillDoIt leaves Gamdom just four months after joining",
+      "slug": "stevewilldoit-leaves-gamdom-four-months-december-2026",
+      "url": "https://www.gamblee.com/articles/stevewilldoit-leaves-gamdom-four-months-december-2026/",
+      "excerpt": "SteveWillDoIt announced his departure from Gamdom on December 22, without giving a reason or naming his next casino partner.",
+      "verticals": [
+        "casino"
+      ],
+      "geographies": [
+        "global"
+      ],
+      "topics": [
+        "advertising-marketing",
+        "sponsorship"
+      ],
+      "subjects": [],
+      "entities": [],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90632,
+      "date": "2026-12-29T22:26:00+00:00",
+      "modified": "2026-12-29T22:26:00+00:00",
+      "title": "Dana White announces purchase of crypto casino and sportsbook GOATED",
+      "slug": "dana-white-goated-crypto-casino-sportsbook-acquisition-december-2026",
+      "url": "https://www.gamblee.com/articles/dana-white-goated-crypto-casino-sportsbook-acquisition-december-2026/",
+      "excerpt": "UFC chief executive Dana White says he has purchased GOATED, an international cryptocurrency gambling platform with a separate US collectibles business.",
+      "verticals": [
+        "casino",
+        "sports-betting"
+      ],
+      "geographies": [
+        "global",
+        "us"
+      ],
+      "topics": [
+        "advertising-marketing",
+        "mergers-acquisitions",
+        "ownership"
+      ],
+      "subjects": [
+        "promotion_type-leaderboard",
+        "promotion_type-leaderboard-competition"
+      ],
+      "entities": [
+        "payment-method-bitcoin",
+        "payment-method-crypto",
+        "payment-method-ethereum",
+        "payment-method-litecoin",
+        "payment-method-solana",
+        "regulator-anjouan-gaming-licence"
+      ],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90629,
+      "date": "2026-12-29T22:24:48+00:00",
+      "modified": "2026-12-29T22:24:48+00:00",
+      "title": "LeBron and Bronny James face backlash over Christmas Polymarket advert",
+      "slug": "lebron-bronny-james-polymarket-christmas-advert-backlash-2026",
+      "url": "https://www.gamblee.com/articles/lebron-bronny-james-polymarket-christmas-advert-backlash-2026/",
+      "excerpt": "LeBron and Bronny James appeared in a Christmas Day Polymarket advert as Philadelphia teammate Tyrese Maxey featured in a rival campaign for Kalshi.",
+      "verticals": [
+        "prediction-markets"
+      ],
+      "geographies": [
+        "us"
+      ],
+      "topics": [
+        "advertising-marketing",
+        "sponsorship"
+      ],
+      "subjects": [
+        "basketball"
+      ],
+      "entities": [
+        "other-kalshi",
+        "other-polymarket"
+      ],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90626,
+      "date": "2026-12-29T22:22:32+00:00",
+      "modified": "2026-12-29T22:22:32+00:00",
+      "title": "CoinPoker bans players over custom AI-assisted poker tools",
+      "slug": "coinpoker-ai-real-time-assistance-bans-december-2026",
+      "url": "https://www.gamblee.com/articles/coinpoker-ai-real-time-assistance-bans-december-2026/",
+      "excerpt": "CoinPoker says it identified custom AI-assisted tools in use during play, banned offending accounts and confiscated funds.",
+      "verticals": [
+        "poker"
+      ],
+      "geographies": [
+        "global"
+      ],
+      "topics": [
+        "ai-automation",
+        "bots-collusion",
+        "cheating",
+        "player-funds"
+      ],
+      "subjects": [],
+      "entities": [
+        "brand-coinpoker"
+      ],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90623,
+      "date": "2026-12-29T22:21:42+00:00",
+      "modified": "2026-12-29T22:21:42+00:00",
+      "title": "ACR Poker CEO addresses withdrawal backlog as sponsored pro Rob Kuhn quits",
+      "slug": "acr-poker-ceo-withdrawal-backlog-rob-kuhn-december-2026",
+      "url": "https://www.gamblee.com/articles/acr-poker-ceo-withdrawal-backlog-rob-kuhn-december-2026/",
+      "excerpt": "Phil Nagy has acknowledged ACR Poker’s withdrawal problems and communication failures, while rejecting claims that the poker room is closing.",
+      "verticals": [
+        "poker"
+      ],
+      "geographies": [
+        "global"
+      ],
+      "topics": [
+        "leadership",
+        "payments",
+        "player-funds"
+      ],
+      "subjects": [],
+      "entities": [
+        "other-acr-poker",
+        "payment-method-bitcoin",
+        "payment-method-crypto"
+      ],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90620,
+      "date": "2026-12-29T22:20:20+00:00",
+      "modified": "2026-12-29T22:20:20+00:00",
+      "title": "WPT Global admits tournament shuffling error and freezes 9,300 suspected accounts",
+      "slug": "wpt-global-tournament-shuffling-error-account-freezes-december-2026",
+      "url": "https://www.gamblee.com/articles/wpt-global-tournament-shuffling-error-account-freezes-december-2026/",
+      "excerpt": "WPT Global says it corrected a tournament shuffling defect and separately froze around 9,300 suspected accounts after a six-month security review.",
+      "verticals": [
+        "poker"
+      ],
+      "geographies": [
+        "global"
+      ],
+      "topics": [
+        "bots-collusion",
+        "fairness-rng",
+        "player-funds"
+      ],
+      "subjects": [],
+      "entities": [
+        "brand-wpt-global",
+        "other-software-error"
+      ],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
     {
       "id": 90583,
       "date": "2026-12-28T09:23:57+00:00",

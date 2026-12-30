@@ -87,11 +87,15 @@ The scheduled snapshot workflow refreshes all three offer contracts from their p
 
 **Default research priority (Core 1.85.39+, policy revision 20261216):** GB (UK), IE, CA and US, including supported Canadian/US subdivisions, subject to actual brand eligibility. AU, NZ and ZA are secondary: research them only when explicitly requested and permitted by the applicable native contract. Preserve existing records; do not retire them by omission or infer an availability restriction from their lower priority. This is editorial scope only, not a change to supported market/currency vocabularies, native importer validation or public listings. If an older synchronized snapshot still names AU as a default priority, follow this updated research-scope guidance while preserving the native schema and validation rules.
 
+### Bonus and Promotion eligibility
+
+Core 1.85.149 uses the saved brand review for geographical and product coverage. Explicit campaign limits can narrow it. Leave unstated Bonus markets blank and Promotion markets empty. A currency or token never supplies a country. No all-player statement is required. Leave unknown coverage unknown. See the [Bonus](bonuses/README.md) and [Promotion](promotions/README.md) instructions for field examples. Event rules are unchanged.
+
 ### Which Offer JSON goes where?
 
-- **Standalone Bonus v1.6** — native `offers[]`, `bonus_reconciliation[]` and other Bonus contract keys. In Core **1.85.06+**, upload/paste in **Casino editor → Research JSON Import → Offers**, then **Check campaigns** and explicitly **Import approved campaigns**. The Bonus validator remains authoritative.
-- **Standalone Promotion v1.4** — native `promotions[]` and `promotion_reconciliation[]`. In Core **1.85.06+**, use the same Offers panel; it routes to the Promotion validator.
-- **Combined Casino research response** — a transport envelope with `bonus` (native v1.6 object or null), `promotion` (native v1.4 object or null), `coverage`, and `geo_changes`. The latter two are not passed into the native importers; geo changes require separate authorization.
+- **Standalone Bonus v1.7** — native `offers[]`, `bonus_reconciliation[]` and other Bonus contract keys. In Core **1.85.149+**, upload/paste in **Casino editor → Research JSON Import → Offers**, then **Check campaigns** and explicitly **Import approved campaigns**. The Bonus validator remains authoritative.
+- **Standalone Promotion v1.4** — native `promotions[]` and `promotion_reconciliation[]`. In Core **1.85.149+**, use the same Offers panel; it routes to the Promotion validator.
+- **Combined Casino research response** — a transport envelope with `bonus` (native v1.7 object or null), `promotion` (native v1.4 object or null), `coverage`, and `geo_changes`. The latter two are not passed into the native importers; geo changes require separate authorization.
 - **Event research** — only the standalone Event importer; never mix a non-null Event into a combined Bonus/Promotion response.
 
 These workflows depend on the indicated Core version being **installed**, not merely available in a ZIP. File selection never saves or publishes; validator preflight and a separate explicit import action are required. If a live importer rejects a document, check its current native contract and error details rather than silently reshaping a valid canonical JSON file.

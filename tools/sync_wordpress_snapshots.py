@@ -98,6 +98,17 @@ def sync_offer_contract(kind: str, relative_path: str) -> bool:
             return False
         raise
 
+    # A packaged offer policy can reach GitHub before its WordPress rollout.
+    # Resume normal vocabulary and schema updates as soon as Core catches up.
+    snapshot = ROOT / relative_path
+    if kind in {"bonuses", "promotions"} and snapshot.exists():
+        previous = json.loads(snapshot.read_text(encoding="utf-8"))
+        local_revision = int(previous.get("research_policy_revision") or 0)
+        live_revision = int(payload.get("research_policy_revision") or 0)
+        if live_revision < local_revision:
+            print(f"Keeping {kind} policy {local_revision} until WordPress updates from {live_revision}.")
+            return False
+
     write_json(relative_path, preserve_authoring_guidance(relative_path, payload))
     return True
 

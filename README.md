@@ -10,7 +10,7 @@ Core 1.85.53 adds `terms.duration` for per-player revenue share while the partne
 
 ## Start here
 
-1. [Authoring contract](authoring-contract.json) — the authoritative Article JSON schema (v1.1), import rules, example, packaging instructions, and lookup guidance.
+1. [Authoring contract](authoring-contract.json) — the authoritative Article JSON schema, import rules, example, packaging instructions, and lookup guidance.
 2. [Editorial guidelines](editorial-guidelines.md) — **required for every article**: natural internal links, restrained featured images, factual prose, and pre-delivery quality checks.
 3. [Coverage index](coverage-index.json) — published Gamblee Articles for duplicate-story detection, meaningful-update checks, and internal-link discovery. The file is created after the first successful sync against a Core version exposing the coverage endpoint.
 4. [Vocabulary index](vocabulary/index.json) — available dimensions and counts.
@@ -22,6 +22,12 @@ Core 1.85.53 adds `terms.duration` for per-player revenue share while the partne
    - [Entities](vocabulary/entities.json)
    - [Channels](vocabulary/channels.json)
    - [Editorial types](vocabulary/editorial_types.json)
+
+## Article visualisations
+
+[Visual authoring guide](article-visuals.md) · [Schema 1.2 release contract](contracts/authoring-contract-v1.2.json) · [Five example fragments](examples/article-visuals.json)
+
+The optional `visuals` field supports frameless statistic cards, bar charts, line charts, donut charts and timelines. Check the [live contract snapshot](authoring-contract.json) before drafting. Use visuals once it reports version 1.2 with the new field. While it reports 1.1, omit the field and all placement markers. The release contract is available for testing independently of the automatic snapshot refresh.
 
 ## For the News Sweeper
 

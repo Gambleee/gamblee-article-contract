@@ -1,0 +1,198 @@
+{
+  "content_html": "<p>Every figure and date in this design test is fictional.</p><p>{{visual:overview}}</p><h2>Comparing the figures</h2><p>Casino revenue accounted for half of the total.</p><p>{{visual:market}}</p><p>Revenue rose in each quarter of the sample period.</p><p>{{visual:trend}}</p><p>{{visual:share}}</p><h2>Regulatory timeline</h2><p>The sample dates distinguish approval from implementation.</p><p>{{visual:milestones}}</p><p>End of the local test.</p>",
+  "visuals": [
+    {
+      "id": "overview",
+      "type": "stats",
+      "title": "Online gambling market at a glance",
+      "subtitle": "Annual figures · 2026",
+      "sources": [
+        {
+          "label": "Illustrative data",
+          "url": "https://example.org/illustrative-data"
+        }
+      ],
+      "items": [
+        {
+          "label": "Total revenue",
+          "value": "£5.20bn",
+          "detail": "Gross gambling revenue",
+          "tone": "blue"
+        },
+        {
+          "label": "Annual growth",
+          "value": "+12.1%",
+          "detail": "vs. £4.64bn in 2025",
+          "tone": "sage"
+        },
+        {
+          "label": "Casino share",
+          "value": "50%",
+          "detail": "£2.60bn of total revenue",
+          "tone": "gold"
+        }
+      ]
+    },
+    {
+      "id": "market",
+      "type": "bar",
+      "title": "Revenue by gambling vertical",
+      "subtitle": "Gross gambling revenue in £ millions",
+      "sources": [
+        {
+          "label": "Illustrative data",
+          "url": "https://example.org/illustrative-data"
+        }
+      ],
+      "labels": [
+        "Casino",
+        "Betting",
+        "Poker",
+        "Bingo"
+      ],
+      "series": [
+        {
+          "label": "2026",
+          "values": [
+            2600,
+            1560,
+            624,
+            416
+          ]
+        },
+        {
+          "label": "2025",
+          "values": [
+            2280,
+            1420,
+            560,
+            380
+          ]
+        }
+      ],
+      "tones": [
+        "gold",
+        "sage",
+        "blue",
+        "peach"
+      ],
+      "prefix": "£",
+      "suffix": "m"
+    },
+    {
+      "id": "trend",
+      "type": "line",
+      "title": "Quarterly gambling revenue",
+      "subtitle": "Gross gambling revenue in £ billions",
+      "sources": [
+        {
+          "label": "Illustrative data",
+          "url": "https://example.org/illustrative-data"
+        }
+      ],
+      "labels": [
+        "Q1",
+        "Q2",
+        "Q3",
+        "Q4"
+      ],
+      "series": [
+        {
+          "label": "2026",
+          "values": [
+            1.12,
+            1.24,
+            1.38,
+            1.46
+          ]
+        },
+        {
+          "label": "2025",
+          "values": [
+            1.05,
+            1.12,
+            1.18,
+            1.29
+          ]
+        }
+      ],
+      "prefix": "£",
+      "suffix": "bn",
+      "decimals": 2
+    },
+    {
+      "id": "share",
+      "type": "donut",
+      "title": "Share of gambling revenue",
+      "subtitle": "Online market by vertical · 2026",
+      "sources": [
+        {
+          "label": "Illustrative data",
+          "url": "https://example.org/illustrative-data"
+        }
+      ],
+      "items": [
+        {
+          "label": "Casino",
+          "value": 2600,
+          "tone": "gold"
+        },
+        {
+          "label": "Betting",
+          "value": 1560,
+          "tone": "sage"
+        },
+        {
+          "label": "Poker",
+          "value": 624,
+          "tone": "blue"
+        },
+        {
+          "label": "Bingo",
+          "value": 416,
+          "tone": "peach"
+        }
+      ],
+      "prefix": "£",
+      "suffix": "m"
+    },
+    {
+      "id": "milestones",
+      "type": "timeline",
+      "title": "How a licensing reform could unfold",
+      "subtitle": "Illustrative dates and decision stages",
+      "sources": [
+        {
+          "label": "Illustrative data",
+          "url": "https://example.org/illustrative-data"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-03-12",
+          "title": "Consultation published",
+          "status": "Proposed",
+          "detail": "The regulator invited comments on draft licence conditions."
+        },
+        {
+          "date": "2026-07-08",
+          "title": "Final requirements adopted",
+          "status": "Approved",
+          "detail": "The regulator published the final licence conditions."
+        },
+        {
+          "date": "2026-10-01",
+          "title": "New rules come into force",
+          "status": "Effective",
+          "detail": "Operators had to start applying the new conditions."
+        },
+        {
+          "date": "2027-01-01",
+          "title": "Transition period ends",
+          "status": "Upcoming",
+          "detail": "All remaining exemptions are due to expire."
+        }
+      ]
+    }
+  ]
+}

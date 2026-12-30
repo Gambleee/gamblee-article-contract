@@ -36,6 +36,13 @@ For consequential developments, investigate the applicable questions rather than
 
 Add material factual context, independent cross-checks, sourced comparisons, and clear explanations that improve on existing coverage. Original editorial value does not mean falsely claiming original reporting or firsthand verification. Preserve credit for reporting others actually originated.
 
+## Visual evidence in articles
+
+- Consider whether a visual would answer a specific reader question. Choose statistic cards for a few key figures, bars for comparable categories, a line for an evenly spaced time series, a donut for a complete breakdown or a timeline for verified milestones. A concise report can stand on its own. There is no visual quota.
+- Follow the [visual authoring guide](article-visuals.md) and check the version in the [active contract](authoring-contract.json). Only use `visuals` and placement markers when the active schema supports them. Keep the principal finding in the prose.
+- Place each visual next to the relevant passage. Cite the underlying evidence directly, include units, dates and denominators where relevant, and explain calculations or incomplete coverage. Preserve distinctions between allegations, proposed actions, final rulings and future effective dates.
+- Verify every value, label, date and source. Review visible visual text when checking subjects and entities. Check that the graphic and the table agree and each visual has exactly one placement. Keep the same ZIP layout and featured-image requirements.
+
 ## External evidence and competitor links
 
 Use the following source preference, subject to availability, relevance and the quality of the evidence:

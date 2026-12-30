@@ -27,7 +27,13 @@ Core 1.85.53 adds `terms.duration` for per-player revenue share while the partne
 
 [Visual authoring guide](article-visuals.md) · [Schema 1.2 release contract](contracts/authoring-contract-v1.2.json) · [Five example fragments](examples/article-visuals.json)
 
-The optional `visuals` field supports frameless statistic cards, bar charts, line charts, donut charts and timelines. Check the [live contract snapshot](authoring-contract.json) before drafting. Use visuals once it reports version 1.2 with the new field. While it reports 1.1, omit the field and all placement markers. The release contract is available for testing independently of the automatic snapshot refresh.
+The optional `visuals` field supports frameless statistic cards, bar charts, line charts, donut charts and timelines. Use it when the [active contract](authoring-contract.json) includes `schema.properties.visuals` and accepts version 1.2 or 1.3. Omit the field and its placement markers on 1.1.
+
+## Social embeds
+
+[Authoring guide](article-embeds.md) · [Schema 1.3 release contract](contracts/authoring-contract-v1.3.json) · [X and YouTube examples](examples/article-embeds.json)
+
+Use the original public post or video where the wording or footage adds evidence. Set `schema_version` to `"1.3"` and supply structured `embeds` only after the active destination advertises the field. Version 1.3 also supports the five data visuals. On earlier versions keep the source as a normal descriptive link. A versioned contract alone does not confirm installation.
 
 ## For the News Sweeper
 

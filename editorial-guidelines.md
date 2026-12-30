@@ -43,6 +43,13 @@ Add material factual context, independent cross-checks, sourced comparisons, and
 - Place each visual next to the relevant passage. Cite the underlying evidence directly, include units, dates and denominators where relevant, and explain calculations or incomplete coverage. Preserve distinctions between allegations, proposed actions, final rulings and future effective dates.
 - Verify every value, label, date and source. Review visible visual text when checking subjects and entities. Check that the graphic and the table agree and each visual has exactly one placement. Keep the same ZIP layout and featured-image requirements.
 
+## Original posts and footage
+
+- During a sweep, keep the direct public source URL and verify the account, timing and context. Check replies or follow-up statements for corrections. A viral clip can establish what happened on camera while leaving the circumstances or financial outcome uncertain.
+- Consider a short X excerpt when exact wording matters, or an original YouTube clip when watching the moment clarifies the reporting. Use the [embed guide](article-embeds.md) only if the active contract supports version 1.3. Skip embeds that add no evidence.
+- Attribute the statement and explain the material fact in the article even if the platform is unavailable. Avoid repeating an excerpt verbatim in nearby prose. Verify each named person, organisation, event and score, including text visible only in an embed.
+- Keep the article readable with external media blocked. Place each marker once where it supports the reporting. Provide structured fields and a clean original URL. Do not supply player code, remote artwork or tracking parameters.
+
 ## External evidence and competitor links
 
 Use the following source preference, subject to availability, relevance and the quality of the evidence:

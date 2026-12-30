@@ -1,6 +1,6 @@
 # Article visualisations
 
-Use these fields when the [active authoring contract](authoring-contract.json) advertises schema 1.2 and includes `schema.properties.visuals`. A 1.1 importer rejects the new field. For an older importer, omit both the field and the markers. Keep the important facts in the reporting.
+Use these fields when the [active authoring contract](authoring-contract.json) accepts schema 1.2 or 1.3 and includes `schema.properties.visuals`. A 1.1 importer rejects the new field. For an older importer, omit both the field and the markers. Keep the important facts in the reporting.
 
 The [versioned 1.2 contract](contracts/authoring-contract-v1.2.json) documents the release. The [example fragment](examples/article-visuals.json) contains illustrative data and reserved example URLs. It shows the two relevant fields only. Never submit that fragment as an article or use its figures or citations as evidence.
 
@@ -18,7 +18,7 @@ Choose the smallest visual that makes a comparison, trend, proportion or sequenc
 
 ## Placing a visual
 
-1. Set `schema_version` to the string `"1.2"`. Supply up to ten entries in the optional root `visuals` array.
+1. Set `schema_version` to `"1.2"` or `"1.3"`. Use 1.3 when combining visuals with [social embeds](article-embeds.md). Supply up to ten entries in the optional root `visuals` array.
 2. Give each entry a unique `id`, a `type`, a concise `title`, the type-specific fields and one to eight `sources`. Each source needs a meaningful `label` and a distinct, direct HTTPS `url`. Use `subtitle` for units and period and `note` for methodology, limitations or attribution. Text fields accept plain text only.
 3. Insert one top-level paragraph such as `<p>{{visual:market-share}}</p>` in `content_html` next to the relevant reporting. Here the ID is `market-share`. Begin each ID with a lowercase letter. Use lowercase letters, digits and single hyphens, up to 48 characters. Keep each marker alone in a plain paragraph. An unused ID, missing, duplicate, malformed or nested marker blocks import.
 4. Keep the existing package layout with `article.json` and the optional local featured image at the ZIP root. All five types are rendered by Gamblee. Do not supply chart images, SVG, scripts, stylesheets or extra ZIP files.

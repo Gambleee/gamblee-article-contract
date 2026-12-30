@@ -1,7 +1,25 @@
 {
   "contract": "gamblee-article-import",
-  "schema_version": "1.1",
-  "core_version": "1.85.136",
+  "schema_version": "1.2",
+  "core_version": "1.85.140",
+  "accepted_schema_versions": [
+    "1.2",
+    "1.1"
+  ],
+  "visuals": {
+    "optional": true,
+    "types": [
+      "stats",
+      "bar",
+      "line",
+      "donut",
+      "timeline"
+    ],
+    "placement": "For each unique visuals[].id insert exactly one top-level <p>{{visual:ID}}</p> in content_html. Replace ID with the actual id. Keep the marker alone in a plain paragraph.",
+    "source_rule": "Cite the underlying HTTPS evidence for each visual. Provide units, period, denominator and any calculation or material limitation. Use a visual only where it improves comprehension.",
+    "delivery": "Use schema_version 1.2 for visuals. Supply structured data only. Do not send chart images, scripts, inline SVG, CSS or extra ZIP files. Version 1.1 remains accepted without visuals.",
+    "guide": "https://github.com/Gambleee/gamblee-article-contract/blob/main/article-visuals.md"
+  },
   "rules": {
     "one_package_creates_one_draft_article": true,
     "preferred_handoff": "zip_with_article_json_and_optional_local_featured_image",
@@ -67,14 +85,26 @@
       "page": "1-based page number; default 1; maximum 250",
       "per_page": "items per page; default 100; maximum 200"
     },
-    "automation_rule": "Fetch only the dimensions needed for the Article. Search large vocabularies such as entities/subjects by story concept rather than downloading the full set."
+    "automation_rule": "Retrieve subjects and entities in full and verify both counts against the index. Search both by name, alias, slug and context. Fetch all other applicable dimensions."
   },
   "schema": {
     "$schema": "https://json-schema.org/draft/2020-12/schema",
-    "$id": "urn:gamblee:article-import:v1.1",
-    "title": "Gamblee Article Import v1.1",
+    "$id": "urn:gamblee:article-import:v1.2",
+    "title": "Gamblee Article Import v1.2",
     "type": "object",
     "additionalProperties": false,
+    "if": {
+      "required": [
+        "visuals"
+      ]
+    },
+    "then": {
+      "properties": {
+        "schema_version": {
+          "const": "1.2"
+        }
+      }
+    },
     "required": [
       "schema_version",
       "title",
@@ -89,7 +119,688 @@
     ],
     "properties": {
       "schema_version": {
-        "const": "1.1"
+        "enum": [
+          "1.2",
+          "1.1"
+        ]
+      },
+      "visuals": {
+        "type": "array",
+        "minItems": 0,
+        "maxItems": 10,
+        "items": {
+          "oneOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "type",
+                "id",
+                "title",
+                "sources",
+                "items"
+              ],
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "const": "stats"
+                },
+                "id": {
+                  "type": "string",
+                  "pattern": "^(?!.*--)[a-z][a-z0-9-]{0,47}$",
+                  "maxLength": 48
+                },
+                "title": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 160,
+                  "pattern": "^(?=.*\\S)[^<>\\x00-\\x1F\\x7F]+$"
+                },
+                "subtitle": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 240,
+                  "pattern": "^(?=.*\\S)[^<>\\x00-\\x1F\\x7F]+$"
+                },
+                "note": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 400,
+                  "pattern": "^(?=.*\\S)[^<>\\x00-\\x1F\\x7F]+$"
+                },
+                "sources": {
+                  "type": "array",
+                  "minItems": 1,
+                  "maxItems": 8,
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "label",
+                      "url"
+                    ],
+                    "properties": {
+                      "label": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 120,
+                        "pattern": "^(?=.*\\S)[^<>\\x00-\\x1F\\x7F]+$"
+                      },
+                      "url": {
+                        "type": "string",
+                        "format": "uri",
+                        "pattern": "^https://(?:[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?\\.)+[a-zA-Z]{2,63}(?::443)?(?:[/?#][^\\s<>\"\\\\\\x00-\\x1F\\x7F]*)?$",
+                        "maxLength": 2048
+                      }
+                    }
+                  },
+                  "description": "Cite each HTTPS source URL once per visual."
+                },
+                "items": {
+                  "type": "array",
+                  "minItems": 1,
+                  "maxItems": 4,
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "label",
+                      "value"
+                    ],
+                    "properties": {
+                      "label": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 60,
+                        "pattern": "^(?=.*\\S)[^<>\\x00-\\x1F\\x7F]+$"
+                      },
+                      "value": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 36,
+                        "pattern": "^(?=.*\\S)[^<>\\x00-\\x1F\\x7F]+$"
+                      },
+                      "detail": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 180,
+                        "pattern": "^(?=.*\\S)[^<>\\x00-\\x1F\\x7F]+$"
+                      },
+                      "tone": {
+                        "type": "string",
+                        "enum": [
+                          "blue",
+                          "gold",
+                          "sage",
+                          "peach",
+                          "slate",
+                          "purple",
+                          "teal",
+                          "rose"
+                        ]
+                      }
+                    }
+                  },
+                  "description": "Each label must be distinct. Supply the formatted display value as text."
+                }
+              }
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "type",
+                "id",
+                "title",
+                "sources",
+                "labels",
+                "series"
+              ],
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "const": "bar"
+                },
+                "id": {
+                  "type": "string",
+                  "pattern": "^(?!.*--)[a-z][a-z0-9-]{0,47}$",
+                  "maxLength": 48
+                },
+                "title": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 160,
+                  "pattern": "^(?=.*\\S)[^<>\\x00-\\x1F\\x7F]+$"
+                },
+                "subtitle": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 240,
+                  "pattern": "^(?=.*\\S)[^<>\\x00-\\x1F\\x7F]+$"
+                },
+                "note": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 400,
+                  "pattern": "^(?=.*\\S)[^<>\\x00-\\x1F\\x7F]+$"
+                },
+                "sources": {
+                  "type": "array",
+                  "minItems": 1,
+                  "maxItems": 8,
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "label",
+                      "url"
+                    ],
+                    "properties": {
+                      "label": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 120,
+                        "pattern": "^(?=.*\\S)[^<>\\x00-\\x1F\\x7F]+$"
+                      },
+                      "url": {
+                        "type": "string",
+                        "format": "uri",
+                        "pattern": "^https://(?:[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?\\.)+[a-zA-Z]{2,63}(?::443)?(?:[/?#][^\\s<>\"\\\\\\x00-\\x1F\\x7F]*)?$",
+                        "maxLength": 2048
+                      }
+                    }
+                  },
+                  "description": "Cite each HTTPS source URL once per visual."
+                },
+                "prefix": {
+                  "type": "string",
+                  "maxLength": 16,
+                  "pattern": "^[^<>\\x00-\\x1F\\x7F]*$"
+                },
+                "suffix": {
+                  "type": "string",
+                  "maxLength": 16,
+                  "pattern": "^[^<>\\x00-\\x1F\\x7F]*$"
+                },
+                "decimals": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 4,
+                  "default": 0,
+                  "description": "Use enough decimal places for every supplied value. Values requiring rounding are rejected."
+                },
+                "labels": {
+                  "type": "array",
+                  "minItems": 1,
+                  "maxItems": 12,
+                  "items": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 48,
+                    "pattern": "^(?=.*\\S)[^<>\\x00-\\x1F\\x7F]+$"
+                  },
+                  "uniqueItems": true
+                },
+                "series": {
+                  "type": "array",
+                  "minItems": 1,
+                  "maxItems": 2,
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "label",
+                      "values"
+                    ],
+                    "properties": {
+                      "label": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 60,
+                        "pattern": "^(?=.*\\S)[^<>\\x00-\\x1F\\x7F]+$"
+                      },
+                      "values": {
+                        "type": "array",
+                        "minItems": 1,
+                        "maxItems": 12,
+                        "items": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 1000000000000
+                        },
+                        "description": "One number per label, in the same order."
+                      },
+                      "tone": {
+                        "type": "string",
+                        "enum": [
+                          "blue",
+                          "gold",
+                          "sage",
+                          "peach",
+                          "slate",
+                          "purple",
+                          "teal",
+                          "rose"
+                        ]
+                      }
+                    }
+                  },
+                  "description": "Supply distinct series labels."
+                },
+                "tones": {
+                  "type": "array",
+                  "minItems": 1,
+                  "maxItems": 12,
+                  "items": {
+                    "type": "string",
+                    "enum": [
+                      "blue",
+                      "gold",
+                      "sage",
+                      "peach",
+                      "slate",
+                      "purple",
+                      "teal",
+                      "rose"
+                    ]
+                  },
+                  "description": "If supplied, one tone per category in label order."
+                }
+              }
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "type",
+                "id",
+                "title",
+                "sources",
+                "labels",
+                "series"
+              ],
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "const": "line"
+                },
+                "id": {
+                  "type": "string",
+                  "pattern": "^(?!.*--)[a-z][a-z0-9-]{0,47}$",
+                  "maxLength": 48
+                },
+                "title": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 160,
+                  "pattern": "^(?=.*\\S)[^<>\\x00-\\x1F\\x7F]+$"
+                },
+                "subtitle": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 240,
+                  "pattern": "^(?=.*\\S)[^<>\\x00-\\x1F\\x7F]+$"
+                },
+                "note": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 400,
+                  "pattern": "^(?=.*\\S)[^<>\\x00-\\x1F\\x7F]+$"
+                },
+                "sources": {
+                  "type": "array",
+                  "minItems": 1,
+                  "maxItems": 8,
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "label",
+                      "url"
+                    ],
+                    "properties": {
+                      "label": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 120,
+                        "pattern": "^(?=.*\\S)[^<>\\x00-\\x1F\\x7F]+$"
+                      },
+                      "url": {
+                        "type": "string",
+                        "format": "uri",
+                        "pattern": "^https://(?:[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?\\.)+[a-zA-Z]{2,63}(?::443)?(?:[/?#][^\\s<>\"\\\\\\x00-\\x1F\\x7F]*)?$",
+                        "maxLength": 2048
+                      }
+                    }
+                  },
+                  "description": "Cite each HTTPS source URL once per visual."
+                },
+                "prefix": {
+                  "type": "string",
+                  "maxLength": 16,
+                  "pattern": "^[^<>\\x00-\\x1F\\x7F]*$"
+                },
+                "suffix": {
+                  "type": "string",
+                  "maxLength": 16,
+                  "pattern": "^[^<>\\x00-\\x1F\\x7F]*$"
+                },
+                "decimals": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 4,
+                  "default": 0,
+                  "description": "Use enough decimal places for every supplied value. Values requiring rounding are rejected."
+                },
+                "labels": {
+                  "type": "array",
+                  "minItems": 2,
+                  "maxItems": 24,
+                  "items": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 32,
+                    "pattern": "^(?=.*\\S)[^<>\\x00-\\x1F\\x7F]+$"
+                  },
+                  "uniqueItems": true
+                },
+                "series": {
+                  "type": "array",
+                  "minItems": 1,
+                  "maxItems": 2,
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "label",
+                      "values"
+                    ],
+                    "properties": {
+                      "label": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 60,
+                        "pattern": "^(?=.*\\S)[^<>\\x00-\\x1F\\x7F]+$"
+                      },
+                      "values": {
+                        "type": "array",
+                        "minItems": 2,
+                        "maxItems": 24,
+                        "items": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 1000000000000
+                        },
+                        "description": "One number per label, in the same order."
+                      },
+                      "tone": {
+                        "type": "string",
+                        "enum": [
+                          "blue",
+                          "gold",
+                          "sage",
+                          "peach",
+                          "slate",
+                          "purple",
+                          "teal",
+                          "rose"
+                        ]
+                      }
+                    }
+                  },
+                  "description": "Supply distinct series labels."
+                }
+              }
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "type",
+                "id",
+                "title",
+                "sources",
+                "items"
+              ],
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "const": "donut"
+                },
+                "id": {
+                  "type": "string",
+                  "pattern": "^(?!.*--)[a-z][a-z0-9-]{0,47}$",
+                  "maxLength": 48
+                },
+                "title": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 160,
+                  "pattern": "^(?=.*\\S)[^<>\\x00-\\x1F\\x7F]+$"
+                },
+                "subtitle": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 240,
+                  "pattern": "^(?=.*\\S)[^<>\\x00-\\x1F\\x7F]+$"
+                },
+                "note": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 400,
+                  "pattern": "^(?=.*\\S)[^<>\\x00-\\x1F\\x7F]+$"
+                },
+                "sources": {
+                  "type": "array",
+                  "minItems": 1,
+                  "maxItems": 8,
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "label",
+                      "url"
+                    ],
+                    "properties": {
+                      "label": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 120,
+                        "pattern": "^(?=.*\\S)[^<>\\x00-\\x1F\\x7F]+$"
+                      },
+                      "url": {
+                        "type": "string",
+                        "format": "uri",
+                        "pattern": "^https://(?:[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?\\.)+[a-zA-Z]{2,63}(?::443)?(?:[/?#][^\\s<>\"\\\\\\x00-\\x1F\\x7F]*)?$",
+                        "maxLength": 2048
+                      }
+                    }
+                  },
+                  "description": "Cite each HTTPS source URL once per visual."
+                },
+                "prefix": {
+                  "type": "string",
+                  "maxLength": 16,
+                  "pattern": "^[^<>\\x00-\\x1F\\x7F]*$"
+                },
+                "suffix": {
+                  "type": "string",
+                  "maxLength": 16,
+                  "pattern": "^[^<>\\x00-\\x1F\\x7F]*$"
+                },
+                "decimals": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 4,
+                  "default": 0,
+                  "description": "Use enough decimal places for every supplied value. Values requiring rounding are rejected."
+                },
+                "items": {
+                  "type": "array",
+                  "minItems": 2,
+                  "maxItems": 8,
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "label",
+                      "value"
+                    ],
+                    "properties": {
+                      "label": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 60,
+                        "pattern": "^(?=.*\\S)[^<>\\x00-\\x1F\\x7F]+$"
+                      },
+                      "value": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 1000000000000
+                      },
+                      "tone": {
+                        "type": "string",
+                        "enum": [
+                          "blue",
+                          "gold",
+                          "sage",
+                          "peach",
+                          "slate",
+                          "purple",
+                          "teal",
+                          "rose"
+                        ]
+                      }
+                    }
+                  },
+                  "description": "Supply distinct labels and a positive total. Shares are calculated from the values."
+                }
+              }
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "type",
+                "id",
+                "title",
+                "sources",
+                "events"
+              ],
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "const": "timeline"
+                },
+                "id": {
+                  "type": "string",
+                  "pattern": "^(?!.*--)[a-z][a-z0-9-]{0,47}$",
+                  "maxLength": 48
+                },
+                "title": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 160,
+                  "pattern": "^(?=.*\\S)[^<>\\x00-\\x1F\\x7F]+$"
+                },
+                "subtitle": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 240,
+                  "pattern": "^(?=.*\\S)[^<>\\x00-\\x1F\\x7F]+$"
+                },
+                "note": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 400,
+                  "pattern": "^(?=.*\\S)[^<>\\x00-\\x1F\\x7F]+$"
+                },
+                "sources": {
+                  "type": "array",
+                  "minItems": 1,
+                  "maxItems": 8,
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "label",
+                      "url"
+                    ],
+                    "properties": {
+                      "label": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 120,
+                        "pattern": "^(?=.*\\S)[^<>\\x00-\\x1F\\x7F]+$"
+                      },
+                      "url": {
+                        "type": "string",
+                        "format": "uri",
+                        "pattern": "^https://(?:[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?\\.)+[a-zA-Z]{2,63}(?::443)?(?:[/?#][^\\s<>\"\\\\\\x00-\\x1F\\x7F]*)?$",
+                        "maxLength": 2048
+                      }
+                    }
+                  },
+                  "description": "Cite each HTTPS source URL once per visual."
+                },
+                "events": {
+                  "type": "array",
+                  "minItems": 2,
+                  "maxItems": 20,
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "date",
+                      "title"
+                    ],
+                    "properties": {
+                      "date": {
+                        "type": "string",
+                        "format": "date",
+                        "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+                        "maxLength": 10
+                      },
+                      "title": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 160,
+                        "pattern": "^(?=.*\\S)[^<>\\x00-\\x1F\\x7F]+$"
+                      },
+                      "detail": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 400,
+                        "pattern": "^(?=.*\\S)[^<>\\x00-\\x1F\\x7F]+$"
+                      },
+                      "status": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 40,
+                        "pattern": "^(?=.*\\S)[^<>\\x00-\\x1F\\x7F]+$"
+                      },
+                      "tone": {
+                        "type": "string",
+                        "enum": [
+                          "blue",
+                          "gold",
+                          "sage",
+                          "peach",
+                          "slate",
+                          "purple",
+                          "teal",
+                          "rose"
+                        ]
+                      }
+                    }
+                  },
+                  "description": "Valid calendar dates in chronological order. Events on the same day are allowed."
+                }
+              }
+            }
+          ]
+        },
+        "description": "Use unique visual IDs per article. All titles, labels and descriptions are plain text. Labels in a list must be distinct, ignoring case and spacing."
       },
       "title": {
         "type": "string",
@@ -268,7 +979,7 @@
     }
   },
   "example": {
-    "schema_version": "1.1",
+    "schema_version": "1.2",
     "title": "Age of Empires Esports in 2026: Tournaments, Formats and Competitive Scene",
     "slug": "age-of-empires-esports-2026",
     "excerpt": "Age of Empires II and Age of Empires IV remain active esports titles in 2026, with organized tournaments across both competitive scenes.",

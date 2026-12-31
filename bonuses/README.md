@@ -2,6 +2,30 @@
 
 **Default research priority (Core 1.85.39+, policy revision 20261216):** GB (UK), IE, CA and US, including supported Canadian/US subdivisions, subject to actual brand eligibility. AU, NZ and ZA are secondary: research them only when explicitly requested and permitted by the applicable native contract. Preserve existing records; do not retire them by omission or infer an availability restriction from their lower priority. This is editorial scope only, not a change to supported market/currency vocabularies, native importer validation or public listings. If an older synchronized snapshot still names AU as a default priority, follow this updated research-scope guidance while preserving the native schema and validation rules.
 
+## Bonus research and updates
+
+**Bonus JSON v1.7 · policy 20261231 · Core 1.85.159**
+
+Read the [current contract](authoring-contract.json) before each task. Check the installed Bonus policy before relying on partial updates. Earlier versions also accept v1.7 and can erase omitted fields. If the installed policy predates 20261231 or cannot be verified, keep the full existing record intact and flag any update that depends on the new behaviour. Never submit `clear_fields` to an older importer. New research can still proceed.
+
+### Research the offer
+
+- Verify the trigger, customer and device restrictions, deposit, spend, opt-in and code rules. Check excluded payments and any stated card prefixes, timing, recurring days and each deposit stage. Keep the qualification deadline separate from reward expiry. Record both the value and unit.
+- Check every applicable reward against `component_specs`. Capture guaranteed amounts, release batches, named eligible games, wagering multiplier and base, maximum bet, and cashout status, basis and limits. For betting, check qualifying and reward odds, splits, stake return, excluded markets, tiers and payout basis. Check ticket quantities and values, cashback basis and caps, and external reward details when applicable.
+- Omit unverified optional facts. Silence does not establish zero wagering or an unlimited cashout. Only use the contract’s documented spin valuation exception. For variable rewards use `analysis.status = "not_calculable"`, a factual `copy.display_offer` and an `analysis.reason`. Never present a possible prize as guaranteed.
+- Only propose missing eligible games and excluded payment methods in `taxonomy_additions`. Source any known code directly from the operator and include its official page in the evidence.
+
+### Let Gamblee generate the cards and scores
+
+Always set `copy.card_primary`, `copy.card_secondary` and `copy.card_terms` to `null`. This applies to every Bonus, including variable rewards. Use `copy.display_offer` for the canonical validation summary only. Record the verified full conditions in `copy.terms` on new offers. When conditions change, supply the complete revised terms. Never write a manual label, rating or penalty. Omit `qualification.scoring_penalties` and `taxonomy_additions.scoring_penalty` or leave both arrays empty.
+
+### Refresh an existing Bonus
+
+1. Match the saved brand and `offer_key`. Preserve the existing ID, product, currency and geographical limits. Include the required title, currencies, vertical, bonus types, analysis status and complete current evidence. Only submit actionable changes.
+2. Omit uncertain optional fields and untouched components, including the code fields if the code requirement is unknown. A verified `0` or `false` changes stored data. A false reward switch removes that reward. Setting `multi_step.enabled` to `false` removes every step. Both `none` and `required_unspecified` remove a previously displayed code.
+3. Include all retained entries when replacing a list, including every stage or tier. A blank value or empty list is not a deletion request. For a confirmed removal on an existing Bonus, select the exact path from the contract’s `clear_fields` list and omit that field from the submitted values. For example, `"clear_fields": ["schedule.available_until"]` removes a verified obsolete end date. A removed duration or multiple also clears its paired unit or basis.
+4. Review the native validation preview for removed rows and dependent details that no longer apply. Resolve conflicts before importing. Never manufacture a value just to pass validation.
+
 ## Regional eligibility for Bonuses and Promotions
 
 From Core 1.85.149 (policy 20261230), use the brand review’s confirmed countries, subdivisions and applicable products. A campaign may narrow that coverage only when its terms explicitly limit geography. Keep unknown coverage unknown and preserve brand restrictions. Neither fiat currencies nor crypto tokens establish geography. Do not require a statement covering all registered players.

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.7",
-  "research_policy_revision": 20261230,
+  "research_policy_revision": 20261231,
   "compatible_schema_versions": [
     "1.0",
     "1.1",
@@ -31,22 +31,21 @@
     "Keep deposit history, opt-in and other player conditions in the offer. No all-player statement is needed for review inheritance. The optional all_registered_players_evidence field is supported only for existing crypto evidence and does not determine geographic scope.",
     "For crypto bonuses, use the advertised ticker and up to 8 decimal places. Crypto payment support alone does not establish a crypto bonus. Keep USDT, USDC and USD distinct. Never convert amounts or copy a reward across denominations.",
     "Related variants may share campaign_family_id. A different scope, currency, product or distinct set of terms requires a separate offer_key and bonus_id. Preserve the existing key when updating the same offer.",
-    "Automatic Bonus card display is authoritative: copy.card_primary, copy.card_secondary and copy.card_terms must all be null in AI research output. The importer intentionally does NOT write these override fields or display_offer_text; previously set manual WordPress overrides are preserved in the database but are ignored wherever automatic structured copy is available. Non-null override fields are rejected on import. copy.display_offer remains a canonical contract-validation value, not an instruction to override the card.",
     "Match-bonus display copy is canonical. When components.match_bonus is enabled, copy.display_offer must be exactly <match_percent>% up to <currency><max_bonus_match> with no prefix or extra wording (for example 100% up to £100 or 100% up to TSh 20,000). Use the canonical symbol for fiat. For crypto place the ticker after the amount, e.g. 100% up to 0.005 BTC or 100% up to 500 USDT. Use the sole currencies entry as the display currency; the importer normalizes this from the structured component values.",
     "A multi-stage deposit pack is one offer. Capture all stages in multi_step.rows; structured reward components describe the first stage unless a future schema explicitly models later stages.",
     "Recurring offers remain one offer and use schedule.weekdays and/or validity dates.",
     "Do not output prohibited markets. CA-ON is currently prohibited for public Bonus Offer publication.",
     "Use schema_gaps only when a genuine Bonus-classified mechanic is required for structured qualification, reward, wagering, cashout, schedule, eligibility or analyzer correctness and cannot be represented exactly. Ancillary restrictions that can be represented accurately in copy.terms, such as a maximum number of claims per month, belong in copy.terms and must not create a schema gap.",
     "A current, evidenced signup/new-deposit Bonus is importable as analysis.status=not_calculable even with components={} when the outcome is random/personalised and no reliable monetary EV exists. A factual copy.display_offer and analysis.reason are mandatory. Never invent reward probabilities, guaranteed spins or a fake numerical value. supported_and_analyzable still requires a genuine calculable component.",
-    "analysis.status is offer-level; unsupported numeric expectations must never be fabricated. supported_and_analyzable requires a guaranteed numeric component; not_calculable carries a factual text headline for deposit-triggered Mega Wheel/random/personalised rewards and displays the offer rather than a monetary EV. Unknown ancillary component data can remain null. Components for a pure variable wheel may be {}.",
+    "analysis.status is offer-level; unsupported numeric expectations must never be fabricated. supported_and_analyzable requires a guaranteed numeric component; not_calculable uses a generated label for variable rewards without implying a monetary EV. Unknown ancillary component data can remain null. Components for a pure variable wheel may be {}.",
     "Free-spin valuation default: when the operator does not state value_per_spin and every offer currency is one of EUR, GBP, USD, CAD, AUD or NZD, use 0.10 per spin. This is a Gamblee valuation assumption, not an operator-stated term. An explicit operator value always overrides it. Do not apply the 0.10 fallback to currencies with materially different unit scales such as ZAR.",
     "The free-spin value fallback applies only to a GUARANTEED, known spin count; do not treat a prize-wheel possible maximum (e.g. up to 500 spins) as a guaranteed amount. For variable or random deposit rewards use not_calculable and describe the reward in copy.display_offer. Ordinary guaranteed Free Spins remain supported_and_analyzable with valid fallback values.",
     "Set urls.offer to null. Existing commercial destinations stay in place on refresh and new offers inherit brand links. Put campaign pages in evidence. Set urls.terms to null or a direct HTTPS terms page on the official brand domain without tracking parameters.",
     "Use included_subdivisions when a broad country offer is available only in named subdivisions; use excluded_subdivisions when it applies broadly except named subdivisions. Never use both for the same subdivision.",
     "Use included_subdivisions only for an explicitly named parent country. Excluded subdivisions must belong to a candidate or named country. Known brand and regional restrictions still apply.",
-    "Use eligibility_devices only for real device restrictions. Empty means no device restriction.",
+    "Use eligibility_devices only for real device restrictions. On a new offer an empty list means no device restriction. For an update use clear_fields to remove an existing restriction.",
     "Reward expiry values are paired with explicit units (hours, days or weeks). Legacy schema 1.0 payloads without units are interpreted as days.",
-    "taxonomy_additions may propose genuinely missing eligible_game, excluded_payment_methods or scoring_penalty terms. Structural vocabularies such as bonus_type and bonus_vertical remain locked.",
+    "taxonomy_additions may propose genuinely missing eligible_game or excluded_payment_methods terms. Structural vocabularies such as bonus_type and bonus_vertical remain locked.",
     "brand_availability_changes may propose evidence-backed country or US/Canada subdivision additions/removals discovered while researching current official offer terms. Every change requires a reason and at least one first-party URL on a stored canonical brand domain. A country addition may include name; when a valid ISO code has no existing Gamblee Country record, the importer may create that Country record from the canonical name. Do not infer removals from the absence of an offer.",
     "Treat brand availability proposals separately. Neither a denomination nor a campaign restriction can expand the brand’s saved product availability. Never use an unapproved proposal to establish a target market.",
     "A required but operator-selected or dynamically supplied promo code uses bonus_code_requirement=required_unspecified rather than inventing a code.",
@@ -61,6 +60,12 @@
     "When qualifying spend is defined as a multiple of a deposit or bonus amount, use qualification_spend_multiplier + qualification_spend_basis instead of guessing a fixed minimum_spend.",
     "Use components.external_reward for non-cash third-party value such as vouchers or gift cards. Use components.free_rounds for branded game rounds such as Free Flights or Free Crossings rather than force-fitting them into free_spins.",
     "Use an official campaign page or an approved, current, product- and market-specific source for ordinary offer mechanics according to the active source policy. One qualifying source suffices. For material conflicts, ambiguous terms or exclusive affiliate deals, identify the missing information. Never copy third-party tracking URLs. Exact codes, brand availability changes, regulatory claims and confirmed campaign retirement require official evidence. A blocked page alone does not mean there are no offers.",
+    "Bonus cards are automatic. Set copy.card_primary, copy.card_secondary and copy.card_terms to null. Never supply overrides or custom labels. Use copy.display_offer only for the required factual validation summary. Put verified full conditions in copy.terms for new offers and supply a complete replacement only if those terms change. Never write slogans or instructions for the card.",
+    "For every applicable reward check the actual terms. Capture player and device limits, opt-in, deposit and spend thresholds, qualifying time or spend multiple, code requirement, payment exclusions and explicit card BINs. Check dates, recurring weekdays and every deposit stage. Keep the qualifying deadline separate from each reward expiry and pair each duration with its unit.",
+    "Record the guaranteed reward, release timing and batch size, named eligible games, wagering multiplier and base, maximum bet, and cashout status with its amount or basis, multiplier and ceiling. Use the component eligible_game fields and propose a missing game via taxonomy_additions.eligible_game. Check free-bet splits, qualifying and reward odds, stake return, excluded markets, tiers and payout basis where relevant. Check ticket count and value, cashback basis and caps, or external reward name, provider, currency and timing when applicable.",
+    "Use only supported fields and cited facts. No evidence of a cap does not establish no_limit. Unknown wagering is not zero. Omit unverified optional facts. Preserve the documented free-spin valuation exception. Leave qualification.scoring_penalties and taxonomy_additions.scoring_penalty empty. Never assign penalties, ratings or scores.",
+    "On updates keep the established identity and provide analysis.status and evidence. Omit unverified details, including component switches. Missing, null, blank, unknown, not_listed and empty lists preserve saved optional facts. Send 0 or false only when confirmed. A nonempty replacement list must include every retained entry, including all stages or tiers. Preserve the verified geographic scope on updates. A false component switch removes that reward. multi_step.enabled=false removes all steps. Use bonus_code_requirement=none only when confirmed.",
+    "Only for a verified removal from an existing Bonus, list the omitted paths in clear_fields. Supported paths are eligibility_devices, schedule.available_from, schedule.available_until, schedule.weekdays, qualification.minimum_deposit, qualification.minimum_spend, qualification.excluded_payment_methods, qualification.excluded_card_bins, qualification.qualification_window_value, qualification.qualification_spend_multiplier and direct non-boolean components.<group>.<field> paths. Removing a duration or multiple clears its paired unit or basis. Never use clear_fields for identity, geography, copy, links or evidence.",
     "Research output gate BEFORE serialization: if no verified new campaign, materially revised existing campaign or evidenced end, output exactly NO ACTIONABLE CHANGES as plain text and NO JSON. Do not output unchanged or not_found reconciliation rows. Verified official fixed end dates that have already elapsed are sufficient evidence of expiry; a missing page or silence is not. Only actionable records go into JSON; this does not modify importer validation."
   ],
   "analysis_statuses": [
@@ -1714,84 +1719,7 @@
       "name": "William Hill PLUS Card"
     }
   ],
-  "scoring_penalties": [
-    {
-      "slug": "20-max-conversion",
-      "name": "£20 Max Conversion"
-    },
-    {
-      "slug": "app-download-required",
-      "name": "App download required"
-    },
-    {
-      "slug": "bonus-and-any-winnings-from-the-bonus-are-valid-for-30-days-free-spin-winnings-are-valid-for-7-days",
-      "name": "Bonus and any winnings from the bonus are valid for 30 days. Free spin winnings are valid for 7 days."
-    },
-    {
-      "slug": "bonus-related-winnings-expire",
-      "name": "Bonus-Related Winnings Expire"
-    },
-    {
-      "slug": "conversion-limit",
-      "name": "Conversion Limit"
-    },
-    {
-      "slug": "low-conversion-limit",
-      "name": "Low Conversion Limit"
-    },
-    {
-      "slug": "max-conversion-equal-to-lifetime-deposits",
-      "name": "Max Conversion Equal To Lifetime Deposits"
-    },
-    {
-      "slug": "max-conversion-equal-to-lifetime-deposits-up-to-250",
-      "name": "Max Conversion Equal To Lifetime Deposits, up to £250"
-    },
-    {
-      "slug": "max-conversion-ca200",
-      "name": "Max conversion: $ CA200"
-    },
-    {
-      "slug": "max-conversion-200",
-      "name": "Max conversion: £200."
-    },
-    {
-      "slug": "max-conversion-3-times-the-bonus-amount-or-from-free-spins-20",
-      "name": "Max conversion: 3 times the bonus amount or from free spins: $20."
-    },
-    {
-      "slug": "maximum-conversion-of-bonus-funds-into-withdrawable-money-is-e200",
-      "name": "Maximum conversion of bonus funds into withdrawable money is €200."
-    },
-    {
-      "slug": "maximum-conversion-of-free-spin-winnings-into-withdrawable-money-is-e20",
-      "name": "Maximum conversion of free spin winnings into withdrawable money is €20."
-    },
-    {
-      "slug": "may-not-be-credited-instantly",
-      "name": "May not be credited instantly"
-    },
-    {
-      "slug": "only-for-app-users",
-      "name": "Only for App Users"
-    },
-    {
-      "slug": "restricted-to-formula-1",
-      "name": "Restricted to Formula 1"
-    },
-    {
-      "slug": "spins-credited-over-a-year",
-      "name": "Spins Credited Over a year"
-    },
-    {
-      "slug": "sticky",
-      "name": "Sticky"
-    },
-    {
-      "slug": "up-to-250",
-      "name": "up to £250"
-    }
-  ],
+  "scoring_penalties": [],
   "eligible_games": [
     {
       "slug": "12-pots-of-gold-drum-frenzy",
@@ -2281,8 +2209,7 @@
   "taxonomy_additions": {
     "allowed_taxonomies": [
       "eligible_game",
-      "excluded_payment_methods",
-      "scoring_penalty"
+      "excluded_payment_methods"
     ],
     "term_shape": {
       "name": "Canonical term name",
@@ -3582,21 +3509,8 @@
           },
           "scoring_penalty": {
             "type": "array",
-            "items": {
-              "type": "object",
-              "additionalProperties": false,
-              "properties": {
-                "name": {
-                  "type": "string"
-                },
-                "slug": {
-                  "type": "string"
-                }
-              },
-              "required": [
-                "name"
-              ]
-            }
+            "maxItems": 0,
+            "deprecated": true
           }
         },
         "required": []
@@ -3786,6 +3700,161 @@
           "type": "object",
           "additionalProperties": false,
           "properties": {
+            "clear_fields": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "enum": [
+                  "eligibility_devices",
+                  "qualification.minimum_deposit",
+                  "qualification.minimum_spend",
+                  "qualification.excluded_payment_methods",
+                  "qualification.excluded_card_bins",
+                  "qualification.qualification_window_value",
+                  "qualification.qualification_spend_multiplier",
+                  "schedule.available_from",
+                  "schedule.available_until",
+                  "schedule.weekdays",
+                  "components.match_bonus.max_bonus_match",
+                  "components.match_bonus.match_percent",
+                  "components.match_bonus.wagering_match",
+                  "components.match_bonus.min_odds_match",
+                  "components.match_bonus.poker_rake_per_bonus_match",
+                  "components.match_bonus.wagering_base_match",
+                  "components.match_bonus.max_bet_match",
+                  "components.match_bonus.cashout_limit_status_match",
+                  "components.match_bonus.cashout_limit_basis_match",
+                  "components.match_bonus.cashout_limits_match",
+                  "components.match_bonus.cashout_limit_multiplier_match",
+                  "components.match_bonus.cashout_limit_ceiling_amount_match",
+                  "components.match_bonus.release_type_match_bonus",
+                  "components.match_bonus.reward_expiry_match",
+                  "components.match_bonus.reward_expiry_unit_match",
+                  "components.match_bonus.match_bonus_eligible_game",
+                  "components.free_spins.amount",
+                  "components.free_spins.value_per_spin",
+                  "components.free_spins.release_schedule_free_spins",
+                  "components.free_spins.spins_per_day_free_spins",
+                  "components.free_spins.wagering_slots",
+                  "components.free_spins.wagering_base_free_spins",
+                  "components.free_spins.max_bet_free_spins",
+                  "components.free_spins.cashout_limit_status_free_spins",
+                  "components.free_spins.cashout_limit_basis_free_spins",
+                  "components.free_spins.cashout_limits_slots",
+                  "components.free_spins.cashout_limit_multiplier_free_spins",
+                  "components.free_spins.cashout_limit_ceiling_amount_free_spins",
+                  "components.free_spins.free_spins_eligible_game",
+                  "components.free_spins.reward_expiry_free_spin",
+                  "components.free_spins.reward_expiry_unit_free_spin",
+                  "components.external_reward.external_reward_type",
+                  "components.external_reward.external_reward_face_value",
+                  "components.external_reward.external_reward_currency",
+                  "components.external_reward.external_reward_fulfillment_timing",
+                  "components.external_reward.external_reward_provider",
+                  "components.external_reward.external_reward_name",
+                  "components.free_rounds.free_rounds_count",
+                  "components.free_rounds.free_rounds_unit_name",
+                  "components.free_rounds.free_rounds_value",
+                  "components.free_rounds.free_rounds_eligible_game",
+                  "components.free_rounds.wagering_free_rounds",
+                  "components.free_rounds.wagering_base_free_rounds",
+                  "components.free_rounds.max_bet_free_rounds",
+                  "components.free_rounds.reward_expiry_free_rounds",
+                  "components.free_rounds.reward_expiry_unit_free_rounds",
+                  "components.bonus_funds.bonus_amount",
+                  "components.bonus_funds.wagering_bonus_funds",
+                  "components.bonus_funds.wagering_base_bonus_funds",
+                  "components.bonus_funds.max_bet_bonus_funds",
+                  "components.bonus_funds.cashout_limit_status_bonus_funds",
+                  "components.bonus_funds.cashout_limit_basis_bonus_funds",
+                  "components.bonus_funds.cashout_limits_bonus_funds",
+                  "components.bonus_funds.cashout_limit_multiplier_bonus_funds",
+                  "components.bonus_funds.cashout_limit_ceiling_amount_bonus_funds",
+                  "components.bonus_funds.release_type_bonus_funds",
+                  "components.bonus_funds.bonus_funds_eligible_game",
+                  "components.bonus_funds.reward_expiry_bonus_funds",
+                  "components.bonus_funds.reward_expiry_unit_bonus_funds",
+                  "components.cashback.cashback_type",
+                  "components.cashback.cashback_rate",
+                  "components.cashback.max_cashback",
+                  "components.cashback.rate_type",
+                  "components.cashback.cap_status",
+                  "components.cashback.cap_period",
+                  "components.cashback.cashback_returned_as",
+                  "components.cashback.cashback_amount",
+                  "components.cashback.for_every",
+                  "components.cashback.activity_type",
+                  "components.cashback.cashback_period_days",
+                  "components.cashback.payout_timing",
+                  "components.poker_tickets.poker_ticket_count",
+                  "components.poker_tickets.poker_ticket_total_value",
+                  "components.poker_tickets.poker_tickets_eligible_game",
+                  "components.poker_tickets.reward_expiry_poker_tickets",
+                  "components.poker_tickets.reward_expiry_unit_poker_tickets",
+                  "components.free_bets.value_free_bet",
+                  "components.free_bets.split",
+                  "components.free_bets.min_odds_free_bet",
+                  "components.free_bets.wagering_free_bet",
+                  "components.free_bets.minimum_stake_free_bet",
+                  "components.free_bets.qualifying_bet_min_odds_free_bet",
+                  "components.free_bets.free_bets_eligible_game",
+                  "components.free_bets.excluded_markets",
+                  "components.free_bets.reward_expiry_free_bet",
+                  "components.free_bets.reward_expiry_unit_free_bet",
+                  "components.odds_boost.odds_boost_structure",
+                  "components.odds_boost.odds_boost_bet_type",
+                  "components.odds_boost.odds_boost_percent",
+                  "components.odds_boost.min_odds_single_odds_boost",
+                  "components.odds_boost.min_odds_multiple_odds_boost",
+                  "components.odds_boost.odds_boost_maximum_stake",
+                  "components.odds_boost.odds_boost_maximum_win_single",
+                  "components.odds_boost.odds_boost_maximum_win_multiple",
+                  "components.odds_boost.odds_boost_tiers",
+                  "components.odds_boost.excluded_markets_odds_boost",
+                  "components.odds_boost.odds_boost_eligible_game",
+                  "components.odds_boost.reward_expiry_odds_boost",
+                  "components.odds_boost.reward_expiry_unit_odds_boost",
+                  "components.acca_bonus.max_bonus_cap_acca_bonus",
+                  "components.acca_bonus.minimum_stake_acca_bonus",
+                  "components.acca_bonus.maximum_stake_acca_bonus",
+                  "components.acca_bonus.payout_type_acca_bonus",
+                  "components.acca_bonus.acca_bonus_tiers",
+                  "components.acca_bonus.min_odds_per_leg_acca_bonus",
+                  "components.acca_bonus.acca_bonus_eligible_game",
+                  "components.acca_bonus.excluded_markets_acca_bonus",
+                  "components.acca_bonus.reward_expiry_acca_bonus",
+                  "components.acca_bonus.reward_expiry_unit_acca_bonus",
+                  "components.acca_bonus.acca_bonus_calculation_basis",
+                  "components.bet_insurance.bet_insurance_percent_refund",
+                  "components.bet_insurance.bet_insurance_stake_limit",
+                  "components.bet_insurance.minimum_stake_bet_insurance",
+                  "components.bet_insurance.qualifying_bet_type_bet_insurance",
+                  "components.bet_insurance.minimum_legs_bet_insurance",
+                  "components.bet_insurance.lost_legs_required_bet_insurance",
+                  "components.bet_insurance.bet_insurance_min_odds",
+                  "components.bet_insurance.bet_insurance_min_odds_per_leg",
+                  "components.bet_insurance.bet_insurance_refund_type",
+                  "components.bet_insurance.bet_insurance_expiry",
+                  "components.bet_insurance.bet_insurance_expiry_unit",
+                  "components.bet_insurance.bet_insurance_eligible_game",
+                  "components.bingo_tickets.bingo_tickets_amount",
+                  "components.bingo_tickets.ticket_value",
+                  "components.bingo_tickets.bingo_ticket_wagering",
+                  "components.bingo_tickets.wagering_base_bingo_tickets",
+                  "components.bingo_tickets.cashout_limit_status_bingo_tickets",
+                  "components.bingo_tickets.cashout_limit_basis_bingo_tickets",
+                  "components.bingo_tickets.cashout_limits_bingo_tickets",
+                  "components.bingo_tickets.cashout_limit_multiplier_bingo_tickets",
+                  "components.bingo_tickets.cashout_limit_ceiling_amount_bingo_tickets",
+                  "components.bingo_tickets.bingo_tickets_eligible_game",
+                  "components.bingo_tickets.eligible_bingo_room",
+                  "components.bingo_tickets.reward_expiry_bingo_tickets",
+                  "components.bingo_tickets.reward_expiry_unit_bingo_tickets"
+                ]
+              },
+              "description": "Optional verified removals on an existing Bonus only. Omit the fields listed here from the submitted values."
+            },
             "offer_key": {
               "type": "string"
             },
@@ -4146,9 +4215,8 @@
                 },
                 "scoring_penalties": {
                   "type": "array",
-                  "items": {
-                    "type": "string"
-                  }
+                  "maxItems": 0,
+                  "deprecated": true
                 },
                 "excluded_card_bins": {
                   "type": "array",
@@ -6797,6 +6865,7 @@
             "currencies",
             "vertical",
             "bonus_types",
+            "analysis",
             "evidence"
           ],
           "allOf": [

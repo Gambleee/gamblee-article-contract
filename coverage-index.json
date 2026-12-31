@@ -2,8 +2,562 @@
   "contract": "gamblee-article-coverage-index",
   "schema_version": 1,
   "source": "https://www.gamblee.com/wp-json/gamblee-core/v1/articles/coverage-index",
-  "total": 450,
+  "total": 468,
   "articles": [
+    {
+      "id": 90722,
+      "date": "2026-12-30T12:56:04+00:00",
+      "modified": "2026-12-30T12:56:04+00:00",
+      "title": "Clemson loses by 23 as BetMGM’s most-backed bowl bet falls flat",
+      "slug": "clemson-oklahoma-state-pop-tarts-bowl-betmgm-spread-2026",
+      "url": "https://www.gamblee.com/articles/clemson-oklahoma-state-pop-tarts-bowl-betmgm-spread-2026/",
+      "excerpt": "Bettors backed Clemson to win by more than three points. Oklahoma State won 44–21 and celebrated with three edible Pop-Tarts mascots in Orlando.",
+      "verticals": [
+        "sports-betting"
+      ],
+      "geographies": [
+        "us",
+        "us-fl"
+      ],
+      "topics": [
+        "human-interest",
+        "odds-probability"
+      ],
+      "subjects": [
+        "american-football"
+      ],
+      "entities": [],
+      "channels": [
+        "channel-neutral"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90719,
+      "date": "2026-12-30T12:55:27+00:00",
+      "modified": "2026-12-30T12:55:27+00:00",
+      "title": "Tennis spells out 2027 restrictions on prediction markets and exchange sponsorships",
+      "slug": "tennis-betting-rules-prediction-markets-daily-fantasy-2027",
+      "url": "https://www.gamblee.com/articles/tennis-betting-rules-prediction-markets-daily-fantasy-2027/",
+      "excerpt": "The International Tennis Integrity Agency has spelled out when trading a prediction contract counts as betting and how the rules affect sponsorship deals with exchanges.",
+      "verticals": [
+        "fantasy-sports",
+        "prediction-markets",
+        "sports-betting"
+      ],
+      "geographies": [
+        "global"
+      ],
+      "topics": [
+        "integrity-crime",
+        "regulation-law"
+      ],
+      "subjects": [
+        "tennis"
+      ],
+      "entities": [],
+      "channels": [
+        "channel-neutral"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90716,
+      "date": "2026-12-30T12:54:37+00:00",
+      "modified": "2026-12-30T12:54:37+00:00",
+      "title": "Alberta’s online gambling sites take in C$318m in five months, rivalling Ontario’s start",
+      "slug": "alberta-private-online-gambling-revenue-ontario-first-five-months-2026",
+      "url": "https://www.gamblee.com/articles/alberta-private-online-gambling-revenue-ontario-first-five-months-2026/",
+      "excerpt": "Alberta’s private operators generated about as much gaming revenue in their first five calendar months as Ontario’s did in 2022. How much came from people who had already been gambling offshore remains an open question.",
+      "verticals": [
+        "casino",
+        "live-casino",
+        "sports-betting"
+      ],
+      "geographies": [
+        "ca-ab",
+        "ca-on"
+      ],
+      "topics": [
+        "industry-structure",
+        "market-data-research"
+      ],
+      "subjects": [],
+      "entities": [],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90713,
+      "date": "2026-12-30T12:54:07+00:00",
+      "modified": "2026-12-30T12:54:07+00:00",
+      "title": "bet365 posts £378,000 operating loss on £4.04bn of revenue",
+      "slug": "bet365-operating-loss-casino-revenue-annual-results-march-2026",
+      "url": "https://www.gamblee.com/articles/bet365-operating-loss-casino-revenue-annual-results-march-2026/",
+      "excerpt": "A 19.8% rise in gaming revenue offset a 5% drop in sports betting. Higher costs wiped out bet365’s operating profit, although the group earned £173.9 million before tax.",
+      "verticals": [
+        "casino",
+        "sports-betting"
+      ],
+      "geographies": [
+        "gb",
+        "global"
+      ],
+      "topics": [
+        "financial-results"
+      ],
+      "subjects": [],
+      "entities": [
+        "brand-bet365",
+        "company-bet365-group-limited"
+      ],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90710,
+      "date": "2026-12-30T12:51:17+00:00",
+      "modified": "2026-12-30T12:51:17+00:00",
+      "title": "Kalshi market makers say they can avoid winning parlay bettors",
+      "slug": "kalshi-parlays-winning-bettors-market-makers-quote-requests",
+      "url": "https://www.gamblee.com/articles/kalshi-parlays-winning-bettors-market-makers-quote-requests/",
+      "excerpt": "Six firms told The Wall Street Journal they track successful customers to avoid taking their bets. Kalshi’s own trading guide explains what firms can see when a user asks for a price.",
+      "verticals": [
+        "prediction-markets",
+        "sports-betting"
+      ],
+      "geographies": [
+        "us"
+      ],
+      "topics": [
+        "game-rules-mechanics",
+        "market-data-research",
+        "player-protection"
+      ],
+      "subjects": [
+        "betting-feature-bet-builder",
+        "platform-app",
+        "platform-browser"
+      ],
+      "entities": [
+        "other-kalshi"
+      ],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90707,
+      "date": "2026-12-30T12:49:17+00:00",
+      "modified": "2026-12-30T12:49:17+00:00",
+      "title": "Damon Jones offered to recruit players for rigged poker games, prosecutors say",
+      "slug": "damon-jones-poker-games-sentencing-memo-chauncey-billups",
+      "url": "https://www.gamblee.com/articles/damon-jones-poker-games-sentencing-memo-chauncey-billups/",
+      "excerpt": "Federal prosecutors want 26 to 36 months in prison for the former NBA player. A message from 2020 shows how he pitched his ability to bring players to the table.",
+      "verticals": [
+        "poker",
+        "sports-betting"
+      ],
+      "geographies": [
+        "us",
+        "us-fl",
+        "us-ny"
+      ],
+      "topics": [
+        "cheating",
+        "financial-crime",
+        "fraud"
+      ],
+      "subjects": [
+        "basketball"
+      ],
+      "entities": [],
+      "channels": [
+        "hybrid"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90704,
+      "date": "2026-12-30T12:48:43+00:00",
+      "modified": "2026-12-30T12:48:43+00:00",
+      "title": "Essex driver who joined GAMSTOP says he staked £1,200 in two spins offshore",
+      "slug": "gamstop-self-exclusion-offshore-slots-essex-driver",
+      "url": "https://www.gamblee.com/articles/gamstop-self-exclusion-offshore-slots-essex-driver/",
+      "excerpt": "A driver who signed up for five years of self-exclusion told The Observer he was gambling again the next morning. A search had led him to unlicensed casinos.",
+      "verticals": [
+        "casino",
+        "slots"
+      ],
+      "geographies": [
+        "gb"
+      ],
+      "topics": [
+        "advertising-marketing",
+        "illegal-gambling",
+        "self-exclusion"
+      ],
+      "subjects": [],
+      "entities": [
+        "regulator-united-kingdom-gambling-commission"
+      ],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90700,
+      "date": "2026-12-30T12:47:19+00:00",
+      "modified": "2026-12-30T12:47:19+00:00",
+      "title": "Vegas Matt goes into year-end casino session down $112,341",
+      "slug": "vegas-matt-112341-year-to-date-loss-december-2026",
+      "url": "https://www.gamblee.com/articles/vegas-matt-112341-year-to-date-loss-december-2026/",
+      "excerpt": "A $195 win barely dented the $39,835 loss Vegas Matt reported a day earlier. His latest video finds the crew debating how much they can claw back by New Year’s Eve.",
+      "verticals": [
+        "casino",
+        "slots",
+        "table-games"
+      ],
+      "geographies": [
+        "us-nv"
+      ],
+      "topics": [
+        "big-losses",
+        "human-interest"
+      ],
+      "subjects": [],
+      "entities": [
+        "other-las-vegas",
+        "other-vegas-matt"
+      ],
+      "channels": [
+        "land-based"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90697,
+      "date": "2026-12-30T12:46:54+00:00",
+      "modified": "2026-12-30T12:46:54+00:00",
+      "title": "BC.Game announces blackjack compensation for 75,914 accounts",
+      "slug": "bc-game-blackjack-rtp-compensation-75914-accounts",
+      "url": "https://www.gamblee.com/articles/bc-game-blackjack-rtp-compensation-75914-accounts/",
+      "excerpt": "The casino put the return on its multiplayer blackjack game at 99.01% after advertising 99.52%. It says it has begun issuing 680,094.99 USDT in credits.",
+      "verticals": [
+        "casino",
+        "table-games"
+      ],
+      "geographies": [
+        "global"
+      ],
+      "topics": [
+        "fairness-rng",
+        "game-rules-mechanics",
+        "player-funds"
+      ],
+      "subjects": [],
+      "entities": [
+        "brand-bc-game",
+        "payment-method-usdt"
+      ],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90692,
+      "date": "2026-12-30T10:31:07+00:00",
+      "modified": "2026-12-30T10:31:07+00:00",
+      "title": "Warriors’ NBA title odds fall from 50/1 to 18/1 on Anthony Davis trade reports",
+      "slug": "warriors-nba-title-odds-anthony-davis-trade-reports",
+      "url": "https://www.gamblee.com/articles/warriors-nba-title-odds-anthony-davis-trade-reports/",
+      "excerpt": "DraftKings and BetMGM cut Golden State’s championship price to 18/1 while the trade was still pending. FanDuel went to 20/1, level with Denver.",
+      "verticals": [
+        "sports-betting"
+      ],
+      "geographies": [
+        "us"
+      ],
+      "topics": [
+        "market-data-research",
+        "odds-probability"
+      ],
+      "subjects": [
+        "basketball"
+      ],
+      "entities": [
+        "other-draftkings"
+      ],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90689,
+      "date": "2026-12-30T10:28:50+00:00",
+      "modified": "2026-12-30T10:28:50+00:00",
+      "title": "Chance Kornuth says he was asked to stay silent on ACR Poker withdrawal delays",
+      "slug": "acr-poker-chance-kornuth-jeff-boski-chris-hunichen-sponsorships",
+      "url": "https://www.gamblee.com/articles/acr-poker-chance-kornuth-jeff-boski-chris-hunichen-sponsorships/",
+      "excerpt": "Kornuth and Jeff Boski announced the end of their ACR sponsorships. Chris Hunichen says the poker room dismissed the team and offered some players affiliate deals.",
+      "verticals": [
+        "poker"
+      ],
+      "geographies": [
+        "global"
+      ],
+      "topics": [
+        "payments",
+        "player-funds",
+        "sponsorship"
+      ],
+      "subjects": [],
+      "entities": [
+        "other-acr-poker"
+      ],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90686,
+      "date": "2026-12-30T10:27:54+00:00",
+      "modified": "2026-12-30T10:27:54+00:00",
+      "title": "Ontario bettor sues FanDuel for C$111,000 over seven three-pointers",
+      "slug": "ontario-fanduel-peter-cross-pacers-seven-threes-payout-dispute",
+      "url": "https://www.gamblee.com/articles/ontario-fanduel-peter-cross-pacers-seven-threes-payout-dispute/",
+      "excerpt": "Peter Cross says the Pacers needed seven three-pointers between them. FanDuel says a single player had to reach seven. Indiana made 13, with an individual high of three.",
+      "verticals": [
+        "sports-betting"
+      ],
+      "geographies": [
+        "ca-on"
+      ],
+      "topics": [
+        "litigation",
+        "player-protection"
+      ],
+      "subjects": [
+        "basketball",
+        "bonus_type-free-bet"
+      ],
+      "entities": [],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90683,
+      "date": "2026-12-30T10:27:20+00:00",
+      "modified": "2026-12-30T10:27:20+00:00",
+      "title": "Martin Schindler jokes about £60,000 bonus after World Championship nine-darter",
+      "slug": "martin-schindler-nine-darter-paddy-power-bonus-december-2026",
+      "url": "https://www.gamblee.com/articles/martin-schindler-nine-darter-paddy-power-bonus-december-2026/",
+      "excerpt": "Martin Schindler’s perfect leg came a year too late for Paddy Power’s £60,000 prize. The German had a suggestion for reporters at Alexandra Palace.",
+      "verticals": [
+        "betting"
+      ],
+      "geographies": [
+        "gb"
+      ],
+      "topics": [
+        "human-interest",
+        "sponsorship"
+      ],
+      "subjects": [
+        "darts"
+      ],
+      "entities": [],
+      "channels": [
+        "land-based"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90680,
+      "date": "2026-12-30T10:25:36+00:00",
+      "modified": "2026-12-30T10:25:36+00:00",
+      "title": "C$90 million Lotto Max win in the Prairies matches Canadian record",
+      "slug": "lotto-max-90-million-prairies-jackpot-december-2026",
+      "url": "https://www.gamblee.com/articles/lotto-max-90-million-prairies-jackpot-december-2026/",
+      "excerpt": "One ticket in the Prairies won the full C$90 million jackpot. Ontario accounted for half of the 28 winning Maxplus selections in the same draw.",
+      "verticals": [
+        "draw-lotteries"
+      ],
+      "geographies": [
+        "ca"
+      ],
+      "topics": [
+        "jackpots-big-wins",
+        "records"
+      ],
+      "subjects": [],
+      "entities": [],
+      "channels": [
+        "channel-neutral"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90677,
+      "date": "2026-12-30T10:24:27+00:00",
+      "modified": "2026-12-30T10:24:27+00:00",
+      "title": "Tokyo Daishoten betting hits ¥12.2 billion, a record for Japan’s regional racing",
+      "slug": "tokyo-daishoten-betting-record-japan-regional-racing-2026",
+      "url": "https://www.gamblee.com/articles/tokyo-daishoten-betting-record-japan-regional-racing-2026/",
+      "excerpt": "Betting on the Tokyo Daishoten has risen 94.4% since 2022. The race alone accounted for 83% of the growth in turnover at Oi’s 29 December meeting this year.",
+      "verticals": [
+        "sports-betting"
+      ],
+      "geographies": [
+        "jp"
+      ],
+      "topics": [
+        "market-data-research",
+        "records"
+      ],
+      "subjects": [
+        "horse-racing"
+      ],
+      "entities": [],
+      "channels": [
+        "hybrid"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90674,
+      "date": "2026-12-30T10:23:27+00:00",
+      "modified": "2026-12-30T10:23:27+00:00",
+      "title": "New Jersey’s $847 million Powerball jackpot still unclaimed after 55 days",
+      "slug": "new-jersey-powerball-847-million-jackpot-unclaimed-december-2026",
+      "url": "https://www.gamblee.com/articles/new-jersey-powerball-847-million-jackpot-unclaimed-december-2026/",
+      "excerpt": "The New Jersey Lottery says the ticket sold at a Montvale supermarket remains unclaimed. The 4 November draw had just one jackpot winner.",
+      "verticals": [
+        "draw-lotteries"
+      ],
+      "geographies": [
+        "us-nj"
+      ],
+      "topics": [
+        "human-interest",
+        "jackpots-big-wins"
+      ],
+      "subjects": [],
+      "entities": [],
+      "channels": [
+        "land-based"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90671,
+      "date": "2026-12-30T10:22:07+00:00",
+      "modified": "2026-12-30T10:22:07+00:00",
+      "title": "BETINT flags 61 new Polymarket accounts that backed a US strike on Cuba",
+      "slug": "polymarket-cuba-strike-61-new-accounts-betint",
+      "url": "https://www.gamblee.com/articles/polymarket-cuba-strike-61-new-accounts-betint/",
+      "excerpt": "Forty-three accounts backed a strike within an hour of opening. BETINT called for an investigation and said it could not establish who traded or whether anyone had inside information.",
+      "verticals": [
+        "prediction-markets"
+      ],
+      "geographies": [
+        "cu",
+        "us"
+      ],
+      "topics": [
+        "integrity-crime",
+        "research-industry"
+      ],
+      "subjects": [
+        "politics"
+      ],
+      "entities": [
+        "other-polymarket"
+      ],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90668,
+      "date": "2026-12-30T10:21:11+00:00",
+      "modified": "2026-12-30T10:21:11+00:00",
+      "title": "Connecticut denies Kalshi and Novig access to gambling self-exclusion list",
+      "slug": "connecticut-kalshi-novig-self-exclusion-list-privacy",
+      "url": "https://www.gamblee.com/articles/connecticut-kalshi-novig-self-exclusion-list-privacy/",
+      "excerpt": "Connecticut protects the names of more than 11,400 people who have opted out of gambling. A state exclusion does not automatically block trading on either prediction market.",
+      "verticals": [
+        "prediction-markets",
+        "sports-betting"
+      ],
+      "geographies": [
+        "us-ct"
+      ],
+      "topics": [
+        "regulation-law",
+        "self-exclusion"
+      ],
+      "subjects": [
+        "sports"
+      ],
+      "entities": [
+        "government-cftc",
+        "other-kalshi",
+        "regulator-connecticut-department-of-consumer-protection-gaming-division"
+      ],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
     {
       "id": 90652,
       "date": "2026-12-29T22:38:38+00:00",

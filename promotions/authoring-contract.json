@@ -1193,6 +1193,10 @@
   ],
   "provider_groups": [
     {
+      "slug": "3-102-939604-s-r-l",
+      "name": "3-102-939604 S.R.L."
+    },
+    {
       "slug": "888-denmark-limited",
       "name": "888 Denmark Limited"
     },
@@ -1862,7 +1866,7 @@
     "evidence": {
       "primary_source_url": "https://operator.example/promotion",
       "terms_source_url": "https://operator.example/promotion-terms",
-      "source_checked_at": "2026-12-30T06:41:47+00:00",
+      "source_checked_at": "2026-12-31T17:16:59+00:00",
       "research_status": "verified",
       "notes": null
     }
@@ -1870,7 +1874,7 @@
   "root_shape": {
     "schema_version": "1.4",
     "brand_id": 123,
-    "researched_at": "2026-12-30T06:41:47+00:00",
+    "researched_at": "2026-12-31T17:16:59+00:00",
     "taxonomy_additions": {
       "promotion_type": [],
       "eligible_game": []

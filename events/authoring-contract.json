@@ -1027,6 +1027,10 @@
       "name": "155.io"
     },
     {
+      "slug": "18peaches",
+      "name": "18Peaches"
+    },
+    {
       "slug": "1spin4win",
       "name": "1Spin4Win"
     },
@@ -1539,6 +1543,10 @@
       "name": "Buck Stakes Entertainment"
     },
     {
+      "slug": "bulbul-games",
+      "name": "Bulbul Games"
+    },
+    {
       "slug": "bulletproof-games",
       "name": "Bulletproof Games"
     },
@@ -1717,6 +1725,10 @@
     {
       "slug": "delasport",
       "name": "Delasport"
+    },
+    {
+      "slug": "delulu-gaming",
+      "name": "Delulu Gaming"
     },
     {
       "slug": "design-works-gaming",
@@ -2211,6 +2223,10 @@
       "name": "GONG Gaming Technologies"
     },
     {
+      "slug": "good-times-studios",
+      "name": "Good Times Studios"
+    },
+    {
       "slug": "goosicorn",
       "name": "Goosicorn"
     },
@@ -2275,6 +2291,10 @@
       "name": "HO Gaming"
     },
     {
+      "slug": "hold-your-hat",
+      "name": "Hold Your Hat"
+    },
+    {
       "slug": "holland-power-gaming",
       "name": "Holland Power Gaming"
     },
@@ -2309,6 +2329,10 @@
     {
       "slug": "iconic21",
       "name": "ICONIC21"
+    },
+    {
+      "slug": "iga-slots",
+      "name": "IGA Slots"
     },
     {
       "slug": "igaming2go",
@@ -2429,6 +2453,10 @@
     {
       "slug": "jinx-gaming",
       "name": "JINX Gaming"
+    },
+    {
+      "slug": "jogo-global",
+      "name": "Jogo Global"
     },
     {
       "slug": "join-games",
@@ -2635,6 +2663,10 @@
       "name": "Max Win Gaming"
     },
     {
+      "slug": "maxxi-labs",
+      "name": "Maxxi Labs"
+    },
+    {
       "slug": "mazooma",
       "name": "Mazooma"
     },
@@ -2663,6 +2695,10 @@
       "name": "Microgaming"
     },
     {
+      "slug": "microgaming-live",
+      "name": "Microgaming Live"
+    },
+    {
       "slug": "mighty-finger",
       "name": "Mighty Finger"
     },
@@ -2673,6 +2709,10 @@
     {
       "slug": "miko-apps",
       "name": "Miko Apps"
+    },
+    {
+      "slug": "million-games",
+      "name": "Million Games"
     },
     {
       "slug": "mobilots",
@@ -2827,6 +2867,10 @@
       "name": "Orbital Gaming"
     },
     {
+      "slug": "ororo",
+      "name": "Ororo"
+    },
+    {
       "slug": "oros-gaming",
       "name": "Oros Gaming"
     },
@@ -2885,6 +2929,10 @@
     {
       "slug": "phoenix-flames-studio",
       "name": "Phoenix Flames Studio"
+    },
+    {
+      "slug": "phoenix7",
+      "name": "Phoenix7"
     },
     {
       "slug": "pineapple-play",
@@ -3193,6 +3241,10 @@
     {
       "slug": "relax-gaming",
       "name": "Relax Gaming"
+    },
+    {
+      "slug": "religa",
+      "name": "Religa"
     },
     {
       "slug": "retro-gaming",
@@ -3535,6 +3587,10 @@
       "name": "TaDa Gaming"
     },
     {
+      "slug": "tap-a-roo",
+      "name": "Tap-a-Roo"
+    },
+    {
       "slug": "tequity",
       "name": "Tequity"
     },
@@ -3667,6 +3723,10 @@
       "name": "Visionary iGaming"
     },
     {
+      "slug": "vivid-gaming",
+      "name": "Vivid Gaming"
+    },
+    {
       "slug": "vivo-gaming",
       "name": "Vivo Gaming"
     },
@@ -3707,12 +3767,20 @@
       "name": "White Hat Studios"
     },
     {
+      "slug": "whoah-labs",
+      "name": "Whoah Labs"
+    },
+    {
       "slug": "wicked-games",
       "name": "Wicked Games"
     },
     {
       "slug": "wild-boars-gaming-wbg",
       "name": "Wild Boars Gaming (WBG)"
+    },
+    {
+      "slug": "wild-sheep",
+      "name": "Wild Sheep"
     },
     {
       "slug": "wild-streak-gaming",
@@ -3777,6 +3845,10 @@
     {
       "slug": "x-room",
       "name": "X Room"
+    },
+    {
+      "slug": "xgg",
+      "name": "XGG"
     },
     {
       "slug": "xin-gaming",
@@ -3964,14 +4036,14 @@
     "evidence": {
       "primary_source_url": "https://operator.example/event",
       "terms_source_url": "https://operator.example/event-terms",
-      "source_checked_at": "2026-12-30T06:41:48+00:00",
+      "source_checked_at": "2026-12-31T17:16:59+00:00",
       "notes": null
     }
   },
   "root_shape": {
     "schema_version": "1.0",
     "brand_id": 123,
-    "researched_at": "2026-12-30T06:41:48+00:00",
+    "researched_at": "2026-12-31T17:16:59+00:00",
     "taxonomy_additions": {
       "event_category": [],
       "eligible_game": []

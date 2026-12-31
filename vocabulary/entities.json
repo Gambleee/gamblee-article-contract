@@ -1,10 +1,15 @@
 {
   "contract": "gamblee-article-vocabulary-snapshot",
-  "schema_version": "1.1",
+  "schema_version": "1.3",
   "dimension": "entities",
-  "total": 1306,
+  "total": 1327,
   "source": "https://www.gamblee.com/wp-json/gamblee-core/v1/articles/vocabulary/entities",
   "items": [
+    {
+      "slug": "payment-method-casino-casi",
+      "name": "$CASINO (CASI)",
+      "entity_type": "payment-method"
+    },
     {
       "slug": "provider-100hp-gaming",
       "name": "100HP Gaming",
@@ -18,6 +23,11 @@
     {
       "slug": "provider-155-io",
       "name": "155.io",
+      "entity_type": "provider"
+    },
+    {
+      "slug": "provider-18peaches",
+      "name": "18Peaches",
       "entity_type": "provider"
     },
     {
@@ -64,6 +74,11 @@
       "slug": "provider-3-oaks-gaming",
       "name": "3 Oaks Gaming",
       "entity_type": "provider"
+    },
+    {
+      "slug": "company-3-102-939604-s-r-l",
+      "name": "3-102-939604 S.R.L.",
+      "entity_type": "company"
     },
     {
       "slug": "provider-4-the-player",
@@ -1196,6 +1211,11 @@
       "entity_type": "other"
     },
     {
+      "slug": "provider-bulbul-games",
+      "name": "Bulbul Games",
+      "entity_type": "provider"
+    },
+    {
       "slug": "provider-bulletproof-games",
       "name": "Bulletproof Games",
       "entity_type": "provider"
@@ -1566,6 +1586,11 @@
       "entity_type": "other"
     },
     {
+      "slug": "brand-cryptocasino-com",
+      "name": "CryptoCasino.com",
+      "entity_type": "other"
+    },
+    {
       "slug": "provider-ct-gaming",
       "name": "CT Gaming",
       "entity_type": "provider"
@@ -1678,6 +1703,11 @@
     {
       "slug": "provider-delasport",
       "name": "Delasport",
+      "entity_type": "provider"
+    },
+    {
+      "slug": "provider-delulu-gaming",
+      "name": "Delulu Gaming",
       "entity_type": "provider"
     },
     {
@@ -2676,6 +2706,11 @@
       "entity_type": "provider"
     },
     {
+      "slug": "provider-good-times-studios",
+      "name": "Good Times Studios",
+      "entity_type": "provider"
+    },
+    {
       "slug": "payment-method-google-pay",
       "name": "Google Pay",
       "entity_type": "payment-method"
@@ -2826,6 +2861,11 @@
       "entity_type": "other"
     },
     {
+      "slug": "provider-hold-your-hat",
+      "name": "Hold Your Hat",
+      "entity_type": "provider"
+    },
+    {
       "slug": "provider-holland-power-gaming",
       "name": "Holland Power Gaming",
       "entity_type": "provider"
@@ -2899,6 +2939,11 @@
       "slug": "payment-method-idebit",
       "name": "iDebit",
       "entity_type": "payment-method"
+    },
+    {
+      "slug": "provider-iga-slots",
+      "name": "IGA Slots",
+      "entity_type": "provider"
     },
     {
       "slug": "provider-igaming2go",
@@ -3174,6 +3219,11 @@
       "slug": "other-joao-simao",
       "name": "João Simão",
       "entity_type": "other"
+    },
+    {
+      "slug": "provider-jogo-global",
+      "name": "Jogo Global",
+      "entity_type": "provider"
     },
     {
       "slug": "provider-join-games",
@@ -3681,6 +3731,11 @@
       "entity_type": "brand"
     },
     {
+      "slug": "provider-maxxi-labs",
+      "name": "Maxxi Labs",
+      "entity_type": "provider"
+    },
+    {
       "slug": "provider-mazooma",
       "name": "Mazooma",
       "entity_type": "provider"
@@ -3751,6 +3806,11 @@
       "entity_type": "provider"
     },
     {
+      "slug": "provider-microgaming-live",
+      "name": "Microgaming Live",
+      "entity_type": "provider"
+    },
+    {
       "slug": "other-midnite",
       "name": "Midnite",
       "entity_type": "other"
@@ -3778,6 +3838,11 @@
     {
       "slug": "provider-miko-apps",
       "name": "Miko Apps",
+      "entity_type": "provider"
+    },
+    {
+      "slug": "provider-million-games",
+      "name": "Million Games",
       "entity_type": "provider"
     },
     {
@@ -4251,6 +4316,11 @@
       "entity_type": "provider"
     },
     {
+      "slug": "provider-ororo",
+      "name": "Ororo",
+      "entity_type": "provider"
+    },
+    {
       "slug": "provider-oros-gaming",
       "name": "Oros Gaming",
       "entity_type": "provider"
@@ -4483,6 +4553,11 @@
     {
       "slug": "provider-phoenix-flames-studio",
       "name": "Phoenix Flames Studio",
+      "entity_type": "provider"
+    },
+    {
+      "slug": "provider-phoenix7",
+      "name": "Phoenix7",
       "entity_type": "provider"
     },
     {
@@ -5013,6 +5088,11 @@
     {
       "slug": "provider-relax-gaming",
       "name": "Relax Gaming",
+      "entity_type": "provider"
+    },
+    {
+      "slug": "provider-religa",
+      "name": "Religa",
       "entity_type": "provider"
     },
     {
@@ -5746,6 +5826,11 @@
       "entity_type": "provider"
     },
     {
+      "slug": "provider-tap-a-roo",
+      "name": "Tap-a-Roo",
+      "entity_type": "provider"
+    },
+    {
       "slug": "company-tek-fox-ltd",
       "name": "Tek Fox LTD",
       "entity_type": "company"
@@ -6181,6 +6266,11 @@
       "entity_type": "provider"
     },
     {
+      "slug": "provider-vivid-gaming",
+      "name": "Vivid Gaming",
+      "entity_type": "provider"
+    },
+    {
       "slug": "provider-vivo-gaming",
       "name": "Vivo Gaming",
       "entity_type": "provider"
@@ -6286,6 +6376,11 @@
       "entity_type": "other"
     },
     {
+      "slug": "provider-whoah-labs",
+      "name": "Whoah Labs",
+      "entity_type": "provider"
+    },
+    {
       "slug": "provider-wicked-games",
       "name": "Wicked Games",
       "entity_type": "provider"
@@ -6293,6 +6388,11 @@
     {
       "slug": "provider-wild-boars-gaming-wbg",
       "name": "Wild Boars Gaming (WBG)",
+      "entity_type": "provider"
+    },
+    {
+      "slug": "provider-wild-sheep",
+      "name": "Wild Sheep",
       "entity_type": "provider"
     },
     {
@@ -6438,6 +6538,11 @@
     {
       "slug": "provider-x-room",
       "name": "X Room",
+      "entity_type": "provider"
+    },
+    {
+      "slug": "provider-xgg",
+      "name": "XGG",
       "entity_type": "provider"
     },
     {

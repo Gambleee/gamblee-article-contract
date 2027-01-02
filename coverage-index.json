@@ -2,8 +2,325 @@
   "contract": "gamblee-article-coverage-index",
   "schema_version": 1,
   "source": "https://www.gamblee.com/wp-json/gamblee-core/v1/articles/coverage-index",
-  "total": 477,
+  "total": 487,
   "articles": [
+    {
+      "id": 90834,
+      "date": "2027-01-02T09:55:33+00:00",
+      "modified": "2027-01-02T09:55:33+00:00",
+      "title": "GGPoker reverses New Year’s Day increase in the cost of GEM cashback",
+      "slug": "ggpoker-restores-ocean-rewards-gem-cashback-rates",
+      "url": "https://www.gamblee.com/articles/ggpoker-restores-ocean-rewards-gem-cashback-rates/",
+      "excerpt": "Players who had saved enough for $50,000 in Ocean Rewards cashback briefly faced a shortfall of five million GEMs. GGPoker blamed a configuration error.",
+      "verticals": [
+        "poker"
+      ],
+      "geographies": [
+        "global"
+      ],
+      "topics": [
+        "product-technology",
+        "rakeback-loyalty"
+      ],
+      "subjects": [
+        "loyalty-vip-loyalty-vip",
+        "promotion_type-cashback",
+        "promotion_type-loyalty-program",
+        "promotion_type-rakeback"
+      ],
+      "entities": [
+        "brand-ggpoker",
+        "other-software-error"
+      ],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90831,
+      "date": "2027-01-02T09:54:03+00:00",
+      "modified": "2027-01-02T09:54:03+00:00",
+      "title": "Rose Bowl total jumps seven points as bettors question what happens to their unders",
+      "slug": "rose-bowl-postponement-texas-wake-forest-total-refunds",
+      "url": "https://www.gamblee.com/articles/rose-bowl-postponement-texas-wake-forest-total-refunds/",
+      "excerpt": "The weather forecast sent the Texas–Wake Forest total down to 43.5. Moving the game to Saturday took it back to 50.5 and prompted calls for refunds.",
+      "verticals": [
+        "sports-betting"
+      ],
+      "geographies": [
+        "us",
+        "us-ca"
+      ],
+      "topics": [
+        "game-rules-mechanics",
+        "odds-probability",
+        "results-player-stories"
+      ],
+      "subjects": [
+        "american-football"
+      ],
+      "entities": [
+        "other-draftkings"
+      ],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90828,
+      "date": "2027-01-02T09:53:02+00:00",
+      "modified": "2027-01-02T09:53:02+00:00",
+      "title": "Patrick Leonard puts ACR Poker balances at 50 cents on the dollar at best",
+      "slug": "patrick-leonard-acr-poker-balances-swap-market",
+      "url": "https://www.gamblee.com/articles/patrick-leonard-acr-poker-balances-swap-market/",
+      "excerpt": "Leonard says a swap offer went unfilled in a chat of more than 500 high-stakes players. Michael Addamo is waiting on a second $25,000 withdrawal.",
+      "verticals": [
+        "poker"
+      ],
+      "geographies": [
+        "global"
+      ],
+      "topics": [
+        "payments",
+        "player-funds"
+      ],
+      "subjects": [],
+      "entities": [
+        "other-acr-poker"
+      ],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90825,
+      "date": "2027-01-02T09:51:18+00:00",
+      "modified": "2027-01-02T09:51:18+00:00",
+      "title": "62 Polymarket accounts won nearly $440,000 on Iran ceasefire bets, researchers say",
+      "slug": "polymarket-iran-ceasefires-62-accounts-betint",
+      "url": "https://www.gamblee.com/articles/polymarket-iran-ceasefires-62-accounts-betint/",
+      "excerpt": "BETINT traced more than $180,000 in bets to accounts that backed an end to the ceasefires. Some had also won on the timing of strikes in February.",
+      "verticals": [
+        "prediction-markets"
+      ],
+      "geographies": [
+        "il",
+        "ir",
+        "us"
+      ],
+      "topics": [
+        "integrity-crime",
+        "market-data-research"
+      ],
+      "subjects": [
+        "politics"
+      ],
+      "entities": [
+        "other-polymarket"
+      ],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90822,
+      "date": "2027-01-02T09:49:53+00:00",
+      "modified": "2027-01-02T09:49:53+00:00",
+      "title": "ACR Poker investigates after two players see a screen name change mid-game",
+      "slug": "acr-poker-investigates-screen-name-change-mid-game",
+      "url": "https://www.gamblee.com/articles/acr-poker-investigates-screen-name-change-mid-game/",
+      "excerpt": "A player said his name and picture changed while he was playing. Poker pro Art Papazyan also described seeing the switch as it happened.",
+      "verticals": [
+        "poker"
+      ],
+      "geographies": [
+        "global"
+      ],
+      "topics": [
+        "player-protection",
+        "product-technology"
+      ],
+      "subjects": [],
+      "entities": [
+        "other-account-security",
+        "other-acr-poker"
+      ],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90819,
+      "date": "2027-01-02T09:49:03+00:00",
+      "modified": "2027-01-02T09:49:03+00:00",
+      "title": "His $50 parlay could pay $311,850. His fiancée has a plan for the cashout",
+      "slug": "fanduel-parlay-fiancee-georgia-bills-cash-out",
+      "url": "https://www.gamblee.com/articles/fanduel-parlay-fiancee-georgia-bills-cash-out/",
+      "excerpt": "She trusts Georgia a lot more than she trusts the Buffalo Bills. The NFL playoff calendar puts a wrinkle in her plan to take the money after the college final.",
+      "verticals": [
+        "sports-betting"
+      ],
+      "geographies": [
+        "us"
+      ],
+      "topics": [
+        "human-interest"
+      ],
+      "subjects": [
+        "american-football",
+        "betting-feature-cash-out",
+        "tennis"
+      ],
+      "entities": [
+        "other-nfl"
+      ],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90816,
+      "date": "2027-01-02T09:48:28+00:00",
+      "modified": "2027-01-02T09:48:28+00:00",
+      "title": "Bulgaria to publish what gambling affiliates earn from operators",
+      "slug": "bulgaria-gambling-affiliate-commission-disclosure-fees",
+      "url": "https://www.gamblee.com/articles/bulgaria-gambling-affiliate-commission-disclosure-fees/",
+      "excerpt": "New rules require monthly commission disclosures and impose €50,000 in fixed annual charges on licensed gambling affiliates, plus a share of performance fees.",
+      "verticals": [
+        "gambling"
+      ],
+      "geographies": [
+        "bg"
+      ],
+      "topics": [
+        "advertising-rules",
+        "commercial",
+        "legislation",
+        "licensing"
+      ],
+      "subjects": [],
+      "entities": [],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90813,
+      "date": "2027-01-02T09:47:57+00:00",
+      "modified": "2027-01-02T09:47:57+00:00",
+      "title": "France adds loss limits and makes under-26s wait at least two weeks to raise them",
+      "slug": "france-gambling-loss-limits-two-week-wait-under-26",
+      "url": "https://www.gamblee.com/articles/france-gambling-loss-limits-two-week-wait-under-26/",
+      "excerpt": "French players gain a separate way to limit losses. The new law also gives the gambling regulator power to cap losses for younger adults for up to a year.",
+      "verticals": [
+        "gambling"
+      ],
+      "geographies": [
+        "fr"
+      ],
+      "topics": [
+        "deposit-loss-limits",
+        "legislation"
+      ],
+      "subjects": [],
+      "entities": [
+        "regulator-autorite-nationale-des-jeux-anj"
+      ],
+      "channels": [
+        "hybrid"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90810,
+      "date": "2027-01-02T09:47:13+00:00",
+      "modified": "2027-01-02T09:47:13+00:00",
+      "title": "Ireland’s new 25&#37; pool betting duty applies after winnings are paid out",
+      "slug": "ireland-pool-betting-duty-stakes-less-winnings",
+      "url": "https://www.gamblee.com/articles/ireland-pool-betting-duty-stakes-less-winnings/",
+      "excerpt": "Pool operators pay duty on the gap between stakes and winnings from 1 January. An exemption for racegoers depends on how they place their bets.",
+      "verticals": [
+        "betting",
+        "sports-betting"
+      ],
+      "geographies": [
+        "ie"
+      ],
+      "topics": [
+        "legislation",
+        "taxation"
+      ],
+      "subjects": [
+        "greyhounds",
+        "horse-racing"
+      ],
+      "entities": [
+        "regulator-gambling-regulatory-authority-of-ireland-grai",
+        "regulator-the-irish-revenue-commissioner"
+      ],
+      "channels": [
+        "hybrid"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90807,
+      "date": "2027-01-02T09:46:25+00:00",
+      "modified": "2027-01-02T09:46:25+00:00",
+      "title": "New York requires monthly betting statements as governor flags six-month delay",
+      "slug": "new-york-monthly-mobile-sports-betting-statements",
+      "url": "https://www.gamblee.com/articles/new-york-monthly-mobile-sports-betting-statements/",
+      "excerpt": "Mobile sportsbooks will have to show customers their net losses and time logged in. Governor Kathy Hochul says lawmakers agreed to give operators six extra months.",
+      "verticals": [
+        "sports-betting"
+      ],
+      "geographies": [
+        "us-ny"
+      ],
+      "topics": [
+        "legislation",
+        "player-protection",
+        "responsible-gambling"
+      ],
+      "subjects": [
+        "platform-app",
+        "sports"
+      ],
+      "entities": [
+        "other-sportsbooks"
+      ],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
     {
       "id": 90801,
       "date": "2027-01-02T00:10:21+00:00",

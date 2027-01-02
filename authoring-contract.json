@@ -1,7 +1,7 @@
 {
   "contract": "gamblee-article-import",
   "schema_version": "1.3",
-  "core_version": "1.85.160",
+  "core_version": "1.85.164",
   "accepted_schema_versions": [
     "1.3",
     "1.2",

@@ -2,8 +2,309 @@
   "contract": "gamblee-article-coverage-index",
   "schema_version": 1,
   "source": "https://www.gamblee.com/wp-json/gamblee-core/v1/articles/coverage-index",
-  "total": 468,
+  "total": 477,
   "articles": [
+    {
+      "id": 90801,
+      "date": "2027-01-02T00:10:21+00:00",
+      "modified": "2027-01-02T00:10:21+00:00",
+      "title": "Austrian sign-up check finds GGPoker and PokerStars closed to new players",
+      "slug": "ggpoker-pokerstars-austria-registration-check-january-2027",
+      "url": "https://www.gamblee.com/articles/ggpoker-pokerstars-austria-registration-check-january-2027/",
+      "excerpt": "Padronus found 13 of 32 brands unavailable for new registrations in Austria on 1 January. Five others still offered sports betting only.",
+      "verticals": [
+        "casino",
+        "poker",
+        "sports-betting"
+      ],
+      "geographies": [
+        "at"
+      ],
+      "topics": [
+        "licensing",
+        "market-exit-closure",
+        "player-funds"
+      ],
+      "subjects": [
+        "sports"
+      ],
+      "entities": [
+        "brand-888casino",
+        "brand-888poker",
+        "brand-betway",
+        "brand-ggpoker",
+        "brand-netbet",
+        "brand-unibet",
+        "brand-william-hill",
+        "other-bet-at-home",
+        "other-pokerstars"
+      ],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90798,
+      "date": "2027-01-02T00:09:48+00:00",
+      "modified": "2027-01-02T00:09:48+00:00",
+      "title": "Six ACR Poker players report receiving $35,500 after waits of up to 38 days",
+      "slug": "acr-poker-six-withdrawals-35500-wpn-delays-december-2026",
+      "url": "https://www.gamblee.com/articles/acr-poker-six-withdrawals-35500-wpn-delays-december-2026/",
+      "excerpt": "The six payments reached players on 28 and 29 December, according to YourPokerDream. Its log still showed unresolved requests from November at three rooms on the Winning Poker Network.",
+      "verticals": [
+        "poker"
+      ],
+      "geographies": [
+        "global"
+      ],
+      "topics": [
+        "payments",
+        "player-funds",
+        "sponsorship"
+      ],
+      "subjects": [],
+      "entities": [
+        "other-acr-poker",
+        "payment-method-bitcoin",
+        "payment-method-crypto"
+      ],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90795,
+      "date": "2027-01-02T00:07:59+00:00",
+      "modified": "2027-01-02T00:07:59+00:00",
+      "title": "US slot machine wins now trigger a W-2G at $2,100",
+      "slug": "us-slot-machine-bingo-keno-w2g-reporting-threshold-2027",
+      "url": "https://www.gamblee.com/articles/us-slot-machine-bingo-keno-w2g-reporting-threshold-2027/",
+      "excerpt": "The $100 increase applies to payments from 1 January. Casinos count the whole payout on slots and bingo, while keno players get to deduct the cost of the winning wager for this test.",
+      "verticals": [
+        "bingo",
+        "slots"
+      ],
+      "geographies": [
+        "us"
+      ],
+      "topics": [
+        "taxation"
+      ],
+      "subjects": [],
+      "entities": [],
+      "channels": [
+        "channel-neutral"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90792,
+      "date": "2027-01-02T00:07:33+00:00",
+      "modified": "2027-01-02T00:07:33+00:00",
+      "title": "Bally’s Intralot takes over William Hill and 888 owner evoke",
+      "slug": "ballys-intralot-evoke-william-hill-888-takeover-effective-january-2027",
+      "url": "https://www.gamblee.com/articles/ballys-intralot-evoke-william-hill-888-takeover-effective-january-2027/",
+      "excerpt": "The takeover took effect one minute into the new year under the companies’ joint filing. London delisting and the delivery of cash and shares follow on separate dates.",
+      "verticals": [
+        "casino",
+        "poker",
+        "sports-betting"
+      ],
+      "geographies": [
+        "gb",
+        "gi",
+        "gr"
+      ],
+      "topics": [
+        "leadership",
+        "mergers-acquisitions",
+        "ownership"
+      ],
+      "subjects": [],
+      "entities": [
+        "brand-888casino",
+        "brand-888poker",
+        "brand-jackpotjoy",
+        "brand-monopoly-casino",
+        "brand-virgin-games",
+        "brand-william-hill",
+        "company-ballys-corporation",
+        "company-ballys-intralot-s-a",
+        "company-evoke-plc"
+      ],
+      "channels": [
+        "hybrid"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90789,
+      "date": "2027-01-02T00:07:02+00:00",
+      "modified": "2027-01-02T00:07:02+00:00",
+      "title": "Trump signs US ban on prediction contracts tied to war and death",
+      "slug": "trump-signs-death-bets-act-prediction-market-contracts",
+      "url": "https://www.gamblee.com/articles/trump-signs-death-bets-act-prediction-market-contracts/",
+      "excerpt": "The DEATH BETS Act bars registered entities from listing or clearing certain contracts. A separate test covers markets likely to settle on an individual’s death even if the wording avoids it.",
+      "verticals": [
+        "prediction-markets"
+      ],
+      "geographies": [
+        "us"
+      ],
+      "topics": [
+        "legislation"
+      ],
+      "subjects": [],
+      "entities": [
+        "government-cftc",
+        "other-polymarket",
+        "other-white-house"
+      ],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90786,
+      "date": "2027-01-02T00:06:36+00:00",
+      "modified": "2027-01-02T00:06:36+00:00",
+      "title": "Wisconsin signs statewide mobile betting deals with five Tribal Nations",
+      "slug": "wisconsin-five-tribal-compacts-statewide-mobile-sports-betting",
+      "url": "https://www.gamblee.com/articles/wisconsin-five-tribal-compacts-statewide-mobile-sports-betting/",
+      "excerpt": "The amendments go to the US Department of the Interior for review. Six other Tribal Nations had asked outgoing governor Tony Evers to leave negotiations to his successor.",
+      "verticals": [
+        "sports-betting"
+      ],
+      "geographies": [
+        "us-wi"
+      ],
+      "topics": [
+        "litigation",
+        "market-entry",
+        "regulation-law"
+      ],
+      "subjects": [
+        "platform-app",
+        "sports"
+      ],
+      "entities": [],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90783,
+      "date": "2027-01-02T00:06:10+00:00",
+      "modified": "2027-01-02T00:06:10+00:00",
+      "title": "BC.Game now shows a 10&#37; house edge on two Fast Parity bets",
+      "slug": "bc-game-fast-parity-10-percent-house-edge-violet-number-bets",
+      "url": "https://www.gamblee.com/articles/bc-game-fast-parity-10-percent-house-edge-violet-number-bets/",
+      "excerpt": "The game summary still displays 2%. The detailed rules now show why betting on Violet or a single number costs five times as much on average as backing Red or Green.",
+      "verticals": [
+        "casino",
+        "crash-instant-games"
+      ],
+      "geographies": [
+        "global"
+      ],
+      "topics": [
+        "game-rules-mechanics",
+        "odds-probability",
+        "player-funds"
+      ],
+      "subjects": [],
+      "entities": [
+        "brand-bc-game",
+        "payment-method-usdt"
+      ],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
+    {
+      "id": 90780,
+      "date": "2027-01-02T00:05:37+00:00",
+      "modified": "2027-01-02T00:05:37+00:00",
+      "title": "CoinPoker championship dispute turns on the source of player statistics",
+      "slug": "coinpoker-cash-game-world-championship-data-mining-hud-rules",
+      "url": "https://www.gamblee.com/articles/coinpoker-cash-game-world-championship-data-mining-hud-rules/",
+      "excerpt": "A friend of the player disputes the use of live calculations but describes a database of other players’ hands. CoinPoker has separate rules for both practices.",
+      "verticals": [
+        "poker"
+      ],
+      "geographies": [
+        "global"
+      ],
+      "topics": [
+        "ai-automation",
+        "cheating",
+        "player-funds"
+      ],
+      "subjects": [
+        "poker-feature-analytics",
+        "poker-feature-hand-history-replays",
+        "poker-feature-house-hud"
+      ],
+      "entities": [
+        "brand-coinpoker"
+      ],
+      "channels": [
+        "online"
+      ],
+      "editorial_types": [
+        "analysis"
+      ]
+    },
+    {
+      "id": 90777,
+      "date": "2027-01-02T00:05:17+00:00",
+      "modified": "2027-01-02T00:05:17+00:00",
+      "title": "Vegas Matt ends 2026 up $94 after a $12,000 baccarat bet",
+      "slug": "vegas-matt-2026-gambling-result-94-dollars-baccarat",
+      "url": "https://www.gamblee.com/articles/vegas-matt-2026-gambling-result-94-dollars-baccarat/",
+      "excerpt": "The Las Vegas crew thought a win would leave them $95 ahead for the year. When the channel posted the final figures on New Year’s Day, they were out by a dollar.",
+      "verticals": [
+        "casino",
+        "slots",
+        "table-games"
+      ],
+      "geographies": [
+        "us-nv"
+      ],
+      "topics": [
+        "human-interest"
+      ],
+      "subjects": [],
+      "entities": [
+        "other-las-vegas",
+        "other-vegas-matt"
+      ],
+      "channels": [
+        "land-based"
+      ],
+      "editorial_types": [
+        "news"
+      ]
+    },
     {
       "id": 90722,
       "date": "2026-12-30T12:56:04+00:00",
